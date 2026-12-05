@@ -2,11 +2,11 @@
 -- @entity: batch
 -- @name: Create 1080p Balanced (Anime) Profile and Anime Release Group Tiers
 -- @exportedAt: 2026-12-05T00:00:00.000Z
--- @opIds: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513
+-- @opIds: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586
 -- generated by gen_anime_balanced.py (TRaSH-Guides 1a8f42d7ebc5e6e11a6fd0fb60470bb7bcf78906, SeaDex size table); not exported from a Profilarr instance
 
 -- --- BEGIN op 1 ( create regular_expression "$tore-Chill" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('$tore-Chill', '(?<=^|[\s.-])\$tore-Chill\b', 'Matches release group $tore-Chill. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('$tore-Chill', '^\$tore-Chill$', 'Matches the release group $tore-Chill (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -18,7 +18,7 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 -- --- END op 1
 
 -- --- BEGIN op 2 ( create regular_expression "0neshot" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('0neshot', '(?<=^|[\s.-])0neshot\b', 'Matches release group 0neshot. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('0neshot', '^0neshot$', 'Matches the release group 0neshot (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -30,7 +30,7 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 -- --- END op 2
 
 -- --- BEGIN op 3 ( create regular_expression "0x539" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('0x539', '(?<=^|[\s.-])0x539\b', 'Matches release group 0x539. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('0x539', '^0x539$', 'Matches the release group 0x539 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -42,7 +42,7 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 -- --- END op 3
 
 -- --- BEGIN op 4 ( create regular_expression "224" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('224', '(?<=^|[\s.-])224\b', 'Matches release group 224. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('224', '^224$', 'Matches the release group 224 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -53,8 +53,12 @@ insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('224', 'Anime');
 -- --- END op 4
 
--- --- BEGIN op 5 ( create regular_expression "A-Destiny" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('A-Destiny', '(?<=^|[\s.-])A-Destiny\b', 'Matches release group A-Destiny. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 5 ( update regular_expression "9volt" )
+update "regular_expressions" set "pattern" = '^9volt$' where "name" = '9volt' and "pattern" = '(?<=^|[\s.-])9volt\b';
+-- --- END op 5
+
+-- --- BEGIN op 6 ( create regular_expression "A-Destiny" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('A-Destiny', '^A-Destiny$', 'Matches the release group A-Destiny (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -63,10 +67,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('A-Destiny', 'Anime');
--- --- END op 5
+-- --- END op 6
 
--- --- BEGIN op 6 ( create regular_expression "ABdex" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ABdex', '(?<=^|[\s.-])ABdex\b', 'Matches release group ABdex. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 7 ( create regular_expression "ABdex" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ABdex', '^ABdex$', 'Matches the release group ABdex (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -75,10 +79,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ABdex', 'Anime');
--- --- END op 6
+-- --- END op 7
 
--- --- BEGIN op 7 ( create regular_expression "AceAres" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AceAres', '(?<=^|[\s.-])AceAres\b', 'Matches release group AceAres. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 8 ( update regular_expression "AC" )
+update "regular_expressions" set "pattern" = '^AC$' where "name" = 'AC' and "pattern" = '(?<=^|[\s.-])AC\b';
+-- --- END op 8
+
+-- --- BEGIN op 9 ( create regular_expression "AceAres" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AceAres', '^AceAres$', 'Matches the release group AceAres (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -87,10 +95,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('AceAres', 'Anime');
--- --- END op 7
+-- --- END op 9
 
--- --- BEGIN op 8 ( create regular_expression "Aergia" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Aergia', '(?<=^|[\s.-])Aergia\b', 'Matches release group Aergia. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 10 ( create regular_expression "Aergia" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Aergia', '^Aergia$', 'Matches the release group Aergia (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -99,10 +107,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Aergia', 'Anime');
--- --- END op 8
+-- --- END op 10
 
--- --- BEGIN op 9 ( create regular_expression "Afro" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Afro', '(?<=^|[\s.-])Afro\b', 'Matches release group Afro. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 11 ( create regular_expression "Afro" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Afro', '^Afro$', 'Matches the release group Afro (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -111,10 +119,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Afro', 'Anime');
--- --- END op 9
+-- --- END op 11
 
--- --- BEGIN op 10 ( create regular_expression "AhmadDev" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AhmadDev', '(?<=^|[\s.-])AhmadDev\b', 'Matches release group AhmadDev. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 12 ( create regular_expression "AhmadDev" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AhmadDev', '^AhmadDev$', 'Matches the release group AhmadDev (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -123,10 +131,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('AhmadDev', 'Anime');
--- --- END op 10
+-- --- END op 12
 
--- --- BEGIN op 11 ( create regular_expression "AkihitoSubs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AkihitoSubs', '(?<=^|[\s.-])AkihitoSubs\b', 'Matches release group AkihitoSubs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 13 ( create regular_expression "AkihitoSubs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AkihitoSubs', '^AkihitoSubs$', 'Matches the release group AkihitoSubs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -135,10 +143,18 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('AkihitoSubs', 'Anime');
--- --- END op 11
+-- --- END op 13
 
--- --- BEGIN op 12 ( create regular_expression "Anime Chap" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Anime Chap', '(?<=^|[\s.-])Anime Chap\b', 'Matches release group Anime Chap. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 14 ( update regular_expression "Almighty" )
+update "regular_expressions" set "pattern" = '^Almighty$' where "name" = 'Almighty' and "pattern" = '(?<=^|[\s.-])Almighty\b';
+-- --- END op 14
+
+-- --- BEGIN op 15 ( update regular_expression "ANE" )
+update "regular_expressions" set "pattern" = '^ANE$' where "name" = 'ANE' and "pattern" = '(?<=^|[\s.-])ANE\b';
+-- --- END op 15
+
+-- --- BEGIN op 16 ( create regular_expression "Anime Chap" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Anime Chap', '^Anime Chap$', 'Matches the release group Anime Chap (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -147,10 +163,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Anime Chap', 'Anime');
--- --- END op 12
+-- --- END op 16
 
--- --- BEGIN op 13 ( create regular_expression "Anime Land" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Anime Land', '(?<=^|[\s.-])Anime Land\b', 'Matches release group Anime Land. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 17 ( create regular_expression "Anime Land" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Anime Land', '^Anime Land$', 'Matches the release group Anime Land (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -159,10 +175,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Anime Land', 'Anime');
--- --- END op 13
+-- --- END op 17
 
--- --- BEGIN op 14 ( create regular_expression "Anime Time" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Anime Time', '(?<=^|[\s.-])Anime Time\b', 'Matches release group Anime Time. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 18 ( create regular_expression "Anime Time" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Anime Time', '^Anime Time$', 'Matches the release group Anime Time (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -171,10 +187,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Anime Time', 'Anime');
--- --- END op 14
+-- --- END op 18
 
--- --- BEGIN op 15 ( create regular_expression "AnimeDynastyEN" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AnimeDynastyEN', '(?<=^|[\s.-])AnimeDynastyEN\b', 'Matches release group AnimeDynastyEN. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 19 ( create regular_expression "AnimeDynastyEN" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AnimeDynastyEN', '^AnimeDynastyEN$', 'Matches the release group AnimeDynastyEN (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -183,10 +199,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('AnimeDynastyEN', 'Anime');
--- --- END op 15
+-- --- END op 19
 
--- --- BEGIN op 16 ( create regular_expression "AnimeKuro" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AnimeKuro', '(?<=^|[\s.-])AnimeKuro\b', 'Matches release group AnimeKuro. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 20 ( create regular_expression "AnimeKuro" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AnimeKuro', '^AnimeKuro$', 'Matches the release group AnimeKuro (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -195,10 +211,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('AnimeKuro', 'Anime');
--- --- END op 16
+-- --- END op 20
 
--- --- BEGIN op 17 ( create regular_expression "AnimeRG" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AnimeRG', '(?<=^|[\s.-])AnimeRG\b', 'Matches release group AnimeRG. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 21 ( create regular_expression "AnimeRG" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AnimeRG', '^AnimeRG$', 'Matches the release group AnimeRG (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -207,10 +223,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('AnimeRG', 'Anime');
--- --- END op 17
+-- --- END op 21
 
--- --- BEGIN op 18 ( create regular_expression "Animesubs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Animesubs', '(?<=^|[\s.-])Animesubs\b', 'Matches release group Animesubs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 22 ( create regular_expression "Animesubs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Animesubs', '^Animesubs$', 'Matches the release group Animesubs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -219,10 +235,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Animesubs', 'Anime');
--- --- END op 18
+-- --- END op 22
 
--- --- BEGIN op 19 ( create regular_expression "AnimeTR" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AnimeTR', '(?<=^|[\s.-])AnimeTR\b', 'Matches release group AnimeTR. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 23 ( create regular_expression "AnimeTR" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AnimeTR', '^AnimeTR$', 'Matches the release group AnimeTR (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -231,10 +247,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('AnimeTR', 'Anime');
--- --- END op 19
+-- --- END op 23
 
--- --- BEGIN op 20 ( create regular_expression "Animorphs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Animorphs', '(?<=^|[\s.-])Animorphs\b', 'Matches release group Animorphs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 24 ( create regular_expression "Animorphs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Animorphs', '^Animorphs$', 'Matches the release group Animorphs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -243,10 +259,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Animorphs', 'Anime');
--- --- END op 20
+-- --- END op 24
 
--- --- BEGIN op 21 ( create regular_expression "Anitsu" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Anitsu', '(?<=^|[\s.-])Anitsu\b', 'Matches release group Anitsu. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 25 ( create regular_expression "Anitsu" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Anitsu', '^Anitsu$', 'Matches the release group Anitsu (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -255,10 +271,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Anitsu', 'Anime');
--- --- END op 21
+-- --- END op 25
 
--- --- BEGIN op 22 ( create regular_expression "AniVoid" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AniVoid', '(?<=^|[\s.-])AniVoid\b', 'Matches release group AniVoid. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 26 ( create regular_expression "AniVoid" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AniVoid', '^AniVoid$', 'Matches the release group AniVoid (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -267,10 +283,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('AniVoid', 'Anime');
--- --- END op 22
+-- --- END op 26
 
--- --- BEGIN op 23 ( create regular_expression "AnoZu" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AnoZu', '(?<=^|[\s.-])AnoZu\b', 'Matches release group AnoZu. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 27 ( create regular_expression "AnoZu" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AnoZu', '^AnoZu$', 'Matches the release group AnoZu (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -279,10 +295,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('AnoZu', 'Anime');
--- --- END op 23
+-- --- END op 27
 
--- --- BEGIN op 24 ( create regular_expression "ArataEnc" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ArataEnc', '(?<=^|[\s.-])ArataEnc\b', 'Matches release group ArataEnc. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 28 ( update regular_expression "AOmundson" )
+update "regular_expressions" set "pattern" = '^AOmundson$' where "name" = 'AOmundson' and "pattern" = '(?<=^|[\s.-])AOmundson\b';
+-- --- END op 28
+
+-- --- BEGIN op 29 ( create regular_expression "ArataEnc" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ArataEnc', '^ArataEnc$', 'Matches the release group ArataEnc (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -291,10 +311,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ArataEnc', 'Anime');
--- --- END op 24
+-- --- END op 29
 
--- --- BEGIN op 25 ( create regular_expression "ARC" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ARC', '(?<=^|[\s.-])ARC\b', 'Matches release group ARC. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 30 ( create regular_expression "ARC" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ARC', '^ARC$', 'Matches the release group ARC (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -303,10 +323,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ARC', 'Anime');
--- --- END op 25
+-- --- END op 30
 
--- --- BEGIN op 26 ( create regular_expression "AREY" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AREY', '(?<=^|[\s.-])AREY\b', 'Matches release group AREY. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 31 ( create regular_expression "AREY" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AREY', '^AREY$', 'Matches the release group AREY (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -315,10 +335,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('AREY', 'Anime');
--- --- END op 26
+-- --- END op 31
 
--- --- BEGIN op 27 ( create regular_expression "Arg0" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Arg0', '(?<=^|[\s.-])Arg0\b', 'Matches release group Arg0. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 32 ( create regular_expression "Arg0" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Arg0', '^Arg0$', 'Matches the release group Arg0 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -327,10 +347,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Arg0', 'Anime');
--- --- END op 27
+-- --- END op 32
 
--- --- BEGIN op 28 ( create regular_expression "Ari" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Ari', '(?<=^|[\s.-])Ari\b', 'Matches release group Ari. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 33 ( create regular_expression "Ari" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Ari', '^Ari$', 'Matches the release group Ari (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -339,10 +359,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Ari', 'Anime');
--- --- END op 28
+-- --- END op 33
 
--- --- BEGIN op 29 ( create regular_expression "aRMX" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('aRMX', '(?<=^|[\s.-])aRMX\b', 'Matches release group aRMX. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 34 ( update regular_expression "Arid" )
+update "regular_expressions" set "pattern" = '^Arid$' where "name" = 'Arid' and "pattern" = '(?<=^|[\s.-])Arid\b';
+-- --- END op 34
+
+-- --- BEGIN op 35 ( create regular_expression "aRMX" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('aRMX', '^aRMX$', 'Matches the release group aRMX (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -351,10 +375,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('aRMX', 'Anime');
--- --- END op 29
+-- --- END op 35
 
--- --- BEGIN op 30 ( create regular_expression "Arukoru" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Arukoru', '(?<=^|[\s.-])Arukoru\b', 'Matches release group Arukoru. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 36 ( create regular_expression "Arukoru" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Arukoru', '^Arukoru$', 'Matches the release group Arukoru (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -363,10 +387,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Arukoru', 'Anime');
--- --- END op 30
+-- --- END op 36
 
--- --- BEGIN op 31 ( create regular_expression "ASC" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ASC', '(?<=^|[\s.-])ASC\b', 'Matches release group ASC. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 37 ( update regular_expression "Asakura" )
+update "regular_expressions" set "pattern" = '^Asakura$' where "name" = 'Asakura' and "pattern" = '(?<=^|[\s.-])Asakura\b';
+-- --- END op 37
+
+-- --- BEGIN op 38 ( create regular_expression "ASC" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ASC', '^ASC$', 'Matches the release group ASC (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -375,10 +403,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ASC', 'Anime');
--- --- END op 31
+-- --- END op 38
 
--- --- BEGIN op 32 ( create regular_expression "Asenshi" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Asenshi', '(?<=^|[\s.-])Asenshi\b', 'Matches release group Asenshi. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 39 ( create regular_expression "Asenshi" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Asenshi', '^Asenshi$', 'Matches the release group Asenshi (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -387,10 +415,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Asenshi', 'Anime');
--- --- END op 32
+-- --- END op 39
 
--- --- BEGIN op 33 ( create regular_expression "AsukaRaws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AsukaRaws', '(?<=^|[\s.-])Asuka[ ._-]?Raws\b', 'Matches release group AsukaRaws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 40 ( create regular_expression "AsukaRaws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('AsukaRaws', '^Asuka[ ._-]?Raws$', 'Matches the release group AsukaRaws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -399,10 +427,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('AsukaRaws', 'Anime');
--- --- END op 33
+-- --- END op 40
 
--- --- BEGIN op 34 ( create regular_expression "ASW" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ASW', '(?<=^|[\s.-])ASW\b', 'Matches release group ASW. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 41 ( create regular_expression "ASW" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ASW', '^ASW$', 'Matches the release group ASW (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -411,10 +439,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ASW', 'Anime');
--- --- END op 34
+-- --- END op 41
 
--- --- BEGIN op 35 ( create regular_expression "B00BA" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('B00BA', '(?<=^|[\s.-])B00BA\b', 'Matches release group B00BA. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 42 ( create regular_expression "B00BA" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('B00BA', '^B00BA$', 'Matches the release group B00BA (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -423,10 +451,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('B00BA', 'Anime');
--- --- END op 35
+-- --- END op 42
 
--- --- BEGIN op 36 ( create regular_expression "Baws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Baws', '(?<=^|[\s.-])(Baws|McBalls)\b', 'Matches release group Baws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 43 ( create regular_expression "Baws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Baws', '^(?:Baws|McBalls)$', 'Matches the release group Baws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -435,10 +463,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Baws', 'Anime');
--- --- END op 36
+-- --- END op 43
 
--- --- BEGIN op 37 ( create regular_expression "BBT-RMX" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BBT-RMX', '(?<=^|[\s.-])BBT-RMX\b', 'Matches release group BBT-RMX. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 44 ( create regular_expression "BBT-RMX" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BBT-RMX', '^BBT-RMX$', 'Matches the release group BBT-RMX (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -447,10 +475,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('BBT-RMX', 'Anime');
--- --- END op 37
+-- --- END op 44
 
--- --- BEGIN op 38 ( create regular_expression "Beatrice" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Beatrice', '(?<=^|[\s.-])Beatrice\b', 'Matches release group Beatrice. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 45 ( create regular_expression "Beatrice" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Beatrice', '^Beatrice$', 'Matches the release group Beatrice (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -459,10 +487,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Beatrice', 'Anime');
--- --- END op 38
+-- --- END op 45
 
--- --- BEGIN op 39 ( create regular_expression "Beatrice-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Beatrice-Raws', '(?<=^|[\s.-])Beatrice[ ._-]?Raws\b', 'Matches release group Beatrice-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 46 ( create regular_expression "Beatrice-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Beatrice-Raws', '^Beatrice[ ._-]?Raws$', 'Matches the release group Beatrice-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -471,10 +499,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Beatrice-Raws', 'Anime');
--- --- END op 39
+-- --- END op 46
 
--- --- BEGIN op 40 ( create regular_expression "BiRJU" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BiRJU', '(?<=^|[\s.-])BiRJU\b', 'Matches release group BiRJU. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 47 ( create regular_expression "BiRJU" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BiRJU', '^BiRJU$', 'Matches the release group BiRJU (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -483,10 +511,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('BiRJU', 'Anime');
--- --- END op 40
+-- --- END op 47
 
--- --- BEGIN op 41 ( create regular_expression "BJX" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BJX', '(?<=^|[\s.-])BJX\b', 'Matches release group BJX. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 48 ( create regular_expression "BJX" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BJX', '^BJX$', 'Matches the release group BJX (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -495,10 +523,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('BJX', 'Anime');
--- --- END op 41
+-- --- END op 48
 
--- --- BEGIN op 42 ( create regular_expression "BKC" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BKC', '(?<=^|[\s.-])BKC\b', 'Matches release group BKC. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 49 ( create regular_expression "BKC" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BKC', '^BKC$', 'Matches the release group BKC (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -507,10 +535,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('BKC', 'Anime');
--- --- END op 42
+-- --- END op 49
 
--- --- BEGIN op 43 ( create regular_expression "BlackLuster" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BlackLuster', '(?<=^|[\s.-])BlackLuster\b', 'Matches release group BlackLuster. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 50 ( create regular_expression "BlackLuster" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BlackLuster', '^BlackLuster$', 'Matches the release group BlackLuster (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -519,10 +547,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('BlackLuster', 'Anime');
--- --- END op 43
+-- --- END op 50
 
--- --- BEGIN op 44 ( create regular_expression "BlackRose" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BlackRose', '(?<=^|[\s.-])BlackRose\b', 'Matches release group BlackRose. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 51 ( create regular_expression "BlackRose" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BlackRose', '^BlackRose$', 'Matches the release group BlackRose (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -531,10 +559,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('BlackRose', 'Anime');
--- --- END op 44
+-- --- END op 51
 
--- --- BEGIN op 45 ( create regular_expression "BlueLobster" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BlueLobster', '(?<=^|[\s.-])BlueLobster\b', 'Matches release group BlueLobster. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 52 ( create regular_expression "BlueLobster" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('BlueLobster', '^BlueLobster$', 'Matches the release group BlueLobster (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -543,10 +571,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('BlueLobster', 'Anime');
--- --- END op 45
+-- --- END op 52
 
--- --- BEGIN op 46 ( create regular_expression "Bolshevik" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Bolshevik', '(?<=^|[\s.-])Bolshevik\b', 'Matches release group Bolshevik. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 53 ( update regular_expression "BlurayDesuYo" )
+update "regular_expressions" set "pattern" = '^BlurayDesuYo$' where "name" = 'BlurayDesuYo' and "pattern" = '(?<=^|[\s.-])BlurayDesuYo\b';
+-- --- END op 53
+
+-- --- BEGIN op 54 ( create regular_expression "Bolshevik" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Bolshevik', '^Bolshevik$', 'Matches the release group Bolshevik (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -555,10 +587,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Bolshevik', 'Anime');
--- --- END op 46
+-- --- END op 54
 
--- --- BEGIN op 47 ( create regular_expression "bonkai77" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('bonkai77', '(?<=^|[\s.-])bonkai77\b', 'Matches release group bonkai77. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 55 ( create regular_expression "bonkai77" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('bonkai77', '^bonkai77$', 'Matches the release group bonkai77 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -567,10 +599,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('bonkai77', 'Anime');
--- --- END op 47
+-- --- END op 55
 
--- --- BEGIN op 48 ( create regular_expression "Brrrrrrr" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Brrrrrrr', '(?<=^|[\s.-])Brrrrrrr\b', 'Matches release group Brrrrrrr. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 56 ( create regular_expression "Brrrrrrr" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Brrrrrrr', '^Brrrrrrr$', 'Matches the release group Brrrrrrr (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -579,10 +611,18 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Brrrrrrr', 'Anime');
--- --- END op 48
+-- --- END op 56
 
--- --- BEGIN op 49 ( create regular_expression "CameEsp" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CameEsp', '(?<=^|[\s.-])CameEsp\b', 'Matches release group CameEsp. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 57 ( update regular_expression "Bunny-Apocalypse" )
+update "regular_expressions" set "pattern" = '^Bunny-Apocalypse$' where "name" = 'Bunny-Apocalypse' and "pattern" = '(?<=^|[\s.-])Bunny-Apocalypse\b';
+-- --- END op 57
+
+-- --- BEGIN op 58 ( update regular_expression "Cait-Sidhe" )
+update "regular_expressions" set "pattern" = '^Cait-Sidhe$' where "name" = 'Cait-Sidhe' and "pattern" = '(?<=^|[\s.-])Cait-Sidhe\b';
+-- --- END op 58
+
+-- --- BEGIN op 59 ( create regular_expression "CameEsp" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CameEsp', '^CameEsp$', 'Matches the release group CameEsp (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -591,10 +631,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('CameEsp', 'Anime');
--- --- END op 49
+-- --- END op 59
 
--- --- BEGIN op 50 ( create regular_expression "cappybara" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('cappybara', '(?<=^|[\s.-])cappybara\b', 'Matches release group cappybara. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 60 ( create regular_expression "cappybara" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('cappybara', '^cappybara$', 'Matches the release group cappybara (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -603,10 +643,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('cappybara', 'Anime');
--- --- END op 50
+-- --- END op 60
 
--- --- BEGIN op 51 ( create regular_expression "Cat66" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Cat66', '(?<=^|[\s.-])Cat66\b', 'Matches release group Cat66. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 61 ( create regular_expression "Cat66" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Cat66', '^Cat66$', 'Matches the release group Cat66 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -615,10 +655,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Cat66', 'Anime');
--- --- END op 51
+-- --- END op 61
 
--- --- BEGIN op 52 ( create regular_expression "CBB" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CBB', '(?<=^|[\s.-])CBB\b', 'Matches release group CBB. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 62 ( create regular_expression "CBB" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CBB', '^CBB$', 'Matches the release group CBB (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -627,10 +667,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('CBB', 'Anime');
--- --- END op 52
+-- --- END op 62
 
--- --- BEGIN op 53 ( create regular_expression "Cerberus" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Cerberus', '(?<=^|[\s.-])Cerberus\b', 'Matches release group Cerberus. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 63 ( update regular_expression "CBT" )
+update "regular_expressions" set "pattern" = '^CBT$' where "name" = 'CBT' and "pattern" = '(?<=^|[\s.-])CBT\b';
+-- --- END op 63
+
+-- --- BEGIN op 64 ( create regular_expression "Cerberus" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Cerberus', '^Cerberus$', 'Matches the release group Cerberus (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -639,10 +683,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Cerberus', 'Anime');
--- --- END op 53
+-- --- END op 64
 
--- --- BEGIN op 54 ( create regular_expression "Chimera" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Chimera', '(?<=^|[\s.-])Chimera\b', 'Matches release group Chimera. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 65 ( update regular_expression "Chihiro" )
+update "regular_expressions" set "pattern" = '^Chihiro$' where "name" = 'Chihiro' and "pattern" = '(?<=^|[\s.-])Chihiro\b';
+-- --- END op 65
+
+-- --- BEGIN op 66 ( create regular_expression "Chimera" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Chimera', '^Chimera$', 'Matches the release group Chimera (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -651,10 +699,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Chimera', 'Anime');
--- --- END op 54
+-- --- END op 66
 
--- --- BEGIN op 55 ( create regular_expression "ChucksMux" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ChucksMux', '(?<=^|[\s.-])ChucksMux\b', 'Matches release group ChucksMux. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 67 ( create regular_expression "ChucksMux" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ChucksMux', '^ChucksMux$', 'Matches the release group ChucksMux (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -663,10 +711,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ChucksMux', 'Anime');
--- --- END op 55
+-- --- END op 67
 
--- --- BEGIN op 56 ( create regular_expression "Cleo" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Cleo', '(?<=^|[\s.-])Cleo\b', 'Matches release group Cleo. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 68 ( create regular_expression "Cleo" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Cleo', '^Cleo$', 'Matches the release group Cleo (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -675,10 +723,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Cleo', 'Anime');
--- --- END op 56
+-- --- END op 68
 
--- --- BEGIN op 57 ( create regular_expression "Crow" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Crow', '(?<=^|[\s.-])Crow\b', 'Matches release group Crow. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 69 ( update regular_expression "Commie" )
+update "regular_expressions" set "pattern" = '^Commie$' where "name" = 'Commie' and "pattern" = '(?<=^|[\s.-])Commie\b';
+-- --- END op 69
+
+-- --- BEGIN op 70 ( create regular_expression "Crow" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Crow', '^Crow$', 'Matches the release group Crow (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -687,10 +739,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Crow', 'Anime');
--- --- END op 57
+-- --- END op 70
 
--- --- BEGIN op 58 ( create regular_expression "CRUCiBLE" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CRUCiBLE', '(?<=^|[\s.-])CRUCiBLE\b', 'Matches release group CRUCiBLE. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 71 ( create regular_expression "CRUCiBLE" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CRUCiBLE', '^CRUCiBLE$', 'Matches the release group CRUCiBLE (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -699,10 +751,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('CRUCiBLE', 'Anime');
--- --- END op 58
+-- --- END op 71
 
--- --- BEGIN op 59 ( create regular_expression "CsS" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CsS', '(?<=^|[\s.-])CsS\b', 'Matches release group CsS. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 72 ( create regular_expression "CsS" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CsS', '^CsS$', 'Matches the release group CsS (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -711,10 +763,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('CsS', 'Anime');
--- --- END op 59
+-- --- END op 72
 
--- --- BEGIN op 60 ( create regular_expression "CuaP" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CuaP', '(?<=^|[\s.-])CuaP\b', 'Matches release group CuaP. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 73 ( update regular_expression "CTR" )
+update "regular_expressions" set "pattern" = '^CTR$' where "name" = 'CTR' and "pattern" = '(?<=^|[\s.-])CTR\b';
+-- --- END op 73
+
+-- --- BEGIN op 74 ( create regular_expression "CuaP" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CuaP', '^CuaP$', 'Matches the release group CuaP (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -723,10 +779,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('CuaP', 'Anime');
--- --- END op 60
+-- --- END op 74
 
--- --- BEGIN op 61 ( create regular_expression "CUNNY" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CUNNY', '(?<=^|[\s.-])CUNNY\b', 'Matches release group CUNNY. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 75 ( create regular_expression "CUNNY" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CUNNY', '^CUNNY$', 'Matches the release group CUNNY (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -735,10 +791,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('CUNNY', 'Anime');
--- --- END op 61
+-- --- END op 75
 
--- --- BEGIN op 62 ( create regular_expression "Cunnysseur" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Cunnysseur', '(?<=^|[\s.-])Cunnysseur\b', 'Matches release group Cunnysseur. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 76 ( create regular_expression "Cunnysseur" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Cunnysseur', '^Cunnysseur$', 'Matches the release group Cunnysseur (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -747,10 +803,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Cunnysseur', 'Anime');
--- --- END op 62
+-- --- END op 76
 
--- --- BEGIN op 63 ( create regular_expression "Cyan" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Cyan', '(?<=^|[\s.-])Cyan\b', 'Matches release group Cyan. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 77 ( create regular_expression "Cyan" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Cyan', '^Cyan$', 'Matches the release group Cyan (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -759,10 +815,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Cyan', 'Anime');
--- --- END op 63
+-- --- END op 77
 
--- --- BEGIN op 64 ( create regular_expression "CyC" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CyC', '(?<=^|[\s.-])CyC\b', 'Matches release group CyC. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 78 ( create regular_expression "CyC" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('CyC', '^CyC$', 'Matches the release group CyC (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -771,10 +827,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('CyC', 'Anime');
--- --- END op 64
+-- --- END op 78
 
--- --- BEGIN op 65 ( create regular_expression "Cytox" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Cytox', '(?<=^|[\s.-])Cytox\b', 'Matches release group Cytox. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 79 ( create regular_expression "Cytox" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Cytox', '^Cytox$', 'Matches the release group Cytox (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -783,10 +839,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Cytox', 'Anime');
--- --- END op 65
+-- --- END op 79
 
--- --- BEGIN op 66 ( create regular_expression "D4C" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('D4C', '(?<=^|[\s.-])D4C\b', 'Matches release group D4C. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 80 ( create regular_expression "D4C" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('D4C', '^D4C$', 'Matches the release group D4C (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -795,10 +851,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('D4C', 'Anime');
--- --- END op 66
+-- --- END op 80
 
--- --- BEGIN op 67 ( create regular_expression "Daddy-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Daddy-Raws', '(?<=^|[\s.-])Daddy[ ._-]?Raws\b', 'Matches release group Daddy-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 81 ( create regular_expression "Daddy-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Daddy-Raws', '^Daddy[ ._-]?Raws$', 'Matches the release group Daddy-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -807,10 +863,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Daddy-Raws', 'Anime');
--- --- END op 67
+-- --- END op 81
 
--- --- BEGIN op 68 ( create regular_expression "DaddySubs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DaddySubs', '(?<=^|[\s.-])DaddySubs\b', 'Matches release group DaddySubs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 82 ( create regular_expression "DaddySubs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DaddySubs', '^DaddySubs$', 'Matches the release group DaddySubs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -819,10 +875,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DaddySubs', 'Anime');
--- --- END op 68
+-- --- END op 82
 
--- --- BEGIN op 69 ( create regular_expression "Dae" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Dae', '(?<=^|[\s.-])Dae\b', 'Matches release group Dae. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 83 ( create regular_expression "Dae" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Dae', '^Dae$', 'Matches the release group Dae (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -831,10 +887,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Dae', 'Anime');
--- --- END op 69
+-- --- END op 83
 
--- --- BEGIN op 70 ( create regular_expression "DameDesuYo" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DameDesuYo', '(?<=^|[\s.-])DameDesuYo\b', 'Matches release group DameDesuYo. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 84 ( create regular_expression "DameDesuYo" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DameDesuYo', '^DameDesuYo$', 'Matches the release group DameDesuYo (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -843,10 +899,22 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DameDesuYo', 'Anime');
--- --- END op 70
+-- --- END op 84
 
--- --- BEGIN op 71 ( create regular_expression "Datte13" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Datte13', '(?<=^|[\s.-])Datte13\b', 'Matches release group Datte13. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 85 ( create regular_expression "DARKFLiX (Anime)" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DARKFLiX (Anime)', '^DARKFLiX$', 'Matches the release group DARKFLiX (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+
+insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DARKFLiX (Anime)', 'Release Group');
+
+insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DARKFLiX (Anime)', 'Anime');
+-- --- END op 85
+
+-- --- BEGIN op 86 ( create regular_expression "Datte13" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Datte13', '^Datte13$', 'Matches the release group Datte13 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -855,10 +923,22 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Datte13', 'Anime');
--- --- END op 71
+-- --- END op 86
 
--- --- BEGIN op 72 ( create regular_expression "DBArabic" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DBArabic', '(?<=^|[\s.-])DBArabic\b', 'Matches release group DBArabic. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 87 ( create regular_expression "DB (Anime)" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DB (Anime)', '^DB$', 'Matches the release group DB (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+
+insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DB (Anime)', 'Release Group');
+
+insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DB (Anime)', 'Anime');
+-- --- END op 87
+
+-- --- BEGIN op 88 ( create regular_expression "DBArabic" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DBArabic', '^DBArabic$', 'Matches the release group DBArabic (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -867,10 +947,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DBArabic', 'Anime');
--- --- END op 72
+-- --- END op 88
 
--- --- BEGIN op 73 ( create regular_expression "Deadmau- RAWS" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Deadmau- RAWS', '(?<=^|[\s.-])Deadmau- RAWS\b', 'Matches release group Deadmau- RAWS. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 89 ( create regular_expression "Deadmau- RAWS" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Deadmau- RAWS', '^Deadmau- RAWS$', 'Matches the release group Deadmau- RAWS (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -879,10 +959,18 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Deadmau- RAWS', 'Anime');
--- --- END op 73
+-- --- END op 89
 
--- --- BEGIN op 74 ( create regular_expression "DemiHuman" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DemiHuman', '(?<=^|[\s.-])DemiHuman\b', 'Matches release group DemiHuman. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 90 ( update regular_expression "deanzel" )
+update "regular_expressions" set "pattern" = '^deanzel$' where "name" = 'deanzel' and "pattern" = '(?<=^|[\s.-])deanzel\b';
+-- --- END op 90
+
+-- --- BEGIN op 91 ( update regular_expression "Dekinai" )
+update "regular_expressions" set "pattern" = '^Dekinai$' where "name" = 'Dekinai' and "pattern" = '(?<=^|[\s.-])Dekinai\b';
+-- --- END op 91
+
+-- --- BEGIN op 92 ( create regular_expression "DemiHuman" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DemiHuman', '^DemiHuman$', 'Matches the release group DemiHuman (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -891,10 +979,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DemiHuman', 'Anime');
--- --- END op 74
+-- --- END op 92
 
--- --- BEGIN op 75 ( create regular_expression "derp" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('derp', '(?<=^|[\s.-])derp\b', 'Matches release group derp. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 93 ( create regular_expression "derp" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('derp', '^derp$', 'Matches the release group derp (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -903,10 +991,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('derp', 'Anime');
--- --- END op 75
+-- --- END op 93
 
--- --- BEGIN op 76 ( create regular_expression "DIY" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DIY', '(?<=^|[\s.-])DIY\b', 'Matches release group DIY. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 94 ( create regular_expression "DIY" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DIY', '^DIY$', 'Matches the release group DIY (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -915,10 +1003,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DIY', 'Anime');
--- --- END op 76
+-- --- END op 94
 
--- --- BEGIN op 77 ( create regular_expression "DKB" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DKB', '(?<=^|[\s.-])DKB\b', 'Matches release group DKB. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 95 ( create regular_expression "DKB" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DKB', '^DKB$', 'Matches the release group DKB (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -927,10 +1015,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DKB', 'Anime');
--- --- END op 77
+-- --- END op 95
 
--- --- BEGIN op 78 ( create regular_expression "Doc" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Doc', '(?<=^|[\s.-])Doc\b', 'Matches release group Doc. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 96 ( create regular_expression "Doc" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Doc', '^Doc$', 'Matches the release group Doc (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -939,10 +1027,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Doc', 'Anime');
--- --- END op 78
+-- --- END op 96
 
--- --- BEGIN op 79 ( create regular_expression "Dooky" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Dooky', '(?<=^|[\s.-])Dooky\b', 'Matches release group Dooky. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 97 ( update regular_expression "Doki" )
+update "regular_expressions" set "pattern" = '^Doki$' where "name" = 'Doki' and "pattern" = '(?<=^|[\s.-])Doki\b';
+-- --- END op 97
+
+-- --- BEGIN op 98 ( create regular_expression "Dooky" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Dooky', '^Dooky$', 'Matches the release group Dooky (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -951,10 +1043,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Dooky', 'Anime');
--- --- END op 79
+-- --- END op 98
 
--- --- BEGIN op 80 ( create regular_expression "DP" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DP', '(?<=^|[\s.-])DP\b', 'Matches release group DP. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 99 ( create regular_expression "DP" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DP', '^DP$', 'Matches the release group DP (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -963,10 +1055,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DP', 'Anime');
--- --- END op 80
+-- --- END op 99
 
--- --- BEGIN op 81 ( create regular_expression "Dragon-Releases" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Dragon-Releases', '(?<=^|[\s.-])Dragon-Releases\b', 'Matches release group Dragon-Releases. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 100 ( update regular_expression "Drag" )
+update "regular_expressions" set "pattern" = '^Drag$' where "name" = 'Drag' and "pattern" = '(?<=^|[\s.-])Drag\b';
+-- --- END op 100
+
+-- --- BEGIN op 101 ( create regular_expression "Dragon-Releases" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Dragon-Releases', '^Dragon-Releases$', 'Matches the release group Dragon-Releases (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -975,10 +1071,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Dragon-Releases', 'Anime');
--- --- END op 81
+-- --- END op 101
 
--- --- BEGIN op 82 ( create regular_expression "DragsterPS" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DragsterPS', '(?<=^|[\s.-])DragsterPS\b', 'Matches release group DragsterPS. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 102 ( create regular_expression "DragsterPS" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DragsterPS', '^DragsterPS$', 'Matches the release group DragsterPS (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -987,10 +1083,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DragsterPS', 'Anime');
--- --- END op 82
+-- --- END op 102
 
--- --- BEGIN op 83 ( create regular_expression "DsunS" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DsunS', '(?<=^|[\s.-])DsunS\b', 'Matches release group DsunS. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 103 ( create regular_expression "DsunS" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('DsunS', '^DsunS$', 'Matches the release group DsunS (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -999,10 +1095,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('DsunS', 'Anime');
--- --- END op 83
+-- --- END op 103
 
--- --- BEGIN op 84 ( create regular_expression "EDGE" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('EDGE', '(?<=^|[\s.-])EDGE\b', 'Matches release group EDGE. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 104 ( create regular_expression "EDGE" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('EDGE', '^EDGE$', 'Matches the release group EDGE (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1011,10 +1107,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('EDGE', 'Anime');
--- --- END op 84
+-- --- END op 104
 
--- --- BEGIN op 85 ( create regular_expression "EJF" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('EJF', '(?<=^|[\s.-])EJF\b', 'Matches release group EJF. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 105 ( create regular_expression "EJF" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('EJF', '^EJF$', 'Matches the release group EJF (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1023,10 +1119,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('EJF', 'Anime');
--- --- END op 85
+-- --- END op 105
 
--- --- BEGIN op 86 ( create regular_expression "eldon" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('eldon', '(?<=^|[\s.-])eldon\b', 'Matches release group eldon. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 106 ( create regular_expression "eldon" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('eldon', '^eldon$', 'Matches the release group eldon (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1035,10 +1131,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('eldon', 'Anime');
--- --- END op 86
+-- --- END op 106
 
--- --- BEGIN op 87 ( create regular_expression "EMBER" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('EMBER', '(?<=^|[\s.-])EMBER\b', 'Matches release group EMBER. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 107 ( create regular_expression "EMBER" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('EMBER', '^EMBER$', 'Matches the release group EMBER (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1047,10 +1143,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('EMBER', 'Anime');
--- --- END op 87
+-- --- END op 107
 
--- --- BEGIN op 88 ( create regular_expression "Emmid" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Emmid', '(?<=^|[\s.-])Emmid\b', 'Matches release group Emmid. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 108 ( create regular_expression "Emmid" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Emmid', '^Emmid$', 'Matches the release group Emmid (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1059,22 +1155,22 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Emmid', 'Anime');
--- --- END op 88
+-- --- END op 108
 
--- --- BEGIN op 89 ( create regular_expression "Exiled-Destiny (Anime)" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Exiled-Destiny (Anime)', '(?<=^|[\s.-])(Exiled-Destiny|E-D)\b', 'Matches release group Exiled-Destiny. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 109 ( update regular_expression "Erai-Raws" )
+update "regular_expressions" set "pattern" = '^Erai-Raws$' where "name" = 'Erai-Raws' and "pattern" = '(?<=^|[\s.-])Erai-Raws\b';
+-- --- END op 109
 
-insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
+-- --- BEGIN op 110 ( update regular_expression "Exiled-Destiny" )
+update "regular_expressions" set "pattern" = '^(?:Exiled-Destiny|E-D)$' where "name" = 'Exiled-Destiny' and "pattern" = '(?<=^|[\s.-])Exiled-Destiny\b';
+-- --- END op 110
 
-INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Exiled-Destiny (Anime)', 'Release Group');
+-- --- BEGIN op 111 ( update regular_expression "EXP" )
+update "regular_expressions" set "pattern" = '^EXP$' where "name" = 'EXP' and "pattern" = '(?<=^|[\s.-])EXP\b';
+-- --- END op 111
 
-insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
-
-INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Exiled-Destiny (Anime)', 'Anime');
--- --- END op 89
-
--- --- BEGIN op 90 ( create regular_expression "ExREN" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ExREN', '(?<=^|[\s.-])ExREN\b', 'Matches release group ExREN. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 112 ( create regular_expression "ExREN" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ExREN', '^ExREN$', 'Matches the release group ExREN (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1083,10 +1179,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ExREN', 'Anime');
--- --- END op 90
+-- --- END op 112
 
--- --- BEGIN op 91 ( create regular_expression "FateSucks" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('FateSucks', '(?<=^|[\s.-])FateSucks\b', 'Matches release group FateSucks. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 113 ( create regular_expression "FateSucks" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('FateSucks', '^FateSucks$', 'Matches the release group FateSucks (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1095,10 +1191,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('FateSucks', 'Anime');
--- --- END op 91
+-- --- END op 113
 
--- --- BEGIN op 92 ( create regular_expression "FAV" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('FAV', '(?<=^|[\s.-])FAV\b', 'Matches release group FAV. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 114 ( create regular_expression "FAV" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('FAV', '^FAV$', 'Matches the release group FAV (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1107,10 +1203,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('FAV', 'Anime');
--- --- END op 92
+-- --- END op 114
 
--- --- BEGIN op 93 ( create regular_expression "fig" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('fig', '(?<=^|[\s.-])fig\b', 'Matches release group fig. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 115 ( update regular_expression "FFF" )
+update "regular_expressions" set "pattern" = '^FFF$' where "name" = 'FFF' and "pattern" = '(?<=^|[\s.-])FFF\b';
+-- --- END op 115
+
+-- --- BEGIN op 116 ( create regular_expression "fig" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('fig', '^fig$', 'Matches the release group fig (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1119,10 +1219,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('fig', 'Anime');
--- --- END op 93
+-- --- END op 116
 
--- --- BEGIN op 94 ( create regular_expression "Fish" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Fish', '(?<=^|[\s.-])((Baked|Dead|Space)Fish)\b', 'Matches release group Fish. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 117 ( update regular_expression "Final8" )
+update "regular_expressions" set "pattern" = '^Final8$' where "name" = 'Final8' and "pattern" = '(?<=^|[\s.-])Final8\b';
+-- --- END op 117
+
+-- --- BEGIN op 118 ( create regular_expression "Fish" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Fish', '^(?:(Baked|Dead|Space)Fish)$', 'Matches the release group Fish (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1131,10 +1235,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Fish', 'Anime');
--- --- END op 94
+-- --- END op 118
 
--- --- BEGIN op 95 ( create regular_expression "FLE" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('FLE', '(?<=^|[\s.-])FLE\b', 'Matches release group FLE. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 119 ( create regular_expression "FLE" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('FLE', '^FLE$', 'Matches the release group FLE (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1143,10 +1247,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('FLE', 'Anime');
--- --- END op 95
+-- --- END op 119
 
--- --- BEGIN op 96 ( create regular_expression "Foxtrot" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Foxtrot', '(?<=^|[\s.-])Foxtrot\b', 'Matches release group Foxtrot. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 120 ( update regular_expression "Flugel" )
+update "regular_expressions" set "pattern" = '^Flugel$' where "name" = 'Flugel' and "pattern" = '(?<=^|[\s.-])Flugel\b';
+-- --- END op 120
+
+-- --- BEGIN op 121 ( create regular_expression "Foxtrot" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Foxtrot', '^Foxtrot$', 'Matches the release group Foxtrot (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1155,10 +1263,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Foxtrot', 'Anime');
--- --- END op 96
+-- --- END op 121
 
--- --- BEGIN op 97 ( create regular_expression "Freehold" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Freehold', '(?<=^|[\s.-])Freehold\b', 'Matches release group Freehold. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 122 ( create regular_expression "Freehold" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Freehold', '^Freehold$', 'Matches the release group Freehold (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1167,10 +1275,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Freehold', 'Anime');
--- --- END op 97
+-- --- END op 122
 
--- --- BEGIN op 98 ( create regular_expression "Fumi-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Fumi-Raws', '(?<=^|[\s.-])Fumi[ ._-]?Raws\b', 'Matches release group Fumi-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 123 ( create regular_expression "Fumi-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Fumi-Raws', '^Fumi[ ._-]?Raws$', 'Matches the release group Fumi-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1179,10 +1287,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Fumi-Raws', 'Anime');
--- --- END op 98
+-- --- END op 123
 
--- --- BEGIN op 99 ( create regular_expression "FunArts" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('FunArts', '(?<=^|[\s.-])FunArts\b', 'Matches release group FunArts. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 124 ( create regular_expression "FunArts" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('FunArts', '^FunArts$', 'Matches the release group FunArts (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1191,10 +1299,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('FunArts', 'Anime');
--- --- END op 99
+-- --- END op 124
 
--- --- BEGIN op 100 ( create regular_expression "Gao" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Gao', '(?<=^|[\s.-])Gao\b', 'Matches release group Gao. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 125 ( create regular_expression "Gao" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Gao', '^Gao$', 'Matches the release group Gao (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1203,10 +1311,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Gao', 'Anime');
--- --- END op 100
+-- --- END op 125
 
--- --- BEGIN op 101 ( create regular_expression "Geonope" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Geonope', '(?<=^|[\s.-])Geonope\b', 'Matches release group Geonope. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 126 ( create regular_expression "Geonope" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Geonope', '^Geonope$', 'Matches the release group Geonope (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1215,10 +1323,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Geonope', 'Anime');
--- --- END op 101
+-- --- END op 126
 
--- --- BEGIN op 102 ( create regular_expression "GERMini" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GERMini', '(?<=^|[\s.-])GERMini\b', 'Matches release group GERMini. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 127 ( create regular_expression "GERMini" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GERMini', '^GERMini$', 'Matches the release group GERMini (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1227,10 +1335,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('GERMini', 'Anime');
--- --- END op 102
+-- --- END op 127
 
--- --- BEGIN op 103 ( create regular_expression "GetItTwisted" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GetItTwisted', '(?<=^|[\s.-])GetItTwisted\b', 'Matches release group GetItTwisted. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 128 ( create regular_expression "GetItTwisted" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GetItTwisted', '^GetItTwisted$', 'Matches the release group GetItTwisted (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1239,10 +1347,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('GetItTwisted', 'Anime');
--- --- END op 103
+-- --- END op 128
 
--- --- BEGIN op 104 ( create regular_expression "GHOST" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GHOST', '(?<=^|[\s.-])GHOST\b', 'Matches release group GHOST. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 129 ( create regular_expression "GHOST" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GHOST', '^GHOST$', 'Matches the release group GHOST (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1251,10 +1359,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('GHOST', 'Anime');
--- --- END op 104
+-- --- END op 129
 
--- --- BEGIN op 105 ( create regular_expression "GHS" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GHS', '(?<=^|[\s.-])GHS\b', 'Matches release group GHS. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 130 ( create regular_expression "GHS" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GHS', '^GHS$', 'Matches the release group GHS (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1263,10 +1371,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('GHS', 'Anime');
--- --- END op 105
+-- --- END op 130
 
--- --- BEGIN op 106 ( create regular_expression "GJM" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GJM', '(?<=^|[\s.-])GJM\b', 'Matches release group GJM. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 131 ( create regular_expression "GJM" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GJM', '^GJM$', 'Matches the release group GJM (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1275,10 +1383,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('GJM', 'Anime');
--- --- END op 106
+-- --- END op 131
 
--- --- BEGIN op 107 ( create regular_expression "grimf" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('grimf', '(?<=^|[\s.-])grimf\b', 'Matches release group grimf. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 132 ( create regular_expression "grimf" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('grimf', '^grimf$', 'Matches the release group grimf (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1287,10 +1395,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('grimf', 'Anime');
--- --- END op 107
+-- --- END op 132
 
--- --- BEGIN op 108 ( create regular_expression "GSK_kun" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GSK_kun', '(?<=^|[\s.-])GSK_kun\b', 'Matches release group GSK_kun. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 133 ( create regular_expression "GSK_kun" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GSK_kun', '^GSK_kun$', 'Matches the release group GSK_kun (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1299,10 +1407,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('GSK_kun', 'Anime');
--- --- END op 108
+-- --- END op 133
 
--- --- BEGIN op 109 ( create regular_expression "GST" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GST', '(?<=^|[\s.-])GST\b', 'Matches release group GST. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 134 ( create regular_expression "GST" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('GST', '^GST$', 'Matches the release group GST (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1311,10 +1419,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('GST', 'Anime');
--- --- END op 109
+-- --- END op 134
 
--- --- BEGIN op 110 ( create regular_expression "Hakata Ramen" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Hakata Ramen', '(?<=^|[\s.-])Hakata Ramen\b', 'Matches release group Hakata Ramen. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 135 ( create regular_expression "Hakata Ramen" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Hakata Ramen', '^Hakata Ramen$', 'Matches the release group Hakata Ramen (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1323,10 +1431,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Hakata Ramen', 'Anime');
--- --- END op 110
+-- --- END op 135
 
--- --- BEGIN op 111 ( create regular_expression "Half-Baked" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Half-Baked', '(?<=^|[\s.-])Half-Baked\b', 'Matches release group Half-Baked. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 136 ( create regular_expression "Half-Baked" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Half-Baked', '^Half-Baked$', 'Matches the release group Half-Baked (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1335,10 +1443,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Half-Baked', 'Anime');
--- --- END op 111
+-- --- END op 136
 
--- --- BEGIN op 112 ( create regular_expression "Hall_of_C" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Hall_of_C', '(?<=^|[\s.-])Hall_of_C\b', 'Matches release group Hall_of_C. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 137 ( create regular_expression "Hall_of_C" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Hall_of_C', '^Hall_of_C$', 'Matches the release group Hall_of_C (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1347,10 +1455,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Hall_of_C', 'Anime');
--- --- END op 112
+-- --- END op 137
 
--- --- BEGIN op 113 ( create regular_expression "Hark0N" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Hark0N', '(?<=^|[\s.-])Hark0N\b', 'Matches release group Hark0N. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 138 ( create regular_expression "Hark0N" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Hark0N', '^Hark0N$', 'Matches the release group Hark0N (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1359,10 +1467,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Hark0N', 'Anime');
--- --- END op 113
+-- --- END op 138
 
--- --- BEGIN op 114 ( create regular_expression "HatSubs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('HatSubs', '(?<=^|[\s.-])HatSubs\b', 'Matches release group HatSubs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 139 ( create regular_expression "HatSubs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('HatSubs', '^HatSubs$', 'Matches the release group HatSubs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1371,10 +1479,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('HatSubs', 'Anime');
--- --- END op 114
+-- --- END op 139
 
--- --- BEGIN op 115 ( create regular_expression "Hatsuyuki" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Hatsuyuki', '(?<=^|[\s.-])Hatsuyuki\b', 'Matches release group Hatsuyuki. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 140 ( create regular_expression "Hatsuyuki" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Hatsuyuki', '^Hatsuyuki$', 'Matches the release group Hatsuyuki (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1383,10 +1491,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Hatsuyuki', 'Anime');
--- --- END op 115
+-- --- END op 140
 
--- --- BEGIN op 116 ( create regular_expression "HAV1T" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('HAV1T', '(?<=^|[\s.-])HAV1T\b', 'Matches release group HAV1T. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 141 ( create regular_expression "HAV1T" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('HAV1T', '^HAV1T$', 'Matches the release group HAV1T (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1395,10 +1503,18 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('HAV1T', 'Anime');
--- --- END op 116
+-- --- END op 141
 
--- --- BEGIN op 117 ( create regular_expression "HENiL" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('HENiL', '(?<=^|[\s.-])HENiL\b', 'Matches release group HENiL. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 142 ( update regular_expression "hchcsen" )
+update "regular_expressions" set "pattern" = '^hchcsen$' where "name" = 'hchcsen' and "pattern" = '(?<=^|[\s.-])hchcsen\b';
+-- --- END op 142
+
+-- --- BEGIN op 143 ( update regular_expression "Headpatter" )
+update "regular_expressions" set "pattern" = '^Headpatter$' where "name" = 'Headpatter' and "pattern" = '(?<=^|[\s.-])Headpatter\b';
+-- --- END op 143
+
+-- --- BEGIN op 144 ( create regular_expression "HENiL" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('HENiL', '^HENiL$', 'Matches the release group HENiL (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1407,10 +1523,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('HENiL', 'Anime');
--- --- END op 117
+-- --- END op 144
 
--- --- BEGIN op 118 ( create regular_expression "Hitoku" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Hitoku', '(?<=^|[\s.-])Hitoku\b', 'Matches release group Hitoku. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 145 ( create regular_expression "Hitoku" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Hitoku', '^Hitoku$', 'Matches the release group Hitoku (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1419,10 +1535,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Hitoku', 'Anime');
--- --- END op 118
+-- --- END op 145
 
--- --- BEGIN op 119 ( create regular_expression "HollowRoxas" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('HollowRoxas', '(?<=^|[\s.-])HollowRoxas\b', 'Matches release group HollowRoxas. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 146 ( create regular_expression "HollowRoxas" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('HollowRoxas', '^HollowRoxas$', 'Matches the release group HollowRoxas (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1431,10 +1547,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('HollowRoxas', 'Anime');
--- --- END op 119
+-- --- END op 146
 
--- --- BEGIN op 120 ( create regular_expression "HorribleRips" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('HorribleRips', '(?<=^|[\s.-])HorribleRips\b', 'Matches release group HorribleRips. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 147 ( update regular_expression "Holomux" )
+update "regular_expressions" set "pattern" = '^Holomux$' where "name" = 'Holomux' and "pattern" = '(?<=^|[\s.-])Holomux\b';
+-- --- END op 147
+
+-- --- BEGIN op 148 ( create regular_expression "HorribleRips" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('HorribleRips', '^HorribleRips$', 'Matches the release group HorribleRips (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1443,10 +1563,30 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('HorribleRips', 'Anime');
--- --- END op 120
+-- --- END op 148
 
--- --- BEGIN op 121 ( create regular_expression "iAHD" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('iAHD', '(?<=^|[\s.-])iAHD\b', 'Matches release group iAHD. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 149 ( update regular_expression "HorribleSubs" )
+update "regular_expressions" set "pattern" = '^HorribleSubs$' where "name" = 'HorribleSubs' and "pattern" = '(?<=^|[\s.-])HorribleSubs\b';
+-- --- END op 149
+
+-- --- BEGIN op 150 ( create regular_expression "HR (Anime)" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('HR (Anime)', '^HR$', 'Matches the release group HR (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+
+insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('HR (Anime)', 'Release Group');
+
+insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('HR (Anime)', 'Anime');
+-- --- END op 150
+
+-- --- BEGIN op 151 ( update regular_expression "hydes" )
+update "regular_expressions" set "pattern" = '^hydes$' where "name" = 'hydes' and "pattern" = '(?<=^|[\s.-])hydes\b';
+-- --- END op 151
+
+-- --- BEGIN op 152 ( create regular_expression "iAHD" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('iAHD', '^iAHD$', 'Matches the release group iAHD (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1455,10 +1595,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('iAHD', 'Anime');
--- --- END op 121
+-- --- END op 152
 
--- --- BEGIN op 122 ( create regular_expression "ICEBLUE" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ICEBLUE', '(?<=^|[\s.-])ICEBLUE\b', 'Matches release group ICEBLUE. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 153 ( create regular_expression "ICEBLUE" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ICEBLUE', '^ICEBLUE$', 'Matches the release group ICEBLUE (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1467,10 +1607,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ICEBLUE', 'Anime');
--- --- END op 122
+-- --- END op 153
 
--- --- BEGIN op 123 ( create regular_expression "iKaos" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('iKaos', '(?<=^|[\s.-])iKaos\b', 'Matches release group iKaos. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 154 ( update regular_expression "IK" )
+update "regular_expressions" set "pattern" = '^IK$' where "name" = 'IK' and "pattern" = '(?<=^|[\s.-])IK\b';
+-- --- END op 154
+
+-- --- BEGIN op 155 ( create regular_expression "iKaos" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('iKaos', '^iKaos$', 'Matches the release group iKaos (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1479,10 +1623,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('iKaos', 'Anime');
--- --- END op 123
+-- --- END op 155
 
--- --- BEGIN op 124 ( create regular_expression "inid4c" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('inid4c', '(?<=^|[\s.-])inid4c\b', 'Matches release group inid4c. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 156 ( create regular_expression "inid4c" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('inid4c', '^inid4c$', 'Matches the release group inid4c (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1491,10 +1635,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('inid4c', 'Anime');
--- --- END op 124
+-- --- END op 156
 
--- --- BEGIN op 125 ( create regular_expression "Inka-Subs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Inka-Subs', '(?<=^|[\s.-])Inka-Subs\b', 'Matches release group Inka-Subs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 157 ( create regular_expression "Inka-Subs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Inka-Subs', '^Inka-Subs$', 'Matches the release group Inka-Subs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1503,10 +1647,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Inka-Subs', 'Anime');
--- --- END op 125
+-- --- END op 157
 
--- --- BEGIN op 126 ( create regular_expression "iPUNISHER" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('iPUNISHER', '(?<=^|[\s.-])iPUNISHER\b', 'Matches release group iPUNISHER. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 158 ( create regular_expression "iPUNISHER" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('iPUNISHER', '^iPUNISHER$', 'Matches the release group iPUNISHER (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1515,10 +1659,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('iPUNISHER', 'Anime');
--- --- END op 126
+-- --- END op 158
 
--- --- BEGIN op 127 ( create regular_expression "IrizaRaws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('IrizaRaws', '(?<=^|[\s.-])Iriza[ ._-]?Raws\b', 'Matches release group IrizaRaws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 159 ( create regular_expression "IrizaRaws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('IrizaRaws', '^Iriza[ ._-]?Raws$', 'Matches the release group IrizaRaws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1527,10 +1671,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('IrizaRaws', 'Anime');
--- --- END op 127
+-- --- END op 159
 
--- --- BEGIN op 128 ( create regular_expression "JacobSwaggedUp" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('JacobSwaggedUp', '(?<=^|[\s.-])JacobSwaggedUp\b', 'Matches release group JacobSwaggedUp. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 160 ( update regular_expression "Iznjie Biznjie" )
+update "regular_expressions" set "pattern" = '^Iznjie Biznjie$' where "name" = 'Iznjie Biznjie' and "pattern" = '(?<=^|[\s.-])Iznjie Biznjie\b';
+-- --- END op 160
+
+-- --- BEGIN op 161 ( create regular_expression "JacobSwaggedUp" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('JacobSwaggedUp', '^JacobSwaggedUp$', 'Matches the release group JacobSwaggedUp (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1539,10 +1687,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('JacobSwaggedUp', 'Anime');
--- --- END op 128
+-- --- END op 161
 
--- --- BEGIN op 129 ( create regular_expression "Johnny-englishsubs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Johnny-englishsubs', '(?<=^|[\s.-])Johnny-englishsubs\b', 'Matches release group Johnny-englishsubs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 162 ( create regular_expression "Johnny-englishsubs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Johnny-englishsubs', '^Johnny-englishsubs$', 'Matches the release group Johnny-englishsubs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1551,10 +1699,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Johnny-englishsubs', 'Anime');
--- --- END op 129
+-- --- END op 162
 
--- --- BEGIN op 130 ( create regular_expression "JOHNTiTOR" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('JOHNTiTOR', '(?<=^|[\s.-])JOHNTiTOR\b', 'Matches release group JOHNTiTOR. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 163 ( create regular_expression "JOHNTiTOR" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('JOHNTiTOR', '^JOHNTiTOR$', 'Matches the release group JOHNTiTOR (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1563,10 +1711,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('JOHNTiTOR', 'Anime');
--- --- END op 130
+-- --- END op 163
 
--- --- BEGIN op 131 ( create regular_expression "Judas" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Judas', '(?<=^|[\s.-])Judas\b', 'Matches release group Judas. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 164 ( create regular_expression "Judas" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Judas', '^Judas$', 'Matches the release group Judas (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1575,10 +1723,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Judas', 'Anime');
--- --- END op 131
+-- --- END op 164
 
--- --- BEGIN op 132 ( create regular_expression "Judgement" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Judgement', '(?<=^|[\s.-])Judgement\b', 'Matches release group Judgement. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 165 ( create regular_expression "Judgement" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Judgement', '^Judgement$', 'Matches the release group Judgement (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1587,10 +1735,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Judgement', 'Anime');
--- --- END op 132
+-- --- END op 165
 
--- --- BEGIN op 133 ( create regular_expression "JySzE" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('JySzE', '(?<=^|[\s.-])JySzE\b', 'Matches release group JySzE. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 166 ( create regular_expression "JySzE" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('JySzE', '^JySzE$', 'Matches the release group JySzE (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1599,10 +1747,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('JySzE', 'Anime');
--- --- END op 133
+-- --- END op 166
 
--- --- BEGIN op 134 ( create regular_expression "Kaleido-subs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kaleido-subs', '(?<=^|[\s.-])Kaleido-subs\b', 'Matches release group Kaleido-subs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 167 ( update regular_expression "Kaleido" )
+update "regular_expressions" set "pattern" = '^Kaleido$' where "name" = 'Kaleido' and "pattern" = '(?<=^|[\s.-])Kaleido\b';
+-- --- END op 167
+
+-- --- BEGIN op 168 ( create regular_expression "Kaleido-subs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kaleido-subs', '^Kaleido-subs$', 'Matches the release group Kaleido-subs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1611,10 +1763,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Kaleido-subs', 'Anime');
--- --- END op 134
+-- --- END op 168
 
--- --- BEGIN op 135 ( create regular_expression "Kallango" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kallango', '(?<=^|[\s.-])Kallango\b', 'Matches release group Kallango. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 169 ( create regular_expression "Kallango" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kallango', '^Kallango$', 'Matches the release group Kallango (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1623,10 +1775,26 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Kallango', 'Anime');
--- --- END op 135
+-- --- END op 169
 
--- --- BEGIN op 136 ( create regular_expression "Kanjouteki" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kanjouteki', '(?<=^|[\s.-])Kanjouteki\b', 'Matches release group Kanjouteki. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 170 ( update regular_expression "Kametsu" )
+update "regular_expressions" set "pattern" = '^Kametsu$' where "name" = 'Kametsu' and "pattern" = '(?<=^|[\s.-])Kametsu\b';
+-- --- END op 170
+
+-- --- BEGIN op 171 ( create regular_expression "KAN3D2M (Anime)" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('KAN3D2M (Anime)', '^KAN3D2M$', 'Matches the release group KAN3D2M (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+
+insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('KAN3D2M (Anime)', 'Release Group');
+
+insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('KAN3D2M (Anime)', 'Anime');
+-- --- END op 171
+
+-- --- BEGIN op 172 ( create regular_expression "Kanjouteki" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kanjouteki', '^Kanjouteki$', 'Matches the release group Kanjouteki (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1635,10 +1803,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Kanjouteki', 'Anime');
--- --- END op 136
+-- --- END op 172
 
--- --- BEGIN op 137 ( create regular_expression "Kantai" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kantai', '(?<=^|[\s.-])Kantai\b', 'Matches release group Kantai. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 173 ( create regular_expression "Kantai" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kantai', '^Kantai$', 'Matches the release group Kantai (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1647,10 +1815,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Kantai', 'Anime');
--- --- END op 137
+-- --- END op 173
 
--- --- BEGIN op 138 ( create regular_expression "karios" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('karios', '(?<=^|[\s.-])karios\b', 'Matches release group karios. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 174 ( create regular_expression "karios" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('karios', '^karios$', 'Matches the release group karios (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1659,10 +1827,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('karios', 'Anime');
--- --- END op 138
+-- --- END op 174
 
--- --- BEGIN op 139 ( create regular_expression "Kawaiika-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kawaiika-Raws', '(?<=^|[\s.-])Kawaiika[ ._-]?Raws\b', 'Matches release group Kawaiika-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 175 ( create regular_expression "Kawaiika-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kawaiika-Raws', '^Kawaiika[ ._-]?Raws$', 'Matches the release group Kawaiika-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1671,10 +1839,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Kawaiika-Raws', 'Anime');
--- --- END op 139
+-- --- END op 175
 
--- --- BEGIN op 140 ( create regular_expression "KawaSubs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('KawaSubs', '(?<=^|[\s.-])KawaSubs\b', 'Matches release group KawaSubs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 176 ( create regular_expression "KawaSubs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('KawaSubs', '^KawaSubs$', 'Matches the release group KawaSubs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1683,10 +1851,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('KawaSubs', 'Anime');
--- --- END op 140
+-- --- END op 176
 
--- --- BEGIN op 141 ( create regular_expression "Kawatare" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kawatare', '(?<=^|[\s.-])Kawatare\b', 'Matches release group Kawatare. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 177 ( create regular_expression "Kawatare" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kawatare', '^Kawatare$', 'Matches the release group Kawatare (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1695,10 +1863,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Kawatare', 'Anime');
--- --- END op 141
+-- --- END op 177
 
--- --- BEGIN op 142 ( create regular_expression "KEKMASTERS" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('KEKMASTERS', '(?<=^|[\s.-])KEKMASTERS\b', 'Matches release group KEKMASTERS. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 178 ( create regular_expression "KEKMASTERS" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('KEKMASTERS', '^KEKMASTERS$', 'Matches the release group KEKMASTERS (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1707,10 +1875,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('KEKMASTERS', 'Anime');
--- --- END op 142
+-- --- END op 178
 
--- --- BEGIN op 143 ( create regular_expression "Kirion" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kirion', '(?<=^|[\s.-])Kirion\b', 'Matches release group Kirion. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 179 ( update regular_expression "KH" )
+update "regular_expressions" set "pattern" = '^KH$' where "name" = 'KH' and "pattern" = '(?<=^|[\s.-])KH\b';
+-- --- END op 179
+
+-- --- BEGIN op 180 ( create regular_expression "Kirion" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kirion', '^Kirion$', 'Matches the release group Kirion (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1719,10 +1891,22 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Kirion', 'Anime');
--- --- END op 143
+-- --- END op 180
 
--- --- BEGIN op 144 ( create regular_expression "KiyoshiStar" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('KiyoshiStar', '(?<=^|[\s.-])(KS|KiyoshiStar)\b', 'Matches release group KiyoshiStar. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 181 ( create regular_expression "Kitsune (Anime)" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kitsune (Anime)', '^Kitsune$', 'Matches the release group Kitsune (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+
+insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Kitsune (Anime)', 'Release Group');
+
+insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Kitsune (Anime)', 'Anime');
+-- --- END op 181
+
+-- --- BEGIN op 182 ( create regular_expression "KiyoshiStar" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('KiyoshiStar', '^(?:KS|KiyoshiStar)$', 'Matches the release group KiyoshiStar (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1731,10 +1915,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('KiyoshiStar', 'Anime');
--- --- END op 144
+-- --- END op 182
 
--- --- BEGIN op 145 ( create regular_expression "km" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('km', '(?<=^|[\s.-])km\b', 'Matches release group km. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 183 ( create regular_expression "km" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('km', '^km$', 'Matches the release group km (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1743,10 +1927,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('km', 'Anime');
--- --- END op 145
+-- --- END op 183
 
--- --- BEGIN op 146 ( create regular_expression "koala" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('koala', '(?<=^|[\s.-])koala\b', 'Matches release group koala. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 184 ( create regular_expression "koala" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('koala', '^koala$', 'Matches the release group koala (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1755,10 +1939,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('koala', 'Anime');
--- --- END op 146
+-- --- END op 184
 
--- --- BEGIN op 147 ( create regular_expression "Koi-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Koi-Raws', '(?<=^|[\s.-])Koi[ ._-]?Raws\b', 'Matches release group Koi-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 185 ( create regular_expression "Koi-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Koi-Raws', '^Koi[ ._-]?Raws$', 'Matches the release group Koi-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1767,10 +1951,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Koi-Raws', 'Anime');
--- --- END op 147
+-- --- END op 185
 
--- --- BEGIN op 148 ( create regular_expression "KQRM" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('KQRM', '(?<=^|[\s.-])KQRM\b', 'Matches release group KQRM. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 186 ( update regular_expression "Koten_Gars" )
+update "regular_expressions" set "pattern" = '^Koten_Gars$' where "name" = 'Koten_Gars' and "pattern" = '(?<=^|[\s.-])Koten_Gars\b';
+-- --- END op 186
+
+-- --- BEGIN op 187 ( create regular_expression "KQRM" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('KQRM', '^KQRM$', 'Matches the release group KQRM (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1779,10 +1967,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('KQRM', 'Anime');
--- --- END op 148
+-- --- END op 187
 
--- --- BEGIN op 149 ( create regular_expression "KRP" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('KRP', '(?<=^|[\s.-])KRP\b', 'Matches release group KRP. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 188 ( create regular_expression "KRP" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('KRP', '^KRP$', 'Matches the release group KRP (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1791,10 +1979,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('KRP', 'Anime');
--- --- END op 149
+-- --- END op 188
 
--- --- BEGIN op 150 ( create regular_expression "Kulot" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kulot', '(?<=^|[\s.-])Kulot\b', 'Matches release group Kulot. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 189 ( update regular_expression "kuchikirukia" )
+update "regular_expressions" set "pattern" = '^kuchikirukia$' where "name" = 'kuchikirukia' and "pattern" = '(?<=^|[\s.-])kuchikirukia\b';
+-- --- END op 189
+
+-- --- BEGIN op 190 ( create regular_expression "Kulot" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Kulot', '^Kulot$', 'Matches the release group Kulot (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1803,10 +1995,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Kulot', 'Anime');
--- --- END op 150
+-- --- END op 190
 
--- --- BEGIN op 151 ( create regular_expression "LaCroiX" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('LaCroiX', '(?<=^|[\s.-])LaCroiX\b', 'Matches release group LaCroiX. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 191 ( create regular_expression "LaCroiX" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('LaCroiX', '^LaCroiX$', 'Matches the release group LaCroiX (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1815,10 +2007,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('LaCroiX', 'Anime');
--- --- END op 151
+-- --- END op 191
 
--- --- BEGIN op 152 ( create regular_expression "LCE" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('LCE', '(?<=^|[\s.-])LCE\b', 'Matches release group LCE. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 192 ( update regular_expression "LazyRemux" )
+update "regular_expressions" set "pattern" = '^LazyRemux$' where "name" = 'LazyRemux' and "pattern" = '(?<=^|[\s.-])LazyRemux\b';
+-- --- END op 192
+
+-- --- BEGIN op 193 ( create regular_expression "LCE" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('LCE', '^LCE$', 'Matches the release group LCE (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1827,10 +2023,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('LCE', 'Anime');
--- --- END op 152
+-- --- END op 193
 
--- --- BEGIN op 153 ( create regular_expression "Legion" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Legion', '(?<=^|[\s.-])Legion\b', 'Matches release group Legion. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 194 ( create regular_expression "Legion" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Legion', '^Legion$', 'Matches the release group Legion (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1839,10 +2035,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Legion', 'Anime');
--- --- END op 153
+-- --- END op 194
 
--- --- BEGIN op 154 ( create regular_expression "Lia" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Lia', '(?<=^|[\s.-])Lia\b', 'Matches release group Lia. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 195 ( create regular_expression "Lia" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Lia', '^Lia$', 'Matches the release group Lia (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1851,10 +2047,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Lia', 'Anime');
--- --- END op 154
+-- --- END op 195
 
--- --- BEGIN op 155 ( create regular_expression "Lilith-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Lilith-Raws', '(?<=^|[\s.-])Lilith[ ._-]?Raws\b', 'Matches release group Lilith-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 196 ( create regular_expression "Lilith-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Lilith-Raws', '^Lilith[ ._-]?Raws$', 'Matches the release group Lilith-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1863,10 +2059,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Lilith-Raws', 'Anime');
--- --- END op 155
+-- --- END op 196
 
--- --- BEGIN op 156 ( create regular_expression "LoliHouse" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('LoliHouse', '(?<=^|[\s.-])LoliHouse\b', 'Matches release group LoliHouse. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 197 ( create regular_expression "LoliHouse" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('LoliHouse', '^LoliHouse$', 'Matches the release group LoliHouse (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1875,10 +2071,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('LoliHouse', 'Anime');
--- --- END op 156
+-- --- END op 197
 
--- --- BEGIN op 157 ( create regular_expression "LostYears" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('LostYears', '(?<=^|[\s.-])LostYears\b', 'Matches release group LostYears. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 198 ( create regular_expression "LostYears" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('LostYears', '^LostYears$', 'Matches the release group LostYears (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1887,10 +2083,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('LostYears', 'Anime');
--- --- END op 157
+-- --- END op 198
 
--- --- BEGIN op 158 ( create regular_expression "LowPower-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('LowPower-Raws', '(?<=^|[\s.-])LowPower[ ._-]?Raws\b', 'Matches release group LowPower-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 199 ( create regular_expression "LowPower-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('LowPower-Raws', '^LowPower[ ._-]?Raws$', 'Matches the release group LowPower-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1899,10 +2095,18 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('LowPower-Raws', 'Anime');
--- --- END op 158
+-- --- END op 199
 
--- --- BEGIN op 159 ( create regular_expression "M@nI" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('M@nI', '(?<=^|[\s.-])M@nI\b', 'Matches release group M@nI. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 200 ( update regular_expression "Lulu" )
+update "regular_expressions" set "pattern" = '^Lulu$' where "name" = 'Lulu' and "pattern" = '(?<=^|[\s.-])Lulu\b';
+-- --- END op 200
+
+-- --- BEGIN op 201 ( update regular_expression "LYS1TH3A" )
+update "regular_expressions" set "pattern" = '^LYS1TH3A$' where "name" = 'LYS1TH3A' and "pattern" = '(?<=^|[\s.-])LYS1TH3A\b';
+-- --- END op 201
+
+-- --- BEGIN op 202 ( create regular_expression "M@nI" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('M@nI', '^M@nI$', 'Matches the release group M@nI (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1911,10 +2115,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('M@nI', 'Anime');
--- --- END op 159
+-- --- END op 202
 
--- --- BEGIN op 160 ( create regular_expression "mal lu zen" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('mal lu zen', '(?<=^|[\s.-])mal lu zen\b', 'Matches release group mal lu zen. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 203 ( create regular_expression "mal lu zen" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('mal lu zen', '^mal lu zen$', 'Matches the release group mal lu zen (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1923,10 +2127,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('mal lu zen', 'Anime');
--- --- END op 160
+-- --- END op 203
 
--- --- BEGIN op 161 ( create regular_expression "MALD" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MALD', '(?<=^|[\s.-])MALD\b', 'Matches release group MALD. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 204 ( create regular_expression "MALD" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MALD', '^MALD$', 'Matches the release group MALD (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1935,10 +2139,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('MALD', 'Anime');
--- --- END op 161
+-- --- END op 204
 
--- --- BEGIN op 162 ( create regular_expression "Man.K" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Man.K', '(?<=^|[\s.-])Man\.K\b', 'Matches release group Man.K. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 205 ( create regular_expression "Man.K" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Man.K', '^Man\.K$', 'Matches the release group Man.K (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1947,10 +2151,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Man.K', 'Anime');
--- --- END op 162
+-- --- END op 205
 
--- --- BEGIN op 163 ( create regular_expression "Maximus" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Maximus', '(?<=^|[\s.-])Maximus\b', 'Matches release group Maximus. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 206 ( create regular_expression "Maximus" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Maximus', '^Maximus$', 'Matches the release group Maximus (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1959,10 +2163,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Maximus', 'Anime');
--- --- END op 163
+-- --- END op 206
 
--- --- BEGIN op 164 ( create regular_expression "MC" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MC', '(?<=^|[\s.-])MC\b', 'Matches release group MC. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 207 ( create regular_expression "MC" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MC', '^MC$', 'Matches the release group MC (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1971,10 +2175,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('MC', 'Anime');
--- --- END op 164
+-- --- END op 207
 
--- --- BEGIN op 165 ( create regular_expression "McBalls" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('McBalls', '(?<=^|[\s.-])McBalls\b', 'Matches release group McBalls. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 208 ( create regular_expression "McBalls" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('McBalls', '^McBalls$', 'Matches the release group McBalls (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1983,10 +2187,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('McBalls', 'Anime');
--- --- END op 165
+-- --- END op 208
 
--- --- BEGIN op 166 ( create regular_expression "MD" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MD', '(?<=^|[\s.-])MD\b', 'Matches release group MD. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 209 ( create regular_expression "MD" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MD', '^MD$', 'Matches the release group MD (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -1995,10 +2199,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('MD', 'Anime');
--- --- END op 166
+-- --- END op 209
 
--- --- BEGIN op 167 ( create regular_expression "mdcx" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('mdcx', '(?<=^|[\s.-])mdcx\b', 'Matches release group mdcx. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 210 ( create regular_expression "mdcx" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('mdcx', '^mdcx$', 'Matches the release group mdcx (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2007,10 +2211,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('mdcx', 'Anime');
--- --- END op 167
+-- --- END op 210
 
--- --- BEGIN op 168 ( create regular_expression "Meakes" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Meakes', '(?<=^|[\s.-])Meakes\b', 'Matches release group Meakes. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 211 ( create regular_expression "Meakes" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Meakes', '^Meakes$', 'Matches the release group Meakes (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2019,10 +2223,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Meakes', 'Anime');
--- --- END op 168
+-- --- END op 211
 
--- --- BEGIN op 169 ( create regular_expression "Mehul" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Mehul', '(?<=^|[\s.-])Mehul\b', 'Matches release group Mehul. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 212 ( create regular_expression "Mehul" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Mehul', '^Mehul$', 'Matches the release group Mehul (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2031,10 +2235,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Mehul', 'Anime');
--- --- END op 169
+-- --- END op 212
 
--- --- BEGIN op 170 ( create regular_expression "Metal" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Metal', '(?<=^|[\s.-])Metal\b', 'Matches release group Metal. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 213 ( create regular_expression "Metal" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Metal', '^Metal$', 'Matches the release group Metal (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2043,10 +2247,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Metal', 'Anime');
--- --- END op 170
+-- --- END op 213
 
--- --- BEGIN op 171 ( create regular_expression "Metaljerk" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Metaljerk', '(?<=^|[\s.-])Metaljerk\b', 'Matches release group Metaljerk. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 214 ( create regular_expression "Metaljerk" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Metaljerk', '^Metaljerk$', 'Matches the release group Metaljerk (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2055,10 +2259,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Metaljerk', 'Anime');
--- --- END op 171
+-- --- END op 214
 
--- --- BEGIN op 172 ( create regular_expression "MGD" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MGD', '(?<=^|[\s.-])MGD\b', 'Matches release group MGD. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 215 ( create regular_expression "MGD" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MGD', '^MGD$', 'Matches the release group MGD (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2067,10 +2271,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('MGD', 'Anime');
--- --- END op 172
+-- --- END op 215
 
--- --- BEGIN op 173 ( create regular_expression "MiniFreeza" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MiniFreeza', '(?<=^|[\s.-])MiniFreeza\b', 'Matches release group MiniFreeza. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 216 ( create regular_expression "MiniFreeza" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MiniFreeza', '^MiniFreeza$', 'Matches the release group MiniFreeza (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2079,10 +2283,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('MiniFreeza', 'Anime');
--- --- END op 173
+-- --- END op 216
 
--- --- BEGIN op 174 ( create regular_expression "MiniMTBB" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MiniMTBB', '(?<=^|[\s.-])MiniMTBB\b', 'Matches release group MiniMTBB. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 217 ( create regular_expression "MiniMTBB" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MiniMTBB', '^MiniMTBB$', 'Matches the release group MiniMTBB (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2091,10 +2295,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('MiniMTBB', 'Anime');
--- --- END op 174
+-- --- END op 217
 
--- --- BEGIN op 175 ( create regular_expression "MinisCuba" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MinisCuba', '(?<=^|[\s.-])MinisCuba\b', 'Matches release group MinisCuba. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 218 ( create regular_expression "MinisCuba" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MinisCuba', '^MinisCuba$', 'Matches the release group MinisCuba (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2103,10 +2307,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('MinisCuba', 'Anime');
--- --- END op 175
+-- --- END op 218
 
--- --- BEGIN op 176 ( create regular_expression "MiniTheatre" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MiniTheatre', '(?<=^|[\s.-])MiniTheatre\b', 'Matches release group MiniTheatre. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 219 ( create regular_expression "MiniTheatre" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MiniTheatre', '^MiniTheatre$', 'Matches the release group MiniTheatre (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2115,10 +2319,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('MiniTheatre', 'Anime');
--- --- END op 176
+-- --- END op 219
 
--- --- BEGIN op 177 ( create regular_expression "Mites" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Mites', '(?<=^|[\s.-])Mites\b', 'Matches release group Mites. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 220 ( create regular_expression "Mites" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Mites', '^Mites$', 'Matches the release group Mites (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2127,10 +2331,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Mites', 'Anime');
--- --- END op 177
+-- --- END op 220
 
--- --- BEGIN op 178 ( create regular_expression "MK" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MK', '(?<=^|[\s.-])MK\b', 'Matches release group MK. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 221 ( create regular_expression "MK" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('MK', '^MK$', 'Matches the release group MK (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2139,10 +2343,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('MK', 'Anime');
--- --- END op 178
+-- --- END op 221
 
--- --- BEGIN op 179 ( create regular_expression "Modders Bay" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Modders Bay', '(?<=^|[\s.-])Modders Bay\b', 'Matches release group Modders Bay. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 222 ( create regular_expression "Modders Bay" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Modders Bay', '^Modders Bay$', 'Matches the release group Modders Bay (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2151,10 +2355,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Modders Bay', 'Anime');
--- --- END op 179
+-- --- END op 222
 
--- --- BEGIN op 180 ( create regular_expression "Moozzi2" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Moozzi2', '(?<=^|[\s.-])Moozzi2\b', 'Matches release group Moozzi2. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 223 ( create regular_expression "Moozzi2" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Moozzi2', '^Moozzi2$', 'Matches the release group Moozzi2 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2163,10 +2367,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Moozzi2', 'Anime');
--- --- END op 180
+-- --- END op 223
 
--- --- BEGIN op 181 ( create regular_expression "Moxie" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Moxie', '(?<=^|[\s.-])Moxie\b', 'Matches release group Moxie. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 224 ( update regular_expression "mottoj" )
+update "regular_expressions" set "pattern" = '^mottoj$' where "name" = 'mottoj' and "pattern" = '(?<=^|[\s.-])mottoj\b';
+-- --- END op 224
+
+-- --- BEGIN op 225 ( create regular_expression "Moxie" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Moxie', '^Moxie$', 'Matches the release group Moxie (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2175,10 +2383,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Moxie', 'Anime');
--- --- END op 181
+-- --- END op 225
 
--- --- BEGIN op 182 ( create regular_expression "Mr. Deadpool" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Mr. Deadpool', '(?<=^|[\s.-])Mr\. Deadpool\b', 'Matches release group Mr. Deadpool. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 226 ( create regular_expression "Mr. Deadpool" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Mr. Deadpool', '^Mr\. Deadpool$', 'Matches the release group Mr. Deadpool (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2187,10 +2395,18 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Mr. Deadpool', 'Anime');
--- --- END op 182
+-- --- END op 226
 
--- --- BEGIN op 183 ( create regular_expression "naiyas" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('naiyas', '(?<=^|[\s.-])naiyas\b', 'Matches release group naiyas. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 227 ( update regular_expression "MTBB" )
+update "regular_expressions" set "pattern" = '^MTBB$' where "name" = 'MTBB' and "pattern" = '(?<=^|[\s.-])MTBB\b';
+-- --- END op 227
+
+-- --- BEGIN op 228 ( update regular_expression "Mysteria" )
+update "regular_expressions" set "pattern" = '^Mysteria$' where "name" = 'Mysteria' and "pattern" = '(?<=^|[\s.-])Mysteria\b';
+-- --- END op 228
+
+-- --- BEGIN op 229 ( create regular_expression "naiyas" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('naiyas', '^naiyas$', 'Matches the release group naiyas (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2199,10 +2415,22 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('naiyas', 'Anime');
--- --- END op 183
+-- --- END op 229
 
--- --- BEGIN op 184 ( create regular_expression "NanakoRaws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NanakoRaws', '(?<=^|[\s.-])Nanako[ ._-]?Raws\b', 'Matches release group NanakoRaws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 230 ( create regular_expression "NAN0 (Anime)" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NAN0 (Anime)', '^NAN0$', 'Matches the release group NAN0 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+
+insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('NAN0 (Anime)', 'Release Group');
+
+insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('NAN0 (Anime)', 'Anime');
+-- --- END op 230
+
+-- --- BEGIN op 231 ( create regular_expression "NanakoRaws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NanakoRaws', '^Nanako[ ._-]?Raws$', 'Matches the release group NanakoRaws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2211,10 +2439,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('NanakoRaws', 'Anime');
--- --- END op 184
+-- --- END op 231
 
--- --- BEGIN op 185 ( create regular_expression "NanDesuKa" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NanDesuKa', '(?<=^|[\s.-])NanDesuKa\b', 'Matches release group NanDesuKa. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 232 ( create regular_expression "NanDesuKa" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NanDesuKa', '^NanDesuKa$', 'Matches the release group NanDesuKa (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2223,10 +2451,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('NanDesuKa', 'Anime');
--- --- END op 185
+-- --- END op 232
 
--- --- BEGIN op 186 ( create regular_expression "NC-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NC-Raws', '(?<=^|[\s.-])NC[ ._-]?Raws\b', 'Matches release group NC-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 233 ( create regular_expression "NC-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NC-Raws', '^NC[ ._-]?Raws$', 'Matches the release group NC-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2235,10 +2463,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('NC-Raws', 'Anime');
--- --- END op 186
+-- --- END op 233
 
--- --- BEGIN op 187 ( create regular_expression "neko-kBaraka" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('neko-kBaraka', '(?<=^|[\s.-])neko-kBaraka\b', 'Matches release group neko-kBaraka. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 234 ( create regular_expression "neko-kBaraka" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('neko-kBaraka', '^neko-kBaraka$', 'Matches the release group neko-kBaraka (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2247,10 +2475,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('neko-kBaraka', 'Anime');
--- --- END op 187
+-- --- END op 234
 
--- --- BEGIN op 188 ( create regular_expression "neko-raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('neko-raws', '(?<=^|[\s.-])neko[ ._-]?raws\b', 'Matches release group neko-raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 235 ( create regular_expression "neko-raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('neko-raws', '^neko[ ._-]?raws$', 'Matches the release group neko-raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2259,10 +2487,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('neko-raws', 'Anime');
--- --- END op 188
+-- --- END op 235
 
--- --- BEGIN op 189 ( create regular_expression "nekotan" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('nekotan', '(?<=^|[\s.-])nekotan\b', 'Matches release group nekotan. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 236 ( create regular_expression "nekotan" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('nekotan', '^nekotan$', 'Matches the release group nekotan (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2271,10 +2499,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('nekotan', 'Anime');
--- --- END op 189
+-- --- END op 236
 
--- --- BEGIN op 190 ( create regular_expression "NemDiggers" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NemDiggers', '(?<=^|[\s.-])NemDiggers\b', 'Matches release group NemDiggers. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 237 ( create regular_expression "NemDiggers" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NemDiggers', '^NemDiggers$', 'Matches the release group NemDiggers (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2283,10 +2511,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('NemDiggers', 'Anime');
--- --- END op 190
+-- --- END op 237
 
--- --- BEGIN op 191 ( create regular_expression "neoHEVC" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('neoHEVC', '(?<=^|[\s.-])neoHEVC\b', 'Matches release group neoHEVC. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 238 ( create regular_expression "neoHEVC" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('neoHEVC', '^neoHEVC$', 'Matches the release group neoHEVC (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2295,10 +2523,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('neoHEVC', 'Anime');
--- --- END op 191
+-- --- END op 238
 
--- --- BEGIN op 192 ( create regular_expression "Nep_Blanc" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Nep_Blanc', '(?<=^|[\s.-])Nep_Blanc\b', 'Matches release group Nep_Blanc. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 239 ( create regular_expression "Nep_Blanc" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Nep_Blanc', '^Nep_Blanc$', 'Matches the release group Nep_Blanc (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2307,10 +2535,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Nep_Blanc', 'Anime');
--- --- END op 192
+-- --- END op 239
 
--- --- BEGIN op 193 ( create regular_expression "New-raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('New-raws', '(?<=^|[\s.-])New[ ._-]?raws\b', 'Matches release group New-raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 240 ( update regular_expression "Netaro" )
+update "regular_expressions" set "pattern" = '^Netaro$' where "name" = 'Netaro' and "pattern" = '(?<=^|[\s.-])Netaro\b';
+-- --- END op 240
+
+-- --- BEGIN op 241 ( create regular_expression "New-raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('New-raws', '^New[ ._-]?raws$', 'Matches the release group New-raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2319,10 +2551,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('New-raws', 'Anime');
--- --- END op 193
+-- --- END op 241
 
--- --- BEGIN op 194 ( create regular_expression "Noiy" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Noiy', '(?<=^|[\s.-])Noiy\b', 'Matches release group Noiy. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 242 ( update regular_expression "NH" )
+update "regular_expressions" set "pattern" = '^NH$' where "name" = 'NH' and "pattern" = '(?<=^|[\s.-])NH\b';
+-- --- END op 242
+
+-- --- BEGIN op 243 ( create regular_expression "Noiy" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Noiy', '^Noiy$', 'Matches the release group Noiy (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2331,10 +2567,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Noiy', 'Anime');
--- --- END op 194
+-- --- END op 243
 
--- --- BEGIN op 195 ( create regular_expression "Nokou" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Nokou', '(?<=^|[\s.-])Nokou\b', 'Matches release group Nokou. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 244 ( create regular_expression "Nokou" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Nokou', '^Nokou$', 'Matches the release group Nokou (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2343,10 +2579,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Nokou', 'Anime');
--- --- END op 195
+-- --- END op 244
 
--- --- BEGIN op 196 ( create regular_expression "NoobSubs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NoobSubs', '(?<=^|[\s.-])NoobSubs\b', 'Matches release group NoobSubs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 245 ( create regular_expression "NoobSubs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NoobSubs', '^NoobSubs$', 'Matches the release group NoobSubs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2355,10 +2591,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('NoobSubs', 'Anime');
--- --- END op 196
+-- --- END op 245
 
--- --- BEGIN op 197 ( create regular_expression "Not-Vodes" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Not-Vodes', '(?<=^|[\s.-])Not-Vodes\b', 'Matches release group Not-Vodes. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 246 ( create regular_expression "Not-Vodes" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Not-Vodes', '^Not-Vodes$', 'Matches the release group Not-Vodes (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2367,10 +2603,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Not-Vodes', 'Anime');
--- --- END op 197
+-- --- END op 246
 
--- --- BEGIN op 198 ( create regular_expression "npz" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('npz', '(?<=^|[\s.-])npz\b', 'Matches release group npz. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 247 ( create regular_expression "npz" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('npz', '^npz$', 'Matches the release group npz (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2379,10 +2615,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('npz', 'Anime');
--- --- END op 198
+-- --- END op 247
 
--- --- BEGIN op 199 ( create regular_expression "NS" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NS', '(?<=^|[\s.-])NS\b', 'Matches release group NS. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 248 ( create regular_expression "NS" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NS', '^NS$', 'Matches the release group NS (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2391,10 +2627,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('NS', 'Anime');
--- --- END op 199
+-- --- END op 248
 
--- --- BEGIN op 200 ( create regular_expression "NTRM" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NTRM', '(?<=^|[\s.-])NTRM\b', 'Matches release group NTRM. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 249 ( create regular_expression "NTRM" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NTRM', '^NTRM$', 'Matches the release group NTRM (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2403,10 +2639,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('NTRM', 'Anime');
--- --- END op 200
+-- --- END op 249
 
--- --- BEGIN op 201 ( create regular_expression "NTRX" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NTRX', '(?<=^|[\s.-])NTRX\b', 'Matches release group NTRX. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 250 ( create regular_expression "NTRX" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NTRX', '^NTRX$', 'Matches the release group NTRX (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2415,10 +2651,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('NTRX', 'Anime');
--- --- END op 201
+-- --- END op 250
 
--- --- BEGIN op 202 ( create regular_expression "NTW" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NTW', '(?<=^|[\s.-])NTW\b', 'Matches release group NTW. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 251 ( create regular_expression "NTW" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('NTW', '^NTW$', 'Matches the release group NTW (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2427,10 +2663,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('NTW', 'Anime');
--- --- END op 202
+-- --- END op 251
 
--- --- BEGIN op 203 ( create regular_expression "Nyanpasu" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Nyanpasu', '(?<=^|[\s.-])Nyanpasu\b', 'Matches release group Nyanpasu. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 252 ( create regular_expression "Nyanpasu" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Nyanpasu', '^Nyanpasu$', 'Matches the release group Nyanpasu (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2439,10 +2675,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Nyanpasu', 'Anime');
--- --- END op 203
+-- --- END op 252
 
--- --- BEGIN op 204 ( create regular_expression "o7" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('o7', '(?<=^|[\s.-])o7\b', 'Matches release group o7. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 253 ( create regular_expression "o7" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('o7', '^o7$', 'Matches the release group o7 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2451,10 +2687,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('o7', 'Anime');
--- --- END op 204
+-- --- END op 253
 
--- --- BEGIN op 205 ( create regular_expression "Ohys-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Ohys-Raws', '(?<=^|[\s.-])Ohys[ ._-]?Raws\b', 'Matches release group Ohys-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 254 ( create regular_expression "Ohys-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Ohys-Raws', '^Ohys[ ._-]?Raws$', 'Matches the release group Ohys-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2463,10 +2699,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Ohys-Raws', 'Anime');
--- --- END op 205
+-- --- END op 254
 
--- --- BEGIN op 206 ( create regular_expression "OldCastle" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('OldCastle', '(?<=^|[\s.-])OldCastle\b', 'Matches release group OldCastle. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 255 ( update regular_expression "Okay-Subs" )
+update "regular_expressions" set "pattern" = '^Okay-Subs$' where "name" = 'Okay-Subs' and "pattern" = '(?<=^|[\s.-])Okay-Subs\b';
+-- --- END op 255
+
+-- --- BEGIN op 256 ( create regular_expression "OldCastle" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('OldCastle', '^OldCastle$', 'Matches the release group OldCastle (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2475,10 +2715,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('OldCastle', 'Anime');
--- --- END op 206
+-- --- END op 256
 
--- --- BEGIN op 207 ( create regular_expression "orz" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('orz', '(?<=^|[\s.-])orz\b', 'Matches release group orz. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 257 ( update regular_expression "Orphan" )
+update "regular_expressions" set "pattern" = '^Orphan$' where "name" = 'Orphan' and "pattern" = '(?<=^|[\s.-])Orphan\b';
+-- --- END op 257
+
+-- --- BEGIN op 258 ( create regular_expression "orz" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('orz', '^orz$', 'Matches the release group orz (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2487,10 +2731,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('orz', 'Anime');
--- --- END op 207
+-- --- END op 258
 
--- --- BEGIN op 208 ( create regular_expression "P9" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('P9', '(?<=^|[\s.-])P9\b', 'Matches release group P9. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 259 ( update regular_expression "OZR" )
+update "regular_expressions" set "pattern" = '^OZR$' where "name" = 'OZR' and "pattern" = '(?<=^|[\s.-])OZR\b';
+-- --- END op 259
+
+-- --- BEGIN op 260 ( create regular_expression "P9" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('P9', '^P9$', 'Matches the release group P9 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2499,10 +2747,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('P9', 'Anime');
--- --- END op 208
+-- --- END op 260
 
--- --- BEGIN op 209 ( create regular_expression "Pandoratv-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Pandoratv-Raws', '(?<=^|[\s.-])Pandoratv[ ._-]?Raws\b', 'Matches release group Pandoratv-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 261 ( create regular_expression "Pandoratv-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Pandoratv-Raws', '^Pandoratv[ ._-]?Raws$', 'Matches the release group Pandoratv-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2511,10 +2759,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Pandoratv-Raws', 'Anime');
--- --- END op 209
+-- --- END op 261
 
--- --- BEGIN op 210 ( create regular_expression "Pantsu" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Pantsu', '(?<=^|[\s.-])Pantsu\b', 'Matches release group Pantsu. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 262 ( create regular_expression "Pantsu" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Pantsu', '^Pantsu$', 'Matches the release group Pantsu (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2523,10 +2771,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Pantsu', 'Anime');
--- --- END op 210
+-- --- END op 262
 
--- --- BEGIN op 211 ( create regular_expression "Pao" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Pao', '(?<=^|[\s.-])Pao\b', 'Matches release group Pao. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 263 ( create regular_expression "Pao" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Pao', '^Pao$', 'Matches the release group Pao (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2535,10 +2783,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Pao', 'Anime');
--- --- END op 211
+-- --- END op 263
 
--- --- BEGIN op 212 ( create regular_expression "phazer11" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('phazer11', '(?<=^|[\s.-])phazer11\b', 'Matches release group phazer11. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 264 ( create regular_expression "phazer11" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('phazer11', '^phazer11$', 'Matches the release group phazer11 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2547,10 +2795,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('phazer11', 'Anime');
--- --- END op 212
+-- --- END op 264
 
--- --- BEGIN op 213 ( create regular_expression "Pixel" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Pixel', '(?<=^|[\s.-])Pixel\b', 'Matches release group Pixel. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 265 ( create regular_expression "Pixel" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Pixel', '^Pixel$', 'Matches the release group Pixel (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2559,10 +2807,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Pixel', 'Anime');
--- --- END op 213
+-- --- END op 265
 
--- --- BEGIN op 214 ( create regular_expression "Pizza" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Pizza', '(?<=^|[\s.-])Pizza\b', 'Matches release group Pizza. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 266 ( create regular_expression "Pizza" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Pizza', '^Pizza$', 'Matches the release group Pizza (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2571,10 +2819,22 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Pizza', 'Anime');
--- --- END op 214
+-- --- END op 266
 
--- --- BEGIN op 215 ( create regular_expression "Plex Friendly" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Plex Friendly', '(?<=^|[\s.-])Plex Friendly\b', 'Matches release group Plex Friendly. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 267 ( create regular_expression "PlayWeb (Anime)" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('PlayWeb (Anime)', '^PlayWeb$', 'Matches the release group PlayWeb (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+
+insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('PlayWeb (Anime)', 'Release Group');
+
+insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('PlayWeb (Anime)', 'Anime');
+-- --- END op 267
+
+-- --- BEGIN op 268 ( create regular_expression "Plex Friendly" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Plex Friendly', '^Plex Friendly$', 'Matches the release group Plex Friendly (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2583,10 +2843,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Plex Friendly', 'Anime');
--- --- END op 215
+-- --- END op 268
 
--- --- BEGIN op 216 ( create regular_expression "PMR" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('PMR', '(?<=^|[\s.-])PMR\b', 'Matches release group PMR. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 269 ( create regular_expression "PMR" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('PMR', '^PMR$', 'Matches the release group PMR (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2595,10 +2855,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('PMR', 'Anime');
--- --- END op 216
+-- --- END op 269
 
--- --- BEGIN op 217 ( create regular_expression "PnPSubs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('PnPSubs', '(?<=^|[\s.-])PnPSubs\b', 'Matches release group PnPSubs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 270 ( create regular_expression "PnPSubs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('PnPSubs', '^PnPSubs$', 'Matches the release group PnPSubs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2607,10 +2867,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('PnPSubs', 'Anime');
--- --- END op 217
+-- --- END op 270
 
--- --- BEGIN op 218 ( create regular_expression "Polarwindz" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Polarwindz', '(?<=^|[\s.-])Polarwindz\b', 'Matches release group Polarwindz. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 271 ( update regular_expression "pog42" )
+update "regular_expressions" set "pattern" = '^pog42$' where "name" = 'pog42' and "pattern" = '(?<=^|[\s.-])pog42\b';
+-- --- END op 271
+
+-- --- BEGIN op 272 ( create regular_expression "Polarwindz" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Polarwindz', '^Polarwindz$', 'Matches the release group Polarwindz (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2619,10 +2883,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Polarwindz', 'Anime');
--- --- END op 218
+-- --- END op 272
 
--- --- BEGIN op 219 ( create regular_expression "Prof" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Prof', '(?<=^|[\s.-])Prof\b', 'Matches release group Prof. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 273 ( update regular_expression "Pookie" )
+update "regular_expressions" set "pattern" = '^Pookie$' where "name" = 'Pookie' and "pattern" = '(?<=^|[\s.-])Pookie\b';
+-- --- END op 273
+
+-- --- BEGIN op 274 ( create regular_expression "Prof" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Prof', '^Prof$', 'Matches the release group Prof (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2631,10 +2899,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Prof', 'Anime');
--- --- END op 219
+-- --- END op 274
 
--- --- BEGIN op 220 ( create regular_expression "Project-gxs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Project-gxs', '(?<=^|[\s.-])Project-gxs\b', 'Matches release group Project-gxs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 275 ( create regular_expression "Project-gxs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Project-gxs', '^Project-gxs$', 'Matches the release group Project-gxs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2643,10 +2911,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Project-gxs', 'Anime');
--- --- END op 220
+-- --- END op 275
 
--- --- BEGIN op 221 ( create regular_expression "PuyaSubs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('PuyaSubs', '(?<=^|[\s.-])PuyaSubs\b', 'Matches release group PuyaSubs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 276 ( create regular_expression "PuyaSubs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('PuyaSubs', '^PuyaSubs$', 'Matches the release group PuyaSubs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2655,10 +2923,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('PuyaSubs', 'Anime');
--- --- END op 221
+-- --- END op 276
 
--- --- BEGIN op 222 ( create regular_expression "QaS" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('QaS', '(?<=^|[\s.-])QaS\b', 'Matches release group QaS. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 277 ( create regular_expression "QaS" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('QaS', '^QaS$', 'Matches the release group QaS (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2667,10 +2935,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('QaS', 'Anime');
--- --- END op 222
+-- --- END op 277
 
--- --- BEGIN op 223 ( create regular_expression "QCE" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('QCE', '(?<=^|[\s.-])QCE\b', 'Matches release group QCE. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 278 ( create regular_expression "QCE" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('QCE', '^QCE$', 'Matches the release group QCE (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2679,10 +2947,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('QCE', 'Anime');
--- --- END op 223
+-- --- END op 278
 
--- --- BEGIN op 224 ( create regular_expression "QM" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('QM', '(?<=^|[\s.-])QM\b', 'Matches release group QM. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 279 ( create regular_expression "QM" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('QM', '^QM$', 'Matches the release group QM (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2691,10 +2959,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('QM', 'Anime');
--- --- END op 224
+-- --- END op 279
 
--- --- BEGIN op 225 ( create regular_expression "RAI" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('RAI', '(?<=^|[\s.-])RAI\b', 'Matches release group RAI. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 280 ( update regular_expression "Quetzal" )
+update "regular_expressions" set "pattern" = '^Quetzal$' where "name" = 'Quetzal' and "pattern" = '(?<=^|[\s.-])Quetzal\b';
+-- --- END op 280
+
+-- --- BEGIN op 281 ( create regular_expression "RAI" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('RAI', '^RAI$', 'Matches the release group RAI (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2703,10 +2975,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('RAI', 'Anime');
--- --- END op 225
+-- --- END op 281
 
--- --- BEGIN op 226 ( create regular_expression "RaiN" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('RaiN', '(?<=^|[\s.-])RaiN\b', 'Matches release group RaiN. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 282 ( create regular_expression "RaiN" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('RaiN', '^RaiN$', 'Matches the release group RaiN (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2715,10 +2987,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('RaiN', 'Anime');
--- --- END op 226
+-- --- END op 282
 
--- --- BEGIN op 227 ( create regular_expression "Rando235" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Rando235', '(?<=^|[\s.-])Rando235\b', 'Matches release group Rando235. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 283 ( create regular_expression "Rando235" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Rando235', '^Rando235$', 'Matches the release group Rando235 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2727,10 +2999,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Rando235', 'Anime');
--- --- END op 227
+-- --- END op 283
 
--- --- BEGIN op 228 ( create regular_expression "Ranger" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Ranger', '(?<=^|[\s.-])Ranger\b', 'Matches release group Ranger. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 284 ( create regular_expression "Ranger" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Ranger', '^Ranger$', 'Matches the release group Ranger (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2739,10 +3011,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Ranger', 'Anime');
--- --- END op 228
+-- --- END op 284
 
--- --- BEGIN op 229 ( create regular_expression "Rapta" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Rapta', '(?<=^|[\s.-])Rapta\b', 'Matches release group Rapta. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 285 ( create regular_expression "Rapta" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Rapta', '^Rapta$', 'Matches the release group Rapta (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2751,10 +3023,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Rapta', 'Anime');
--- --- END op 229
+-- --- END op 285
 
--- --- BEGIN op 230 ( create regular_expression "Raws-Maji" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Raws-Maji', '(?<=^|[\s.-])Raws-Maji\b', 'Matches release group Raws-Maji. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 286 ( update regular_expression "Rasetsu" )
+update "regular_expressions" set "pattern" = '^RASETSU$' where "name" = 'Rasetsu' and "pattern" = '(?<=^|[\s.-])Rasetsu\b';
+-- --- END op 286
+
+-- --- BEGIN op 287 ( create regular_expression "Raws-Maji" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Raws-Maji', '^Raws-Maji$', 'Matches the release group Raws-Maji (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2763,10 +3039,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Raws-Maji', 'Anime');
--- --- END op 230
+-- --- END op 287
 
--- --- BEGIN op 231 ( create regular_expression "Raze" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Raze', '(?<=^|[\s.-])Raze\b', 'Matches release group Raze. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 288 ( create regular_expression "Raze" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Raze', '^Raze$', 'Matches the release group Raze (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2775,10 +3051,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Raze', 'Anime');
--- --- END op 231
+-- --- END op 288
 
--- --- BEGIN op 232 ( create regular_expression "Reaktor" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Reaktor', '(?<=^|[\s.-])Reaktor\b', 'Matches release group Reaktor. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 289 ( create regular_expression "Reaktor" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Reaktor', '^Reaktor$', 'Matches the release group Reaktor (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2787,10 +3063,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Reaktor', 'Anime');
--- --- END op 232
+-- --- END op 289
 
--- --- BEGIN op 233 ( create regular_expression "ReinForce" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ReinForce', '(?<=^|[\s.-])ReinForce\b', 'Matches release group ReinForce. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 290 ( create regular_expression "ReinForce" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ReinForce', '^ReinForce$', 'Matches the release group ReinForce (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2799,10 +3075,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ReinForce', 'Anime');
--- --- END op 233
+-- --- END op 290
 
--- --- BEGIN op 234 ( create regular_expression "REVO" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('REVO', '(?<=^|[\s.-])REVO\b', 'Matches release group REVO. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 291 ( create regular_expression "REVO" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('REVO', '^REVO$', 'Matches the release group REVO (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2811,10 +3087,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('REVO', 'Anime');
--- --- END op 234
+-- --- END op 291
 
--- --- BEGIN op 235 ( create regular_expression "Reza" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Reza', '(?<=^|[\s.-])Reza\b', 'Matches release group Reza. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 292 ( create regular_expression "Reza" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Reza', '^Reza$', 'Matches the release group Reza (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2823,10 +3099,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Reza', 'Anime');
--- --- END op 235
+-- --- END op 292
 
--- --- BEGIN op 236 ( create regular_expression "RightShiftBy2" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('RightShiftBy2', '(?<=^|[\s.-])RightShiftBy2\b', 'Matches release group RightShiftBy2. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 293 ( create regular_expression "RightShiftBy2" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('RightShiftBy2', '^RightShiftBy2$', 'Matches the release group RightShiftBy2 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2835,10 +3111,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('RightShiftBy2', 'Anime');
--- --- END op 236
+-- --- END op 293
 
--- --- BEGIN op 237 ( create regular_expression "Rip Time" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Rip Time', '(?<=^|[\s.-])Rip Time\b', 'Matches release group Rip Time. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 294 ( create regular_expression "Rip Time" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Rip Time', '^Rip Time$', 'Matches the release group Rip Time (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2847,10 +3123,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Rip Time', 'Anime');
--- --- END op 237
+-- --- END op 294
 
--- --- BEGIN op 238 ( create regular_expression "RMX" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('RMX', '(?<=^|[\s.-])RMX\b', 'Matches release group RMX. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 295 ( create regular_expression "RMX" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('RMX', '^RMX$', 'Matches the release group RMX (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2859,10 +3135,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('RMX', 'Anime');
--- --- END op 238
+-- --- END op 295
 
--- --- BEGIN op 239 ( create regular_expression "RUDY" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('RUDY', '(?<=^|[\s.-])RUDY\b', 'Matches release group RUDY. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 296 ( create regular_expression "RUDY" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('RUDY', '^RUDY$', 'Matches the release group RUDY (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2871,10 +3147,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('RUDY', 'Anime');
--- --- END op 239
+-- --- END op 296
 
--- --- BEGIN op 240 ( create regular_expression "SAD" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SAD', '(?<=^|[\s.-])SAD\b', 'Matches release group SAD. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 297 ( create regular_expression "SAD" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SAD', '^SAD$', 'Matches the release group SAD (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2883,10 +3159,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SAD', 'Anime');
--- --- END op 240
+-- --- END op 297
 
--- --- BEGIN op 241 ( create regular_expression "Salieri" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Salieri', '(?<=^|[\s.-])Salieri\b', 'Matches release group Salieri. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 298 ( create regular_expression "Salieri" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Salieri', '^Salieri$', 'Matches the release group Salieri (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2895,10 +3171,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Salieri', 'Anime');
--- --- END op 241
+-- --- END op 298
 
--- --- BEGIN op 242 ( create regular_expression "Samir755" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Samir755', '(?<=^|[\s.-])Samir755\b', 'Matches release group Samir755. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 299 ( update regular_expression "sam" )
+update "regular_expressions" set "pattern" = '^sam$' where "name" = 'sam' and "pattern" = '(?<=^|[\s.-])sam\b';
+-- --- END op 299
+
+-- --- BEGIN op 300 ( create regular_expression "Samir755" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Samir755', '^Samir755$', 'Matches the release group Samir755 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2907,10 +3187,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Samir755', 'Anime');
--- --- END op 242
+-- --- END op 300
 
--- --- BEGIN op 243 ( create regular_expression "SanKyuu" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SanKyuu', '(?<=^|[\s.-])SanKyuu\b', 'Matches release group SanKyuu. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 301 ( create regular_expression "SanKyuu" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SanKyuu', '^SanKyuu$', 'Matches the release group SanKyuu (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2919,10 +3199,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SanKyuu', 'Anime');
--- --- END op 243
+-- --- END op 301
 
--- --- BEGIN op 244 ( create regular_expression "SCP-2223" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SCP-2223', '(?<=^|[\s.-])SCP-2223\b', 'Matches release group SCP-2223. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 302 ( create regular_expression "SCP-2223" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SCP-2223', '^SCP-2223$', 'Matches the release group SCP-2223 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2931,10 +3211,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SCP-2223', 'Anime');
--- --- END op 244
+-- --- END op 302
 
--- --- BEGIN op 245 ( create regular_expression "Scryous-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Scryous-Raws', '(?<=^|[\s.-])Scryous[ ._-]?Raws\b', 'Matches release group Scryous-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 303 ( create regular_expression "Scryous-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Scryous-Raws', '^Scryous[ ._-]?Raws$', 'Matches the release group Scryous-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2943,10 +3223,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Scryous-Raws', 'Anime');
--- --- END op 245
+-- --- END op 303
 
--- --- BEGIN op 246 ( create regular_expression "Seicher-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Seicher-Raws', '(?<=^|[\s.-])Seicher[ ._-]?Raws\b', 'Matches release group Seicher-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 304 ( update regular_expression "SCY" )
+update "regular_expressions" set "pattern" = '^SCY$' where "name" = 'SCY' and "pattern" = '(?<=^|[\s.-])SCY\b';
+-- --- END op 304
+
+-- --- BEGIN op 305 ( create regular_expression "Seicher-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Seicher-Raws', '^Seicher[ ._-]?Raws$', 'Matches the release group Seicher-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2955,10 +3239,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Seicher-Raws', 'Anime');
--- --- END op 246
+-- --- END op 305
 
--- --- BEGIN op 247 ( create regular_expression "SEiN" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SEiN', '(?<=^|[\s.-])SEiN\b', 'Matches release group SEiN. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 306 ( create regular_expression "SEiN" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SEiN', '^SEiN$', 'Matches the release group SEiN (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2967,10 +3251,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SEiN', 'Anime');
--- --- END op 247
+-- --- END op 306
 
--- --- BEGIN op 248 ( create regular_expression "Sekkon" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Sekkon', '(?<=^|[\s.-])Sekkon\b', 'Matches release group Sekkon. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 307 ( create regular_expression "Sekkon" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Sekkon', '^Sekkon$', 'Matches the release group Sekkon (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2979,10 +3263,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Sekkon', 'Anime');
--- --- END op 248
+-- --- END op 307
 
--- --- BEGIN op 249 ( create regular_expression "sekkusu&ok" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('sekkusu&ok', '(?<=^|[\s.-])sekkusu&ok\b', 'Matches release group sekkusu&ok. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 308 ( create regular_expression "sekkusu&ok" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('sekkusu&ok', '^sekkusu&ok$', 'Matches the release group sekkusu&ok (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -2991,10 +3275,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('sekkusu&ok', 'Anime');
--- --- END op 249
+-- --- END op 308
 
--- --- BEGIN op 250 ( create regular_expression "Serendipity" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Serendipity', '(?<=^|[\s.-])Serendipity\b', 'Matches release group Serendipity. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 309 ( update regular_expression "Senjou" )
+update "regular_expressions" set "pattern" = '^Senjou$' where "name" = 'Senjou' and "pattern" = '(?<=^|[\s.-])Senjou\b';
+-- --- END op 309
+
+-- --- BEGIN op 310 ( create regular_expression "Serendipity" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Serendipity', '^Serendipity$', 'Matches the release group Serendipity (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3003,10 +3291,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Serendipity', 'Anime');
--- --- END op 250
+-- --- END op 310
 
--- --- BEGIN op 251 ( create regular_expression "Setsugen" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Setsugen', '(?<=^|[\s.-])Setsugen\b', 'Matches release group Setsugen. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 311 ( create regular_expression "Setsugen" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Setsugen', '^Setsugen$', 'Matches the release group Setsugen (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3015,10 +3303,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Setsugen', 'Anime');
--- --- END op 251
+-- --- END op 311
 
--- --- BEGIN op 252 ( create regular_expression "SEV (Anime)" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SEV (Anime)', '(?<=^|[\s.-])SEV\b', 'Matches release group SEV. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 312 ( create regular_expression "SEV (Anime)" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SEV (Anime)', '^SEV$', 'Matches the release group SEV (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3027,10 +3315,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SEV (Anime)', 'Anime');
--- --- END op 252
+-- --- END op 312
 
--- --- BEGIN op 253 ( create regular_expression "sgt" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('sgt', '(?<=^|[\s.-])sgt\b', 'Matches release group sgt. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 313 ( create regular_expression "sgt" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('sgt', '^sgt$', 'Matches the release group sgt (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3039,10 +3327,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('sgt', 'Anime');
--- --- END op 253
+-- --- END op 313
 
--- --- BEGIN op 254 ( create regular_expression "SHFS" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SHFS', '(?<=^|[\s.-])SHFS\b', 'Matches release group SHFS. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 314 ( create regular_expression "SHFS" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SHFS', '^SHFS$', 'Matches the release group SHFS (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3051,10 +3339,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SHFS', 'Anime');
--- --- END op 254
+-- --- END op 314
 
--- --- BEGIN op 255 ( create regular_expression "Shimatta" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Shimatta', '(?<=^|[\s.-])Shimatta\b', 'Matches release group Shimatta. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 315 ( create regular_expression "Shimatta" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Shimatta', '^Shimatta$', 'Matches the release group Shimatta (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3063,10 +3351,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Shimatta', 'Anime');
--- --- END op 255
+-- --- END op 315
 
--- --- BEGIN op 256 ( create regular_expression "shincaps" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('shincaps', '(?<=^|[\s.-])shincaps\b', 'Matches release group shincaps. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 316 ( create regular_expression "shincaps" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('shincaps', '^shincaps$', 'Matches the release group shincaps (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3075,10 +3363,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('shincaps', 'Anime');
--- --- END op 256
+-- --- END op 316
 
--- --- BEGIN op 257 ( create regular_expression "Shiniori-Raws" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Shiniori-Raws', '(?<=^|[\s.-])Shiniori[ ._-]?Raws\b', 'Matches release group Shiniori-Raws. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 317 ( create regular_expression "Shiniori-Raws" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Shiniori-Raws', '^Shiniori[ ._-]?Raws$', 'Matches the release group Shiniori-Raws (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3087,10 +3375,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Shiniori-Raws', 'Anime');
--- --- END op 257
+-- --- END op 317
 
--- --- BEGIN op 258 ( create regular_expression "Shirσ" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Shirσ', '(?<=^|[\s.-])Shirσ\b', 'Matches release group Shirσ. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 318 ( create regular_expression "Shirσ" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Shirσ', '^Shirσ$', 'Matches the release group Shirσ (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3099,10 +3387,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Shirσ', 'Anime');
--- --- END op 258
+-- --- END op 318
 
--- --- BEGIN op 259 ( create regular_expression "SLAX" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SLAX', '(?<=^|[\s.-])SLAX\b', 'Matches release group SLAX. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 319 ( create regular_expression "SLAX" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SLAX', '^SLAX$', 'Matches the release group SLAX (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3111,10 +3399,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SLAX', 'Anime');
--- --- END op 259
+-- --- END op 319
 
--- --- BEGIN op 260 ( create regular_expression "Slyfox" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Slyfox', '(?<=^|[\s.-])Slyfox\b', 'Matches release group Slyfox. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 320 ( create regular_expression "Slyfox" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Slyfox', '^Slyfox$', 'Matches the release group Slyfox (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3123,10 +3411,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Slyfox', 'Anime');
--- --- END op 260
+-- --- END op 320
 
--- --- BEGIN op 261 ( create regular_expression "Smoke" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Smoke', '(?<=^|[\s.-])Smoke\b', 'Matches release group Smoke. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 321 ( create regular_expression "Smoke" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Smoke', '^Smoke$', 'Matches the release group Smoke (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3135,10 +3423,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Smoke', 'Anime');
--- --- END op 261
+-- --- END op 321
 
--- --- BEGIN op 262 ( create regular_expression "SobsPlease" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SobsPlease', '(?<=^|[\s.-])SobsPlease\b', 'Matches release group SobsPlease. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 322 ( update regular_expression "smol" )
+update "regular_expressions" set "pattern" = '^smol$' where "name" = 'smol' and "pattern" = '(?<=^|[\s.-])smol\b';
+-- --- END op 322
+
+-- --- BEGIN op 323 ( create regular_expression "SobsPlease" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SobsPlease', '^SobsPlease$', 'Matches the release group SobsPlease (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3147,10 +3439,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SobsPlease', 'Anime');
--- --- END op 262
+-- --- END op 323
 
--- --- BEGIN op 263 ( create regular_expression "Sokudo" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Sokudo', '(?<=^|[\s.-])Sokudo\b', 'Matches release group Sokudo. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 324 ( create regular_expression "Sokudo" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Sokudo', '^Sokudo$', 'Matches the release group Sokudo (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3159,10 +3451,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Sokudo', 'Anime');
--- --- END op 263
+-- --- END op 324
 
--- --- BEGIN op 264 ( create regular_expression "SoLCE" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SoLCE', '(?<=^|[\s.-])SoLCE\b', 'Matches release group SoLCE. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 325 ( create regular_expression "SoLCE" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SoLCE', '^SoLCE$', 'Matches the release group SoLCE (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3171,10 +3463,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SoLCE', 'Anime');
--- --- END op 264
+-- --- END op 325
 
--- --- BEGIN op 265 ( create regular_expression "SoM" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SoM', '(?<=^|[\s.-])SoM\b', 'Matches release group SoM. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 326 ( create regular_expression "SoM" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SoM', '^SoM$', 'Matches the release group SoM (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3183,10 +3475,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SoM', 'Anime');
--- --- END op 265
+-- --- END op 326
 
--- --- BEGIN op 266 ( create regular_expression "Some-Stuffs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Some-Stuffs', '(?<=^|[\s.-])Some-Stuffs\b', 'Matches release group Some-Stuffs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 327 ( create regular_expression "Some-Stuffs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Some-Stuffs', '^Some-Stuffs$', 'Matches the release group Some-Stuffs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3195,10 +3487,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Some-Stuffs', 'Anime');
--- --- END op 266
+-- --- END op 327
 
--- --- BEGIN op 267 ( create regular_expression "Spirale" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Spirale', '(?<=^|[\s.-])Spirale\b', 'Matches release group Spirale. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 328 ( create regular_expression "Spirale" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Spirale', '^Spirale$', 'Matches the release group Spirale (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3207,10 +3499,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Spirale', 'Anime');
--- --- END op 267
+-- --- END op 328
 
--- --- BEGIN op 268 ( create regular_expression "SRW" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SRW', '(?<=^|[\s.-])SRW\b', 'Matches release group SRW. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 329 ( create regular_expression "SRW" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SRW', '^SRW$', 'Matches the release group SRW (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3219,10 +3511,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SRW', 'Anime');
--- --- END op 268
+-- --- END op 329
 
--- --- BEGIN op 269 ( create regular_expression "SSA" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SSA', '(?<=^|[\s.-])SSA\b', 'Matches release group SSA. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 330 ( create regular_expression "SSA" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SSA', '^SSA$', 'Matches the release group SSA (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3231,10 +3523,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SSA', 'Anime');
--- --- END op 269
+-- --- END op 330
 
--- --- BEGIN op 270 ( create regular_expression "Starbez" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Starbez', '(?<=^|[\s.-])Starbez\b', 'Matches release group Starbez. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 331 ( create regular_expression "Starbez" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Starbez', '^Starbez$', 'Matches the release group Starbez (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3243,10 +3535,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Starbez', 'Anime');
--- --- END op 270
+-- --- END op 331
 
--- --- BEGIN op 271 ( create regular_expression "StrayGods" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('StrayGods', '(?<=^|[\s.-])StrayGods\b', 'Matches release group StrayGods. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 332 ( create regular_expression "StrayGods" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('StrayGods', '^StrayGods$', 'Matches the release group StrayGods (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3255,10 +3547,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('StrayGods', 'Anime');
--- --- END op 271
+-- --- END op 332
 
--- --- BEGIN op 272 ( create regular_expression "SubsMix" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SubsMix', '(?<=^|[\s.-])SubsMix\b', 'Matches release group SubsMix. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 333 ( create regular_expression "SubsMix" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SubsMix', '^SubsMix$', 'Matches the release group SubsMix (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3267,22 +3559,18 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SubsMix', 'Anime');
--- --- END op 272
+-- --- END op 333
 
--- --- BEGIN op 273 ( create regular_expression "SubsPlus+ (Anime)" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('SubsPlus+ (Anime)', '(?<=^|[\s.-])SubsPlus\+(?!\w)', 'Matches release group SubsPlus+. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 334 ( update regular_expression "SubsPlease" )
+update "regular_expressions" set "pattern" = '^SubsPlease$' where "name" = 'SubsPlease' and "pattern" = '(?<=^|[\s.-])SubsPlease\b';
+-- --- END op 334
 
-insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
+-- --- BEGIN op 335 ( update regular_expression "SubsPlus+" )
+update "regular_expressions" set "pattern" = '^SubsPlus\+$' where "name" = 'SubsPlus+' and "pattern" = '(?<=^|[\s.-])SubsPlus+\b';
+-- --- END op 335
 
-INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SubsPlus+ (Anime)', 'Release Group');
-
-insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
-
-INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('SubsPlus+ (Anime)', 'Anime');
--- --- END op 273
-
--- --- BEGIN op 274 ( create regular_expression "Suki Desu" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Suki Desu', '(?<=^|[\s.-])Suki Desu\b', 'Matches release group Suki Desu. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 336 ( create regular_expression "Suki Desu" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Suki Desu', '^Suki Desu$', 'Matches the release group Suki Desu (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3291,10 +3579,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Suki Desu', 'Anime');
--- --- END op 274
+-- --- END op 336
 
--- --- BEGIN op 275 ( create regular_expression "Sylvar" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Sylvar', '(?<=^|[\s.-])Sylvar\b', 'Matches release group Sylvar. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 337 ( create regular_expression "Sylvar" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Sylvar', '^Sylvar$', 'Matches the release group Sylvar (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3303,10 +3591,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Sylvar', 'Anime');
--- --- END op 275
+-- --- END op 337
 
--- --- BEGIN op 276 ( create regular_expression "TeamTurquoize" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('TeamTurquoize', '(?<=^|[\s.-])TeamTurquoize\b', 'Matches release group TeamTurquoize. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 338 ( create regular_expression "TeamTurquoize" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('TeamTurquoize', '^TeamTurquoize$', 'Matches the release group TeamTurquoize (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3315,10 +3603,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('TeamTurquoize', 'Anime');
--- --- END op 276
+-- --- END op 338
 
--- --- BEGIN op 277 ( create regular_expression "Tenrai Sensei" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Tenrai Sensei', '(?<=^|[\s.-])Tenrai Sensei\b', 'Matches release group Tenrai Sensei. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 339 ( create regular_expression "Tenrai Sensei" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Tenrai Sensei', '^Tenrai Sensei$', 'Matches the release group Tenrai Sensei (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3327,10 +3615,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Tenrai Sensei', 'Anime');
--- --- END op 277
+-- --- END op 339
 
--- --- BEGIN op 278 ( create regular_expression "Tenshi" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Tenshi', '(?<=^|[\s.-])Tenshi\b', 'Matches release group Tenshi. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 340 ( create regular_expression "Tenshi" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Tenshi', '^Tenshi$', 'Matches the release group Tenshi (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3339,10 +3627,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Tenshi', 'Anime');
--- --- END op 278
+-- --- END op 340
 
--- --- BEGIN op 279 ( create regular_expression "Thighs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Thighs', '(?<=^|[\s.-])Thighs\b', 'Matches release group Thighs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 341 ( create regular_expression "Thighs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Thighs', '^Thighs$', 'Matches the release group Thighs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3351,10 +3639,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Thighs', 'Anime');
--- --- END op 279
+-- --- END op 341
 
--- --- BEGIN op 280 ( create regular_expression "TnF" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('TnF', '(?<=^|[\s.-])TnF\b', 'Matches release group TnF. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 342 ( update regular_expression "THORA" )
+update "regular_expressions" set "pattern" = '^THORA$' where "name" = 'THORA' and "pattern" = '(?<=^|[\s.-])THORA\b';
+-- --- END op 342
+
+-- --- BEGIN op 343 ( create regular_expression "TnF" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('TnF', '^TnF$', 'Matches the release group TnF (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3363,10 +3655,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('TnF', 'Anime');
--- --- END op 280
+-- --- END op 343
 
--- --- BEGIN op 281 ( create regular_expression "ToonsHub" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ToonsHub', '(?<=^|[\s.-])ToonsHub\b', 'Matches release group ToonsHub. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 344 ( create regular_expression "ToonsHub" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ToonsHub', '^ToonsHub$', 'Matches the release group ToonsHub (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3375,10 +3667,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ToonsHub', 'Anime');
--- --- END op 281
+-- --- END op 344
 
--- --- BEGIN op 282 ( create regular_expression "TOPKEK" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('TOPKEK', '(?<=^|[\s.-])TOPKEK\b', 'Matches release group TOPKEK. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 345 ( create regular_expression "TOPKEK" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('TOPKEK', '^TOPKEK$', 'Matches the release group TOPKEK (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3387,10 +3679,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('TOPKEK', 'Anime');
--- --- END op 282
+-- --- END op 345
 
--- --- BEGIN op 283 ( create regular_expression "Trix" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Trix', '(?<=^|[\s.-])Trix\b', 'Matches release group Trix. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 346 ( create regular_expression "Trix" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Trix', '^Trix$', 'Matches the release group Trix (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3399,10 +3691,18 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Trix', 'Anime');
--- --- END op 283
+-- --- END op 346
 
--- --- BEGIN op 284 ( create regular_expression "U3-Web" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('U3-Web', '(?<=^|[\s.-])U3-Web\b', 'Matches release group U3-Web. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 347 ( update regular_expression "Tsundere" )
+update "regular_expressions" set "pattern" = '^Tsundere$' where "name" = 'Tsundere' and "pattern" = '(?<=^|[\s.-])Tsundere\b';
+-- --- END op 347
+
+-- --- BEGIN op 348 ( update regular_expression "TTGA" )
+update "regular_expressions" set "pattern" = '^TTGA$' where "name" = 'TTGA' and "pattern" = '(?<=^|[\s.-])TTGA\b';
+-- --- END op 348
+
+-- --- BEGIN op 349 ( create regular_expression "U3-Web" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('U3-Web', '^U3-Web$', 'Matches the release group U3-Web (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3411,10 +3711,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('U3-Web', 'Anime');
--- --- END op 284
+-- --- END op 349
 
--- --- BEGIN op 285 ( create regular_expression "uba" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('uba', '(?<=^|[\s.-])uba\b', 'Matches release group uba. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 350 ( create regular_expression "uba" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('uba', '^uba$', 'Matches the release group uba (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3423,10 +3723,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('uba', 'Anime');
--- --- END op 285
+-- --- END op 350
 
--- --- BEGIN op 286 ( create regular_expression "UltraRemux" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('UltraRemux', '(?<=^|[\s.-])UltraRemux\b', 'Matches release group UltraRemux. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 351 ( update regular_expression "UDF" )
+update "regular_expressions" set "pattern" = '^UDF$' where "name" = 'UDF' and "pattern" = '(?<=^|[\s.-])UDF\b';
+-- --- END op 351
+
+-- --- BEGIN op 352 ( create regular_expression "UltraRemux" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('UltraRemux', '^UltraRemux$', 'Matches the release group UltraRemux (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3435,10 +3739,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('UltraRemux', 'Anime');
--- --- END op 286
+-- --- END op 352
 
--- --- BEGIN op 287 ( create regular_expression "UNBIASED" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('UNBIASED', '(?<=^|[\s.-])UNBIASED\b', 'Matches release group UNBIASED. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 353 ( create regular_expression "UNBIASED" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('UNBIASED', '^UNBIASED$', 'Matches the release group UNBIASED (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3447,10 +3751,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('UNBIASED', 'Anime');
--- --- END op 287
+-- --- END op 353
 
--- --- BEGIN op 288 ( create regular_expression "uP" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('uP', '(?<=^|[\s.-])uP\b', 'Matches release group uP. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 354 ( create regular_expression "uP" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('uP', '^uP$', 'Matches the release group uP (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3459,10 +3763,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('uP', 'Anime');
--- --- END op 288
+-- --- END op 354
 
--- --- BEGIN op 289 ( create regular_expression "UQW" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('UQW', '(?<=^|[\s.-])UQW\b', 'Matches release group UQW. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 355 ( create regular_expression "UQW" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('UQW', '^UQW$', 'Matches the release group UQW (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3471,10 +3775,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('UQW', 'Anime');
--- --- END op 289
+-- --- END op 355
 
--- --- BEGIN op 290 ( create regular_expression "URANIME" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('URANIME', '(?<=^|[\s.-])URANIME\b', 'Matches release group URANIME. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 356 ( create regular_expression "URANIME" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('URANIME', '^URANIME$', 'Matches the release group URANIME (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3483,10 +3787,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('URANIME', 'Anime');
--- --- END op 290
+-- --- END op 356
 
--- --- BEGIN op 291 ( create regular_expression "USD" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('USD', '(?<=^|[\s.-])USD\b', 'Matches release group USD. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 357 ( create regular_expression "USD" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('USD', '^USD$', 'Matches the release group USD (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3495,10 +3799,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('USD', 'Anime');
--- --- END op 291
+-- --- END op 357
 
--- --- BEGIN op 292 ( create regular_expression "Valenciano" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Valenciano', '(?<=^|[\s.-])Valenciano\b', 'Matches release group Valenciano. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 358 ( create regular_expression "Valenciano" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Valenciano', '^Valenciano$', 'Matches the release group Valenciano (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3507,10 +3811,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Valenciano', 'Anime');
--- --- END op 292
+-- --- END op 358
 
--- --- BEGIN op 293 ( create regular_expression "Vanilla" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Vanilla', '(?<=^|[\s.-])Vanilla\b', 'Matches release group Vanilla. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 359 ( create regular_expression "Vanilla" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Vanilla', '^Vanilla$', 'Matches the release group Vanilla (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3519,10 +3823,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Vanilla', 'Anime');
--- --- END op 293
+-- --- END op 359
 
--- --- BEGIN op 294 ( create regular_expression "VipapkStudios" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('VipapkStudios', '(?<=^|[\s.-])VipapkStudios\b', 'Matches release group VipapkStudios. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 360 ( update regular_expression "VARYG" )
+update "regular_expressions" set "pattern" = '^VARYG$' where "name" = 'VARYG' and "pattern" = '(?<=^|[\s.-])VARYG\b';
+-- --- END op 360
+
+-- --- BEGIN op 361 ( create regular_expression "VipapkStudios" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('VipapkStudios', '^VipapkStudios$', 'Matches the release group VipapkStudios (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3531,10 +3839,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('VipapkStudios', 'Anime');
--- --- END op 294
+-- --- END op 361
 
--- --- BEGIN op 295 ( create regular_expression "Virtuality" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Virtuality', '(?<=^|[\s.-])Virtuality\b', 'Matches release group Virtuality. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 362 ( create regular_expression "Virtuality" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Virtuality', '^Virtuality$', 'Matches the release group Virtuality (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3543,10 +3851,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Virtuality', 'Anime');
--- --- END op 295
+-- --- END op 362
 
--- --- BEGIN op 296 ( create regular_expression "Vivid" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Vivid', '(?<=^|[\s.-])Vivid\b', 'Matches release group Vivid. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 363 ( create regular_expression "Vivid" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Vivid', '^Vivid$', 'Matches the release group Vivid (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3555,10 +3863,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Vivid', 'Anime');
--- --- END op 296
+-- --- END op 363
 
--- --- BEGIN op 297 ( create regular_expression "VULCAN" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('VULCAN', '(?<=^|[\s.-])VULCAN\b', 'Matches release group VULCAN. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 364 ( update regular_expression "Vodes" )
+update "regular_expressions" set "pattern" = '^Vodes$' where "name" = 'Vodes' and "pattern" = '(?<=^|[\s.-])Vodes\b';
+-- --- END op 364
+
+-- --- BEGIN op 365 ( create regular_expression "VULCAN" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('VULCAN', '^VULCAN$', 'Matches the release group VULCAN (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3567,10 +3879,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('VULCAN', 'Anime');
--- --- END op 297
+-- --- END op 365
 
--- --- BEGIN op 298 ( create regular_expression "WAP" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('WAP', '(?<=^|[\s.-])WAP\b', 'Matches release group WAP. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 366 ( create regular_expression "WAP" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('WAP', '^WAP$', 'Matches the release group WAP (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3579,10 +3891,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('WAP', 'Anime');
--- --- END op 298
+-- --- END op 366
 
--- --- BEGIN op 299 ( create regular_expression "Wardevil" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Wardevil', '(?<=^|[\s.-])Wardevil\b', 'Matches release group Wardevil. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 367 ( create regular_expression "Wardevil" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Wardevil', '^Wardevil$', 'Matches the release group Wardevil (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3591,10 +3903,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Wardevil', 'Anime');
--- --- END op 299
+-- --- END op 367
 
--- --- BEGIN op 300 ( create regular_expression "WSE" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('WSE', '(?<=^|[\s.-])WSE\b', 'Matches release group WSE. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 368 ( update regular_expression "WBDP" )
+update "regular_expressions" set "pattern" = '^WBDP$' where "name" = 'WBDP' and "pattern" = '(?<=^|[\s.-])WBDP\b';
+-- --- END op 368
+
+-- --- BEGIN op 369 ( create regular_expression "WSE" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('WSE', '^WSE$', 'Matches the release group WSE (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3603,10 +3919,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('WSE', 'Anime');
--- --- END op 300
+-- --- END op 369
 
--- --- BEGIN op 301 ( create regular_expression "WtF Anime" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('WtF Anime', '(?<=^|[\s.-])WtF Anime\b', 'Matches release group WtF Anime. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 370 ( create regular_expression "WtF Anime" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('WtF Anime', '^WtF Anime$', 'Matches the release group WtF Anime (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3615,10 +3931,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('WtF Anime', 'Anime');
--- --- END op 301
+-- --- END op 370
 
--- --- BEGIN op 302 ( create regular_expression "xiao-av1" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('xiao-av1', '(?<=^|[\s.-])xiao-av1\b', 'Matches release group xiao-av1. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 371 ( create regular_expression "xiao-av1" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('xiao-av1', '^xiao-av1$', 'Matches the release group xiao-av1 (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3627,10 +3943,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('xiao-av1', 'Anime');
--- --- END op 302
+-- --- END op 371
 
--- --- BEGIN op 303 ( create regular_expression "Yabai_Desu_NeRandomRemux" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Yabai_Desu_NeRandomRemux', '(?<=^|[\s.-])Yabai_Desu_NeRandomRemux\b', 'Matches release group Yabai_Desu_NeRandomRemux. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 372 ( create regular_expression "Yabai_Desu_NeRandomRemux" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Yabai_Desu_NeRandomRemux', '^Yabai_Desu_NeRandomRemux$', 'Matches the release group Yabai_Desu_NeRandomRemux (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3639,10 +3955,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Yabai_Desu_NeRandomRemux', 'Anime');
--- --- END op 303
+-- --- END op 372
 
--- --- BEGIN op 304 ( create regular_expression "YakuboEncodes" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('YakuboEncodes', '(?<=^|[\s.-])YakuboEncodes\b', 'Matches release group YakuboEncodes. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 373 ( create regular_expression "YakuboEncodes" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('YakuboEncodes', '^YakuboEncodes$', 'Matches the release group YakuboEncodes (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3651,10 +3967,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('YakuboEncodes', 'Anime');
--- --- END op 304
+-- --- END op 373
 
--- --- BEGIN op 305 ( create regular_expression "Yoghurt" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Yoghurt', '(?<=^|[\s.-])Yoghurt\b', 'Matches release group Yoghurt. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 374 ( create regular_expression "Yoghurt" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Yoghurt', '^Yoghurt$', 'Matches the release group Yoghurt (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3663,10 +3979,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Yoghurt', 'Anime');
--- --- END op 305
+-- --- END op 374
 
--- --- BEGIN op 306 ( create regular_expression "youshikibi" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('youshikibi', '(?<=^|[\s.-])youshikibi\b', 'Matches release group youshikibi. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 375 ( create regular_expression "youshikibi" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('youshikibi', '^youshikibi$', 'Matches the release group youshikibi (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3675,10 +3991,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('youshikibi', 'Anime');
--- --- END op 306
+-- --- END op 375
 
--- --- BEGIN op 307 ( create regular_expression "YuiSubs" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('YuiSubs', '(?<=^|[\s.-])YuiSubs\b', 'Matches release group YuiSubs. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 376 ( create regular_expression "YuiSubs" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('YuiSubs', '^YuiSubs$', 'Matches the release group YuiSubs (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3687,10 +4003,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('YuiSubs', 'Anime');
--- --- END op 307
+-- --- END op 376
 
--- --- BEGIN op 308 ( create regular_expression "Yun" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Yun', '(?<=^|[\s.-])Yun\b', 'Matches release group Yun. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 377 ( update regular_expression "Yuki" )
+update "regular_expressions" set "pattern" = '^Yuki$' where "name" = 'Yuki' and "pattern" = '(?<=^|[\s.-])Yuki\b';
+-- --- END op 377
+
+-- --- BEGIN op 378 ( create regular_expression "Yun" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Yun', '^Yun$', 'Matches the release group Yun (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3699,10 +4019,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Yun', 'Anime');
--- --- END op 308
+-- --- END op 378
 
--- --- BEGIN op 309 ( create regular_expression "YURASUKA" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('YURASUKA', '(?<=^|[\s.-])YURASUKA\b', 'Matches release group YURASUKA. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 379 ( create regular_expression "YURASUKA" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('YURASUKA', '^YURASUKA$', 'Matches the release group YURASUKA (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3711,10 +4031,14 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('YURASUKA', 'Anime');
--- --- END op 309
+-- --- END op 379
 
--- --- BEGIN op 310 ( create regular_expression "Z4ST1N" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Z4ST1N', '(?<=^|[\s.-])Z4ST1N\b', 'Matches release group Z4ST1N. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 380 ( update regular_expression "YURI" )
+update "regular_expressions" set "pattern" = '^YURI$' where "name" = 'YURI' and "pattern" = '(?<=^|[\s.-])YURI\b';
+-- --- END op 380
+
+-- --- BEGIN op 381 ( create regular_expression "Z4ST1N" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Z4ST1N', '^Z4ST1N$', 'Matches the release group Z4ST1N (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3723,10 +4047,10 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Z4ST1N', 'Anime');
--- --- END op 310
+-- --- END op 381
 
--- --- BEGIN op 311 ( create regular_expression "ZeroBuild" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ZeroBuild', '(?<=^|[\s.-])ZeroBuild\b', 'Matches release group ZeroBuild. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 382 ( create regular_expression "ZeroBuild" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ZeroBuild', '^ZeroBuild$', 'Matches the release group ZeroBuild (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3735,10 +4059,26 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ZeroBuild', 'Anime');
--- --- END op 311
+-- --- END op 382
 
--- --- BEGIN op 312 ( create regular_expression "zza" )
-insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('zza', '(?<=^|[\s.-])zza\b', 'Matches release group zza. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+-- --- BEGIN op 383 ( create regular_expression "ZigZag (Anime)" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('ZigZag (Anime)', '^ZigZag$', 'Matches the release group ZigZag (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
+
+insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ZigZag (Anime)', 'Release Group');
+
+insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
+
+INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('ZigZag (Anime)', 'Anime');
+-- --- END op 383
+
+-- --- BEGIN op 384 ( update regular_expression "ZR" )
+update "regular_expressions" set "pattern" = '^ZR$' where "name" = 'ZR' and "pattern" = '(?<=^|[\s.-])ZR\b';
+-- --- END op 384
+
+-- --- BEGIN op 385 ( create regular_expression "zza" )
+insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('zza', '^zza$', 'Matches the release group zza (whole name). From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Release Group') on conflict ("name") do nothing;
 
@@ -3747,9 +4087,9 @@ INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES (
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('zza', 'Anime');
--- --- END op 312
+-- --- END op 385
 
--- --- BEGIN op 313 ( create custom_format "Anime 1080p Balanced Tier 1" )
+-- --- BEGIN op 386 ( create custom_format "Anime 1080p Balanced Tier 1" )
 insert into "custom_formats" ("name", "description") values ('Anime 1080p Balanced Tier 1', 'TRaSH Anime BD Tier 01-05 groups whose SeaDex 1080p series encodes are at most 1.25 times the size of a web release. Group patterns from TRaSH-Guides (MIT) at 1a8f42d7ebc5e6e11a6fd0fb60470bb7bcf78906; size per episode from SeaDex (seadex.moe) torrent file lists. Generated for 1080p Balanced (Anime).');
 
 insert into "tags" ("name") values ('1080p') on conflict ("name") do nothing;
@@ -3943,9 +4283,9 @@ INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expr
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 1', 'ZR', 'release_group', 'all', 0, 0);
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 1', 'ZR', 'ZR');
--- --- END op 313
+-- --- END op 386
 
--- --- BEGIN op 314 ( create custom_format "Anime 1080p Balanced Tier 2" )
+-- --- BEGIN op 387 ( create custom_format "Anime 1080p Balanced Tier 2" )
 insert into "custom_formats" ("name", "description") values ('Anime 1080p Balanced Tier 2', 'TRaSH Anime BD Tier 01-05 groups at 1.25 to 1.75 times the size of a web release (SeaDex). Group patterns from TRaSH-Guides (MIT) at 1a8f42d7ebc5e6e11a6fd0fb60470bb7bcf78906; size per episode from SeaDex (seadex.moe) torrent file lists. Generated for 1080p Balanced (Anime).');
 
 insert into "tags" ("name") values ('1080p') on conflict ("name") do nothing;
@@ -4067,9 +4407,9 @@ INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expr
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 2', 'Yuki', 'release_group', 'all', 0, 0);
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 2', 'Yuki', 'Yuki');
--- --- END op 314
+-- --- END op 387
 
--- --- BEGIN op 315 ( create custom_format "Anime 1080p Balanced Tier 3" )
+-- --- BEGIN op 388 ( create custom_format "Anime 1080p Balanced Tier 3" )
 insert into "custom_formats" ("name", "description") values ('Anime 1080p Balanced Tier 3', 'TRaSH Anime BD Tier 01-05 groups with fewer than 5 SeaDex 1080p series encodes (size unknown). Group patterns from TRaSH-Guides (MIT) at 1a8f42d7ebc5e6e11a6fd0fb60470bb7bcf78906; size per episode from SeaDex (seadex.moe) torrent file lists. Generated for 1080p Balanced (Anime).');
 
 insert into "tags" ("name") values ('1080p') on conflict ("name") do nothing;
@@ -4236,9 +4576,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 3', 'Moxie', 'Moxie');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 3', 'NAN0', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 3', 'NAN0 (Anime)', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 3', 'NAN0', 'NAN0');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 3', 'NAN0 (Anime)', 'NAN0 (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 3', 'Noiy', 'release_group', 'all', 0, 0);
 
@@ -4311,9 +4651,9 @@ INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expr
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 3', 'WAP', 'release_group', 'all', 0, 0);
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 3', 'WAP', 'WAP');
--- --- END op 315
+-- --- END op 388
 
--- --- BEGIN op 316 ( create custom_format "Anime 1080p Balanced Tier 4" )
+-- --- BEGIN op 389 ( create custom_format "Anime 1080p Balanced Tier 4" )
 insert into "custom_formats" ("name", "description") values ('Anime 1080p Balanced Tier 4', 'TRaSH Anime BD Tier 06-08 groups up to 1.75 times the size of a web release. Group patterns from TRaSH-Guides (MIT) at 1a8f42d7ebc5e6e11a6fd0fb60470bb7bcf78906; size per episode from SeaDex (seadex.moe) torrent file lists. Generated for 1080p Balanced (Anime).');
 
 insert into "tags" ("name") values ('1080p') on conflict ("name") do nothing;
@@ -4432,9 +4772,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 4', 'EMBER', 'EMBER');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 4', 'Exiled-Destiny (Anime)', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 4', 'Exiled-Destiny', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 4', 'Exiled-Destiny (Anime)', 'Exiled-Destiny (Anime)');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 4', 'Exiled-Destiny', 'Exiled-Destiny');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 4', 'FFF', 'release_group', 'all', 0, 0);
 
@@ -4571,9 +4911,9 @@ INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expr
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 4', 'YURASUKA', 'release_group', 'all', 0, 0);
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 4', 'YURASUKA', 'YURASUKA');
--- --- END op 316
+-- --- END op 389
 
--- --- BEGIN op 317 ( create custom_format "Anime 1080p Balanced Tier 5" )
+-- --- BEGIN op 390 ( create custom_format "Anime 1080p Balanced Tier 5" )
 insert into "custom_formats" ("name", "description") values ('Anime 1080p Balanced Tier 5', 'TRaSH Anime Web Tier 01-03 groups, WEB-DL titles (added to 1080p WEB-DL). Group patterns from TRaSH-Guides (MIT) at 1a8f42d7ebc5e6e11a6fd0fb60470bb7bcf78906; size per episode from SeaDex (seadex.moe) torrent file lists. Generated for 1080p Balanced (Anime).');
 
 insert into "tags" ("name") values ('1080p') on conflict ("name") do nothing;
@@ -4668,9 +5008,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5', 'HatSubs', 'HatSubs');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5', 'Kitsune', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5', 'Kitsune (Anime)', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5', 'Kitsune', 'Kitsune');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5', 'Kitsune (Anime)', 'Kitsune (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5', 'LostYears', 'release_group', 'all', 0, 0);
 
@@ -4736,9 +5076,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5', 'SoM', 'SoM');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5', 'SubsPlus+ (Anime)', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5', 'SubsPlus+', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5', 'SubsPlus+ (Anime)', 'SubsPlus+ (Anime)');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5', 'SubsPlus+', 'SubsPlus+');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5', 'Tenshi', 'release_group', 'all', 0, 0);
 
@@ -4759,9 +5099,9 @@ INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expr
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5', 'ZR', 'release_group', 'all', 0, 0);
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5', 'ZR', 'ZR');
--- --- END op 317
+-- --- END op 390
 
--- --- BEGIN op 318 ( create custom_format "Anime 1080p Balanced Tier 5 (No Source Tag)" )
+-- --- BEGIN op 391 ( create custom_format "Anime 1080p Balanced Tier 5 (No Source Tag)" )
 insert into "custom_formats" ("name", "description") values ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'TRaSH Anime Web Tier 01-03 groups, titles without a source tag (Sonarr parses them as HDTV). Group patterns from TRaSH-Guides (MIT) at 1a8f42d7ebc5e6e11a6fd0fb60470bb7bcf78906; size per episode from SeaDex (seadex.moe) torrent file lists. Generated for 1080p Balanced (Anime).');
 
 insert into "tags" ("name") values ('1080p') on conflict ("name") do nothing;
@@ -4852,9 +5192,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'HatSubs', 'HatSubs');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'Kitsune', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'Kitsune (Anime)', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'Kitsune', 'Kitsune');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'Kitsune (Anime)', 'Kitsune (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'LostYears', 'release_group', 'all', 0, 0);
 
@@ -4920,9 +5260,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'SoM', 'SoM');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'SubsPlus+ (Anime)', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'SubsPlus+', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'SubsPlus+ (Anime)', 'SubsPlus+ (Anime)');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'SubsPlus+', 'SubsPlus+');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'Tenshi', 'release_group', 'all', 0, 0);
 
@@ -4943,9 +5283,9 @@ INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expr
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'ZR', 'release_group', 'all', 0, 0);
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 5 (No Source Tag)', 'ZR', 'ZR');
--- --- END op 318
+-- --- END op 391
 
--- --- BEGIN op 319 ( create custom_format "Anime 1080p Balanced Tier 6" )
+-- --- BEGIN op 392 ( create custom_format "Anime 1080p Balanced Tier 6" )
 insert into "custom_formats" ("name", "description") values ('Anime 1080p Balanced Tier 6', 'TRaSH Anime Web Tier 04-06 groups, WEB-DL titles (added to 1080p WEB-DL). Group patterns from TRaSH-Guides (MIT) at 1a8f42d7ebc5e6e11a6fd0fb60470bb7bcf78906; size per episode from SeaDex (seadex.moe) torrent file lists. Generated for 1080p Balanced (Anime).');
 
 insert into "tags" ("name") values ('1080p') on conflict ("name") do nothing;
@@ -5024,9 +5364,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6', 'Kaleido', 'Kaleido');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6', 'KAN3D2M', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6', 'KAN3D2M (Anime)', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6', 'KAN3D2M', 'KAN3D2M');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6', 'KAN3D2M (Anime)', 'KAN3D2M (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6', 'Kantai', 'release_group', 'all', 0, 0);
 
@@ -5048,9 +5388,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6', 'NanDesuKa', 'NanDesuKa');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6', 'playWEB', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6', 'PlayWeb (Anime)', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6', 'playWEB', 'playWEB');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6', 'PlayWeb (Anime)', 'PlayWeb (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6', 'SobsPlease', 'release_group', 'all', 0, 0);
 
@@ -5080,12 +5420,12 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6', 'VARYG', 'VARYG');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6', 'ZiGZAG', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6', 'ZigZag (Anime)', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6', 'ZiGZAG', 'ZiGZAG');
--- --- END op 319
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6', 'ZigZag (Anime)', 'ZigZag (Anime)');
+-- --- END op 392
 
--- --- BEGIN op 320 ( create custom_format "Anime 1080p Balanced Tier 6 (No Source Tag)" )
+-- --- BEGIN op 393 ( create custom_format "Anime 1080p Balanced Tier 6 (No Source Tag)" )
 insert into "custom_formats" ("name", "description") values ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'TRaSH Anime Web Tier 04-06 groups, titles without a source tag (Sonarr parses them as HDTV). Group patterns from TRaSH-Guides (MIT) at 1a8f42d7ebc5e6e11a6fd0fb60470bb7bcf78906; size per episode from SeaDex (seadex.moe) torrent file lists. Generated for 1080p Balanced (Anime).');
 
 insert into "tags" ("name") values ('1080p') on conflict ("name") do nothing;
@@ -5160,9 +5500,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'Kaleido', 'Kaleido');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'KAN3D2M', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'KAN3D2M (Anime)', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'KAN3D2M', 'KAN3D2M');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'KAN3D2M (Anime)', 'KAN3D2M (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'Kantai', 'release_group', 'all', 0, 0);
 
@@ -5184,9 +5524,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'NanDesuKa', 'NanDesuKa');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'playWEB', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'PlayWeb (Anime)', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'playWEB', 'playWEB');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'PlayWeb (Anime)', 'PlayWeb (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'SobsPlease', 'release_group', 'all', 0, 0);
 
@@ -5216,12 +5556,12 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'VARYG', 'VARYG');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'ZiGZAG', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'ZigZag (Anime)', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'ZiGZAG', 'ZiGZAG');
--- --- END op 320
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Balanced Tier 6 (No Source Tag)', 'ZigZag (Anime)', 'ZigZag (Anime)');
+-- --- END op 393
 
--- --- BEGIN op 321 ( create custom_format "Anime 1080p Large Encodes" )
+-- --- BEGIN op 394 ( create custom_format "Anime 1080p Large Encodes" )
 insert into "custom_formats" ("name", "description") values ('Anime 1080p Large Encodes', 'TRaSH Anime BD tier groups above 1.75 times the size of a web release (SeaDex): taken only when no smaller release exists. Group patterns from TRaSH-Guides (MIT) at 1a8f42d7ebc5e6e11a6fd0fb60470bb7bcf78906; size per episode from SeaDex (seadex.moe) torrent file lists. Generated for 1080p Balanced (Anime).');
 
 insert into "tags" ("name") values ('1080p') on conflict ("name") do nothing;
@@ -5263,9 +5603,9 @@ INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expr
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime 1080p Large Encodes', 'ZeroBuild', 'release_group', 'all', 0, 0);
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime 1080p Large Encodes', 'ZeroBuild', 'ZeroBuild');
--- --- END op 321
+-- --- END op 394
 
--- --- BEGIN op 322 ( create custom_format "Anime Banned Groups" )
+-- --- BEGIN op 395 ( create custom_format "Anime Banned Groups" )
 insert into "custom_formats" ("name", "description") values ('Anime Banned Groups', 'TRaSH Anime LQ Groups and Anime Raws. Group patterns from TRaSH-Guides (MIT) at 1a8f42d7ebc5e6e11a6fd0fb60470bb7bcf78906; size per episode from SeaDex (seadex.moe) torrent file lists. Generated for 1080p Balanced (Anime).');
 
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
@@ -5412,13 +5752,13 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime Banned Groups', 'DaddySubs', 'DaddySubs');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime Banned Groups', 'DARKFLiX', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime Banned Groups', 'DARKFLiX (Anime)', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime Banned Groups', 'DARKFLiX', 'DARKFLiX');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime Banned Groups', 'DARKFLiX (Anime)', 'DARKFLiX (Anime)');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime Banned Groups', 'dB', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime Banned Groups', 'DB (Anime)', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime Banned Groups', 'dB', 'dB');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime Banned Groups', 'DB (Anime)', 'DB (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime Banned Groups', 'DBArabic', 'release_group', 'all', 0, 0);
 
@@ -5496,9 +5836,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime Banned Groups', 'HollowRoxas', 'HollowRoxas');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime Banned Groups', 'HR', 'release_group', 'all', 0, 0);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime Banned Groups', 'HR (Anime)', 'release_group', 'all', 0, 0);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime Banned Groups', 'HR', 'HR');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime Banned Groups', 'HR (Anime)', 'HR (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime Banned Groups', 'ICEBLUE', 'release_group', 'all', 0, 0);
 
@@ -5911,17 +6251,17 @@ INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expr
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime Banned Groups', 'zza', 'release_group', 'all', 0, 0);
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime Banned Groups', 'zza', 'zza');
--- --- END op 322
+-- --- END op 395
 
--- --- BEGIN op 323 ( create regular_expression "Raw Files" )
+-- --- BEGIN op 396 ( create regular_expression "Raw Files" )
 insert into "regular_expressions" ("name", "pattern", "description", "regex101_id") values ('Raw Files', '\b(M2TS|BDMV|BDVD)\b', 'Matches Raw Files in the release title. From TRaSH-Guides'' anime tiers (MIT, 1a8f42d)', NULL);
 
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
 
 INSERT INTO regular_expression_tags (regular_expression_name, tag_name) VALUES ('Raw Files', 'Anime');
--- --- END op 323
+-- --- END op 396
 
--- --- BEGIN op 324 ( create custom_format "Anime Raw Files" )
+-- --- BEGIN op 397 ( create custom_format "Anime Raw Files" )
 insert into "custom_formats" ("name", "description") values ('Anime Raw Files', 'TRaSH-Guides'' anime raw-file entry (1a8f42d): untouched disc files (M2TS/BDMV) in the title. Group patterns from TRaSH-Guides (MIT) at 1a8f42d7ebc5e6e11a6fd0fb60470bb7bcf78906; size per episode from SeaDex (seadex.moe) torrent file lists. Generated for 1080p Balanced (Anime).');
 
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
@@ -5935,9 +6275,9 @@ INSERT INTO custom_format_tags (custom_format_name, tag_name) VALUES ('Anime Raw
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('Anime Raw Files', 'Raw Files', 'release_title', 'all', 0, 1);
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('Anime Raw Files', 'Raw Files', 'Raw Files');
--- --- END op 324
+-- --- END op 397
 
--- --- BEGIN op 325 ( create custom_format "x265 (Not an Anime Tier Group)" )
+-- --- BEGIN op 398 ( create custom_format "x265 (Not an Anime Tier Group)" )
 insert into "custom_formats" ("name", "description") values ('x265 (Not an Anime Tier Group)', 'x265/HEVC below 2160p from a group that is not in an anime tier format. Used by 1080p Balanced (Anime) in place of x265, which it does not ban: most anime Blu-ray encodes are HEVC.');
 
 insert into "tags" ("name") values ('Anime') on conflict ("name") do nothing;
@@ -6232,9 +6572,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not Erai-Raws', 'Erai-Raws');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not Exiled-Destiny (Anime)', 'release_group', 'all', 1, 1);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not Exiled-Destiny', 'release_group', 'all', 1, 1);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not Exiled-Destiny (Anime)', 'Exiled-Destiny (Anime)');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not Exiled-Destiny', 'Exiled-Destiny');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not EXP', 'release_group', 'all', 1, 1);
 
@@ -6396,9 +6736,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not Kametsu', 'Kametsu');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not KAN3D2M', 'release_group', 'all', 1, 1);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not KAN3D2M (Anime)', 'release_group', 'all', 1, 1);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not KAN3D2M', 'KAN3D2M');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not KAN3D2M (Anime)', 'KAN3D2M (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not Kantai', 'release_group', 'all', 1, 1);
 
@@ -6420,9 +6760,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not KH', 'KH');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not Kitsune', 'release_group', 'all', 1, 1);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not Kitsune (Anime)', 'release_group', 'all', 1, 1);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not Kitsune', 'Kitsune');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not Kitsune (Anime)', 'Kitsune (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not KiyoshiStar', 'release_group', 'all', 1, 1);
 
@@ -6524,9 +6864,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not naiyas', 'naiyas');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not NAN0', 'release_group', 'all', 1, 1);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not NAN0 (Anime)', 'release_group', 'all', 1, 1);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not NAN0', 'NAN0');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not NAN0 (Anime)', 'NAN0 (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not NanDesuKa', 'release_group', 'all', 1, 1);
 
@@ -6604,9 +6944,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not Pizza', 'Pizza');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not playWEB', 'release_group', 'all', 1, 1);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not PlayWeb (Anime)', 'release_group', 'all', 1, 1);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not playWEB', 'playWEB');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not PlayWeb (Anime)', 'PlayWeb (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not PMR', 'release_group', 'all', 1, 1);
 
@@ -6748,9 +7088,9 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not SubsPlease', 'SubsPlease');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not SubsPlus+ (Anime)', 'release_group', 'all', 1, 1);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not SubsPlus+', 'release_group', 'all', 1, 1);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not SubsPlus+ (Anime)', 'SubsPlus+ (Anime)');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not SubsPlus+', 'SubsPlus+');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not Sylvar', 'release_group', 'all', 1, 1);
 
@@ -6860,16 +7200,16 @@ INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, 
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not ZeroBuild', 'ZeroBuild');
 
-INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not ZiGZAG', 'release_group', 'all', 1, 1);
+INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not ZigZag (Anime)', 'release_group', 'all', 1, 1);
 
-INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not ZiGZAG', 'ZiGZAG');
+INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not ZigZag (Anime)', 'ZigZag (Anime)');
 
 INSERT INTO custom_format_conditions (custom_format_name, name, type, arr_type, negate, required) VALUES ('x265 (Not an Anime Tier Group)', 'Not ZR', 'release_group', 'all', 1, 1);
 
 INSERT INTO condition_patterns (custom_format_name, condition_name, regular_expression_name) VALUES ('x265 (Not an Anime Tier Group)', 'Not ZR', 'ZR');
--- --- END op 325
+-- --- END op 398
 
--- --- BEGIN op 326 ( create quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 399 ( create quality_profile "1080p Balanced (Anime)" )
 insert into "quality_profiles" ("name", "description", "upgrades_allowed", "minimum_custom_format_score", "upgrade_until_score", "upgrade_score_increment") values ('1080p Balanced (Anime)', '1080p Balanced for anime: the same qualities and scores as 1080p Balanced, plus anime release group tiers. Group order comes from TRaSH-Guides'' anime tiers (as per SeaDex); SeaDex size per episode only moves a Blu-ray group down: an encode at most 1.25 times the size of a web release comes first, up to 1.75 times next, larger ones below web. Web releases from TRaSH''s anime web tiers come after the Blu-ray tiers.', 1, 200000, 1000000, 1);
 
 insert into "tags" ("name") values ('1080p') on conflict ("name") do nothing;
@@ -6963,9 +7303,9 @@ INSERT INTO quality_profile_qualities (quality_profile_name, quality_name, quali
 INSERT INTO quality_profile_qualities (quality_profile_name, quality_name, quality_group_name, position, enabled, upgrade_until) VALUES ('1080p Balanced (Anime)', 'Unknown', NULL, 19, 0, 0);
 
 INSERT INTO quality_profile_languages (quality_profile_name, language_name, type) VALUES ('1080p Balanced (Anime)', 'Any', 'simple');
--- --- END op 326
+-- --- END op 399
 
--- --- BEGIN op 327 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 400 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p Balanced Tier 1', 'radarr', 861000
 WHERE NOT EXISTS (
@@ -6974,9 +7314,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p Balanced Tier 1'
     AND arr_type = 'radarr'
 );
--- --- END op 327
+-- --- END op 400
 
--- --- BEGIN op 328 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 401 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p Balanced Tier 1', 'sonarr', 861000
 WHERE NOT EXISTS (
@@ -6985,9 +7325,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p Balanced Tier 1'
     AND arr_type = 'sonarr'
 );
--- --- END op 328
+-- --- END op 401
 
--- --- BEGIN op 329 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 402 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p Balanced Tier 2', 'radarr', 860000
 WHERE NOT EXISTS (
@@ -6996,9 +7336,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p Balanced Tier 2'
     AND arr_type = 'radarr'
 );
--- --- END op 329
+-- --- END op 402
 
--- --- BEGIN op 330 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 403 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p Balanced Tier 2', 'sonarr', 860000
 WHERE NOT EXISTS (
@@ -7007,9 +7347,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p Balanced Tier 2'
     AND arr_type = 'sonarr'
 );
--- --- END op 330
+-- --- END op 403
 
--- --- BEGIN op 331 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 404 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p HDTV', 'radarr', 80000
 WHERE NOT EXISTS (
@@ -7018,9 +7358,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p HDTV'
     AND arr_type = 'radarr'
 );
--- --- END op 331
+-- --- END op 404
 
--- --- BEGIN op 332 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 405 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p HDTV', 'sonarr', 80000
 WHERE NOT EXISTS (
@@ -7029,9 +7369,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p HDTV'
     AND arr_type = 'sonarr'
 );
--- --- END op 332
+-- --- END op 405
 
--- --- BEGIN op 333 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 406 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p HDTV Tier 1', 'radarr', 42000
 WHERE NOT EXISTS (
@@ -7040,9 +7380,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p HDTV Tier 1'
     AND arr_type = 'radarr'
 );
--- --- END op 333
+-- --- END op 406
 
--- --- BEGIN op 334 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 407 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p HDTV Tier 1', 'sonarr', 42000
 WHERE NOT EXISTS (
@@ -7051,9 +7391,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p HDTV Tier 1'
     AND arr_type = 'sonarr'
 );
--- --- END op 334
+-- --- END op 407
 
--- --- BEGIN op 335 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 408 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p HDTV Tier 2', 'radarr', 41000
 WHERE NOT EXISTS (
@@ -7062,9 +7402,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p HDTV Tier 2'
     AND arr_type = 'radarr'
 );
--- --- END op 335
+-- --- END op 408
 
--- --- BEGIN op 336 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 409 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p HDTV Tier 2', 'sonarr', 41000
 WHERE NOT EXISTS (
@@ -7073,9 +7413,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p HDTV Tier 2'
     AND arr_type = 'sonarr'
 );
--- --- END op 336
+-- --- END op 409
 
--- --- BEGIN op 337 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 410 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p HDTV Tier 3', 'radarr', 40000
 WHERE NOT EXISTS (
@@ -7084,9 +7424,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p HDTV Tier 3'
     AND arr_type = 'radarr'
 );
--- --- END op 337
+-- --- END op 410
 
--- --- BEGIN op 338 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 411 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p HDTV Tier 3', 'sonarr', 40000
 WHERE NOT EXISTS (
@@ -7095,9 +7435,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p HDTV Tier 3'
     AND arr_type = 'sonarr'
 );
--- --- END op 338
+-- --- END op 411
 
--- --- BEGIN op 339 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 412 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p WEB-DL', 'radarr', 860000
 WHERE NOT EXISTS (
@@ -7106,9 +7446,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p WEB-DL'
     AND arr_type = 'radarr'
 );
--- --- END op 339
+-- --- END op 412
 
--- --- BEGIN op 340 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 413 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '1080p WEB-DL', 'sonarr', 860000
 WHERE NOT EXISTS (
@@ -7117,9 +7457,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '1080p WEB-DL'
     AND arr_type = 'sonarr'
 );
--- --- END op 340
+-- --- END op 413
 
--- --- BEGIN op 341 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 414 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '3D', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -7128,9 +7468,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '3D'
     AND arr_type = 'radarr'
 );
--- --- END op 341
+-- --- END op 414
 
--- --- BEGIN op 342 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 415 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '480p Bluray', 'radarr', 320000
 WHERE NOT EXISTS (
@@ -7139,9 +7479,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '480p Bluray'
     AND arr_type = 'radarr'
 );
--- --- END op 342
+-- --- END op 415
 
--- --- BEGIN op 343 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 416 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '480p Bluray', 'sonarr', 320000
 WHERE NOT EXISTS (
@@ -7150,9 +7490,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '480p Bluray'
     AND arr_type = 'sonarr'
 );
--- --- END op 343
+-- --- END op 416
 
--- --- BEGIN op 344 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 417 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '480p Quality Tier 1', 'radarr', 83000
 WHERE NOT EXISTS (
@@ -7161,9 +7501,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '480p Quality Tier 1'
     AND arr_type = 'radarr'
 );
--- --- END op 344
+-- --- END op 417
 
--- --- BEGIN op 345 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 418 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '480p Quality Tier 1', 'sonarr', 83000
 WHERE NOT EXISTS (
@@ -7172,9 +7512,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '480p Quality Tier 1'
     AND arr_type = 'sonarr'
 );
--- --- END op 345
+-- --- END op 418
 
--- --- BEGIN op 346 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 419 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '480p Quality Tier 2', 'radarr', 82000
 WHERE NOT EXISTS (
@@ -7183,9 +7523,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '480p Quality Tier 2'
     AND arr_type = 'radarr'
 );
--- --- END op 346
+-- --- END op 419
 
--- --- BEGIN op 347 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 420 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '480p Quality Tier 2', 'sonarr', 82000
 WHERE NOT EXISTS (
@@ -7194,9 +7534,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '480p Quality Tier 2'
     AND arr_type = 'sonarr'
 );
--- --- END op 347
+-- --- END op 420
 
--- --- BEGIN op 348 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 421 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '480p Quality Tier 3', 'radarr', 81000
 WHERE NOT EXISTS (
@@ -7205,9 +7545,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '480p Quality Tier 3'
     AND arr_type = 'radarr'
 );
--- --- END op 348
+-- --- END op 421
 
--- --- BEGIN op 349 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 422 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '480p Quality Tier 3', 'sonarr', 81000
 WHERE NOT EXISTS (
@@ -7216,9 +7556,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '480p Quality Tier 3'
     AND arr_type = 'sonarr'
 );
--- --- END op 349
+-- --- END op 422
 
--- --- BEGIN op 350 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 423 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '480p Quality Tier 4', 'radarr', 80000
 WHERE NOT EXISTS (
@@ -7227,9 +7567,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '480p Quality Tier 4'
     AND arr_type = 'radarr'
 );
--- --- END op 350
+-- --- END op 423
 
--- --- BEGIN op 351 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 424 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '480p Quality Tier 4', 'sonarr', 80000
 WHERE NOT EXISTS (
@@ -7238,9 +7578,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '480p Quality Tier 4'
     AND arr_type = 'sonarr'
 );
--- --- END op 351
+-- --- END op 424
 
--- --- BEGIN op 352 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 425 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '480p WEB-DL', 'radarr', 280000
 WHERE NOT EXISTS (
@@ -7249,9 +7589,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '480p WEB-DL'
     AND arr_type = 'radarr'
 );
--- --- END op 352
+-- --- END op 425
 
--- --- BEGIN op 353 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 426 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '480p WEB-DL', 'sonarr', 280000
 WHERE NOT EXISTS (
@@ -7260,9 +7600,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '480p WEB-DL'
     AND arr_type = 'sonarr'
 );
--- --- END op 353
+-- --- END op 426
 
--- --- BEGIN op 354 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 427 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '576p Bluray', 'radarr', 420000
 WHERE NOT EXISTS (
@@ -7271,9 +7611,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '576p Bluray'
     AND arr_type = 'radarr'
 );
--- --- END op 354
+-- --- END op 427
 
--- --- BEGIN op 355 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 428 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '576p Bluray', 'sonarr', 420000
 WHERE NOT EXISTS (
@@ -7282,9 +7622,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '576p Bluray'
     AND arr_type = 'sonarr'
 );
--- --- END op 355
+-- --- END op 428
 
--- --- BEGIN op 356 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 429 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '576p Quality Tier 1', 'radarr', 103000
 WHERE NOT EXISTS (
@@ -7293,9 +7633,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '576p Quality Tier 1'
     AND arr_type = 'radarr'
 );
--- --- END op 356
+-- --- END op 429
 
--- --- BEGIN op 357 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 430 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '576p Quality Tier 1', 'sonarr', 103000
 WHERE NOT EXISTS (
@@ -7304,9 +7644,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '576p Quality Tier 1'
     AND arr_type = 'sonarr'
 );
--- --- END op 357
+-- --- END op 430
 
--- --- BEGIN op 358 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 431 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '576p Quality Tier 2', 'radarr', 102000
 WHERE NOT EXISTS (
@@ -7315,9 +7655,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '576p Quality Tier 2'
     AND arr_type = 'radarr'
 );
--- --- END op 358
+-- --- END op 431
 
--- --- BEGIN op 359 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 432 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '576p Quality Tier 2', 'sonarr', 102000
 WHERE NOT EXISTS (
@@ -7326,9 +7666,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '576p Quality Tier 2'
     AND arr_type = 'sonarr'
 );
--- --- END op 359
+-- --- END op 432
 
--- --- BEGIN op 360 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 433 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '576p Quality Tier 3', 'radarr', 101000
 WHERE NOT EXISTS (
@@ -7337,9 +7677,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '576p Quality Tier 3'
     AND arr_type = 'radarr'
 );
--- --- END op 360
+-- --- END op 433
 
--- --- BEGIN op 361 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 434 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '576p Quality Tier 3', 'sonarr', 101000
 WHERE NOT EXISTS (
@@ -7348,9 +7688,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '576p Quality Tier 3'
     AND arr_type = 'sonarr'
 );
--- --- END op 361
+-- --- END op 434
 
--- --- BEGIN op 362 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 435 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '576p Quality Tier 4', 'radarr', 100000
 WHERE NOT EXISTS (
@@ -7359,9 +7699,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '576p Quality Tier 4'
     AND arr_type = 'radarr'
 );
--- --- END op 362
+-- --- END op 435
 
--- --- BEGIN op 363 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 436 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '576p Quality Tier 4', 'sonarr', 100000
 WHERE NOT EXISTS (
@@ -7370,9 +7710,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '576p Quality Tier 4'
     AND arr_type = 'sonarr'
 );
--- --- END op 363
+-- --- END op 436
 
--- --- BEGIN op 364 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 437 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '576p WEB-DL', 'radarr', 300000
 WHERE NOT EXISTS (
@@ -7381,9 +7721,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '576p WEB-DL'
     AND arr_type = 'radarr'
 );
--- --- END op 364
+-- --- END op 437
 
--- --- BEGIN op 365 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 438 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '576p WEB-DL', 'sonarr', 300000
 WHERE NOT EXISTS (
@@ -7392,9 +7732,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '576p WEB-DL'
     AND arr_type = 'sonarr'
 );
--- --- END op 365
+-- --- END op 438
 
--- --- BEGIN op 366 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 439 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Balanced Tier 1', 'radarr', 120000
 WHERE NOT EXISTS (
@@ -7403,9 +7743,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Balanced Tier 1'
     AND arr_type = 'radarr'
 );
--- --- END op 366
+-- --- END op 439
 
--- --- BEGIN op 367 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 440 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Balanced Tier 1', 'sonarr', 120000
 WHERE NOT EXISTS (
@@ -7414,9 +7754,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Balanced Tier 1'
     AND arr_type = 'sonarr'
 );
--- --- END op 367
+-- --- END op 440
 
--- --- BEGIN op 368 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 441 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Bluray', 'radarr', 540000
 WHERE NOT EXISTS (
@@ -7425,9 +7765,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Bluray'
     AND arr_type = 'radarr'
 );
--- --- END op 368
+-- --- END op 441
 
--- --- BEGIN op 369 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 442 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Bluray', 'sonarr', 540000
 WHERE NOT EXISTS (
@@ -7436,9 +7776,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Bluray'
     AND arr_type = 'sonarr'
 );
--- --- END op 369
+-- --- END op 442
 
--- --- BEGIN op 370 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 443 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p HDTV', 'radarr', 40000
 WHERE NOT EXISTS (
@@ -7447,9 +7787,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p HDTV'
     AND arr_type = 'radarr'
 );
--- --- END op 370
+-- --- END op 443
 
--- --- BEGIN op 371 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 444 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p HDTV', 'sonarr', 40000
 WHERE NOT EXISTS (
@@ -7458,9 +7798,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p HDTV'
     AND arr_type = 'sonarr'
 );
--- --- END op 371
+-- --- END op 444
 
--- --- BEGIN op 372 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 445 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p HDTV Tier 1', 'radarr', 22000
 WHERE NOT EXISTS (
@@ -7469,9 +7809,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p HDTV Tier 1'
     AND arr_type = 'radarr'
 );
--- --- END op 372
+-- --- END op 445
 
--- --- BEGIN op 373 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 446 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p HDTV Tier 1', 'sonarr', 22000
 WHERE NOT EXISTS (
@@ -7480,9 +7820,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p HDTV Tier 1'
     AND arr_type = 'sonarr'
 );
--- --- END op 373
+-- --- END op 446
 
--- --- BEGIN op 374 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 447 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p HDTV Tier 2', 'radarr', 21000
 WHERE NOT EXISTS (
@@ -7491,9 +7831,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p HDTV Tier 2'
     AND arr_type = 'radarr'
 );
--- --- END op 374
+-- --- END op 447
 
--- --- BEGIN op 375 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 448 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p HDTV Tier 2', 'sonarr', 21000
 WHERE NOT EXISTS (
@@ -7502,9 +7842,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p HDTV Tier 2'
     AND arr_type = 'sonarr'
 );
--- --- END op 375
+-- --- END op 448
 
--- --- BEGIN op 376 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 449 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p HDTV Tier 3', 'radarr', 20000
 WHERE NOT EXISTS (
@@ -7513,9 +7853,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p HDTV Tier 3'
     AND arr_type = 'radarr'
 );
--- --- END op 376
+-- --- END op 449
 
--- --- BEGIN op 377 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 450 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p HDTV Tier 3', 'sonarr', 20000
 WHERE NOT EXISTS (
@@ -7524,9 +7864,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p HDTV Tier 3'
     AND arr_type = 'sonarr'
 );
--- --- END op 377
+-- --- END op 450
 
--- --- BEGIN op 378 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 451 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p ProRes Quality Tier 1', 'radarr', 686000
 WHERE NOT EXISTS (
@@ -7535,9 +7875,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p ProRes Quality Tier 1'
     AND arr_type = 'radarr'
 );
--- --- END op 378
+-- --- END op 451
 
--- --- BEGIN op 379 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 452 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 1', 'all', 85000
 WHERE NOT EXISTS (
@@ -7546,9 +7886,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 1'
     AND arr_type = 'all'
 );
--- --- END op 379
+-- --- END op 452
 
--- --- BEGIN op 380 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 453 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 1', 'radarr', 145000
 WHERE NOT EXISTS (
@@ -7557,9 +7897,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 1'
     AND arr_type = 'radarr'
 );
--- --- END op 380
+-- --- END op 453
 
--- --- BEGIN op 381 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 454 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 1', 'sonarr', 145000
 WHERE NOT EXISTS (
@@ -7568,9 +7908,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 1'
     AND arr_type = 'sonarr'
 );
--- --- END op 381
+-- --- END op 454
 
--- --- BEGIN op 382 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 455 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 2', 'all', 84000
 WHERE NOT EXISTS (
@@ -7579,9 +7919,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 2'
     AND arr_type = 'all'
 );
--- --- END op 382
+-- --- END op 455
 
--- --- BEGIN op 383 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 456 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 2', 'radarr', 144000
 WHERE NOT EXISTS (
@@ -7590,9 +7930,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 2'
     AND arr_type = 'radarr'
 );
--- --- END op 383
+-- --- END op 456
 
--- --- BEGIN op 384 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 457 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 2', 'sonarr', 144000
 WHERE NOT EXISTS (
@@ -7601,9 +7941,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 2'
     AND arr_type = 'sonarr'
 );
--- --- END op 384
+-- --- END op 457
 
--- --- BEGIN op 385 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 458 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 3', 'all', 83000
 WHERE NOT EXISTS (
@@ -7612,9 +7952,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 3'
     AND arr_type = 'all'
 );
--- --- END op 385
+-- --- END op 458
 
--- --- BEGIN op 386 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 459 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 3', 'radarr', 143000
 WHERE NOT EXISTS (
@@ -7623,9 +7963,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 3'
     AND arr_type = 'radarr'
 );
--- --- END op 386
+-- --- END op 459
 
--- --- BEGIN op 387 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 460 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 3', 'sonarr', 143000
 WHERE NOT EXISTS (
@@ -7634,9 +7974,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 3'
     AND arr_type = 'sonarr'
 );
--- --- END op 387
+-- --- END op 460
 
--- --- BEGIN op 388 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 461 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 4', 'all', 82000
 WHERE NOT EXISTS (
@@ -7645,9 +7985,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 4'
     AND arr_type = 'all'
 );
--- --- END op 388
+-- --- END op 461
 
--- --- BEGIN op 389 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 462 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 4', 'radarr', 142000
 WHERE NOT EXISTS (
@@ -7656,9 +7996,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 4'
     AND arr_type = 'radarr'
 );
--- --- END op 389
+-- --- END op 462
 
--- --- BEGIN op 390 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 463 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 4', 'sonarr', 142000
 WHERE NOT EXISTS (
@@ -7667,9 +8007,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 4'
     AND arr_type = 'sonarr'
 );
--- --- END op 390
+-- --- END op 463
 
--- --- BEGIN op 391 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 464 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 5', 'all', 81000
 WHERE NOT EXISTS (
@@ -7678,9 +8018,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 5'
     AND arr_type = 'all'
 );
--- --- END op 391
+-- --- END op 464
 
--- --- BEGIN op 392 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 465 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 5', 'radarr', 141000
 WHERE NOT EXISTS (
@@ -7689,9 +8029,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 5'
     AND arr_type = 'radarr'
 );
--- --- END op 392
+-- --- END op 465
 
--- --- BEGIN op 393 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 466 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 5', 'sonarr', 141000
 WHERE NOT EXISTS (
@@ -7700,9 +8040,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 5'
     AND arr_type = 'sonarr'
 );
--- --- END op 393
+-- --- END op 466
 
--- --- BEGIN op 394 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 467 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 6', 'all', 80000
 WHERE NOT EXISTS (
@@ -7711,9 +8051,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 6'
     AND arr_type = 'all'
 );
--- --- END op 394
+-- --- END op 467
 
--- --- BEGIN op 395 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 468 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 6', 'radarr', 140000
 WHERE NOT EXISTS (
@@ -7722,9 +8062,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 6'
     AND arr_type = 'radarr'
 );
--- --- END op 395
+-- --- END op 468
 
--- --- BEGIN op 396 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 469 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p Quality Tier 6', 'sonarr', 140000
 WHERE NOT EXISTS (
@@ -7733,9 +8073,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p Quality Tier 6'
     AND arr_type = 'sonarr'
 );
--- --- END op 396
+-- --- END op 469
 
--- --- BEGIN op 397 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 470 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p WEB-DL', 'radarr', 660000
 WHERE NOT EXISTS (
@@ -7744,9 +8084,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p WEB-DL'
     AND arr_type = 'radarr'
 );
--- --- END op 397
+-- --- END op 470
 
--- --- BEGIN op 398 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 471 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p WEB-DL', 'sonarr', 660000
 WHERE NOT EXISTS (
@@ -7755,9 +8095,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p WEB-DL'
     AND arr_type = 'sonarr'
 );
--- --- END op 398
+-- --- END op 471
 
--- --- BEGIN op 399 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 472 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', '720p WEBRip', 'radarr', 541000
 WHERE NOT EXISTS (
@@ -7766,9 +8106,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = '720p WEBRip'
     AND arr_type = 'radarr'
 );
--- --- END op 399
+-- --- END op 472
 
--- --- BEGIN op 400 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 473 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'AAC', 'all', 200
 WHERE NOT EXISTS (
@@ -7777,9 +8117,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'AAC'
     AND arr_type = 'all'
 );
--- --- END op 400
+-- --- END op 473
 
--- --- BEGIN op 401 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 474 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'AMZN', 'all', 3000
 WHERE NOT EXISTS (
@@ -7788,9 +8128,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'AMZN'
     AND arr_type = 'all'
 );
--- --- END op 401
+-- --- END op 474
 
--- --- BEGIN op 402 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 475 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'ATV', 'radarr', 2000
 WHERE NOT EXISTS (
@@ -7799,9 +8139,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'ATV'
     AND arr_type = 'radarr'
 );
--- --- END op 402
+-- --- END op 475
 
--- --- BEGIN op 403 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 476 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'ATV', 'sonarr', 2000
 WHERE NOT EXISTS (
@@ -7810,9 +8150,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'ATV'
     AND arr_type = 'sonarr'
 );
--- --- END op 403
+-- --- END op 476
 
--- --- BEGIN op 404 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 477 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'ATVP', 'radarr', 2000
 WHERE NOT EXISTS (
@@ -7821,9 +8161,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'ATVP'
     AND arr_type = 'radarr'
 );
--- --- END op 404
+-- --- END op 477
 
--- --- BEGIN op 405 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 478 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'ATVP', 'sonarr', 3000
 WHERE NOT EXISTS (
@@ -7832,9 +8172,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'ATVP'
     AND arr_type = 'sonarr'
 );
--- --- END op 405
+-- --- END op 478
 
--- --- BEGIN op 406 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 479 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'AV1', 'all', -999999
 WHERE NOT EXISTS (
@@ -7843,9 +8183,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'AV1'
     AND arr_type = 'all'
 );
--- --- END op 406
+-- --- END op 479
 
--- --- BEGIN op 407 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 480 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Amazon Channel Enhancement', 'sonarr', -3000
 WHERE NOT EXISTS (
@@ -7854,9 +8194,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Amazon Channel Enhancement'
     AND arr_type = 'sonarr'
 );
--- --- END op 407
+-- --- END op 480
 
--- --- BEGIN op 408 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 481 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Audio Description', 'all', -999999
 WHERE NOT EXISTS (
@@ -7865,9 +8205,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Audio Description'
     AND arr_type = 'all'
 );
--- --- END op 408
+-- --- END op 481
 
--- --- BEGIN op 409 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 482 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'B&W', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -7876,9 +8216,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'B&W'
     AND arr_type = 'radarr'
 );
--- --- END op 409
+-- --- END op 482
 
--- --- BEGIN op 410 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 483 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'BCORE', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -7887,9 +8227,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'BCORE'
     AND arr_type = 'radarr'
 );
--- --- END op 410
+-- --- END op 483
 
--- --- BEGIN op 411 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 484 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Banned Dual Audio Groups', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -7898,9 +8238,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Banned Dual Audio Groups'
     AND arr_type = 'radarr'
 );
--- --- END op 411
+-- --- END op 484
 
--- --- BEGIN op 412 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 485 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Banned Dual Audio Groups', 'sonarr', -999999
 WHERE NOT EXISTS (
@@ -7909,9 +8249,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Banned Dual Audio Groups'
     AND arr_type = 'sonarr'
 );
--- --- END op 412
+-- --- END op 485
 
--- --- BEGIN op 413 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 486 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Banned Groups', 'all', -999999
 WHERE NOT EXISTS (
@@ -7920,9 +8260,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Banned Groups'
     AND arr_type = 'all'
 );
--- --- END op 413
+-- --- END op 486
 
--- --- BEGIN op 414 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 487 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Banned Groups (Regular)', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -7931,9 +8271,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Banned Groups (Regular)'
     AND arr_type = 'radarr'
 );
--- --- END op 414
+-- --- END op 487
 
--- --- BEGIN op 415 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 488 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Banned Groups (Regular)', 'sonarr', -999999
 WHERE NOT EXISTS (
@@ -7942,9 +8282,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Banned Groups (Regular)'
     AND arr_type = 'sonarr'
 );
--- --- END op 415
+-- --- END op 488
 
--- --- BEGIN op 416 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 489 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Banned Groups (Release Title)', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -7953,9 +8293,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Banned Groups (Release Title)'
     AND arr_type = 'radarr'
 );
--- --- END op 416
+-- --- END op 489
 
--- --- BEGIN op 417 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 490 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Banned Groups (Release Title)', 'sonarr', -999999
 WHERE NOT EXISTS (
@@ -7964,9 +8304,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Banned Groups (Release Title)'
     AND arr_type = 'sonarr'
 );
--- --- END op 417
+-- --- END op 490
 
--- --- BEGIN op 418 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 491 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Banned Language Groups', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -7975,9 +8315,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Banned Language Groups'
     AND arr_type = 'radarr'
 );
--- --- END op 418
+-- --- END op 491
 
--- --- BEGIN op 419 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 492 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Banned Language Groups', 'sonarr', -999999
 WHERE NOT EXISTS (
@@ -7986,9 +8326,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Banned Language Groups'
     AND arr_type = 'sonarr'
 );
--- --- END op 419
+-- --- END op 492
 
--- --- BEGIN op 420 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 493 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Banned WEBRip', 'all', -999999
 WHERE NOT EXISTS (
@@ -7997,9 +8337,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Banned WEBRip'
     AND arr_type = 'all'
 );
--- --- END op 420
+-- --- END op 493
 
--- --- BEGIN op 421 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 494 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'CAM', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -8008,9 +8348,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'CAM'
     AND arr_type = 'radarr'
 );
--- --- END op 421
+-- --- END op 494
 
--- --- BEGIN op 422 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 495 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'CRAV', 'all', 0
 WHERE NOT EXISTS (
@@ -8019,9 +8359,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'CRAV'
     AND arr_type = 'all'
 );
--- --- END op 422
+-- --- END op 495
 
--- --- BEGIN op 423 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 496 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'CRIT', 'radarr', 0
 WHERE NOT EXISTS (
@@ -8030,9 +8370,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'CRIT'
     AND arr_type = 'radarr'
 );
--- --- END op 423
+-- --- END op 496
 
--- --- BEGIN op 424 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 497 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DRPO', 'all', 0
 WHERE NOT EXISTS (
@@ -8041,9 +8381,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DRPO'
     AND arr_type = 'all'
 );
--- --- END op 424
+-- --- END op 497
 
--- --- BEGIN op 425 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 498 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DSCP', 'radarr', 0
 WHERE NOT EXISTS (
@@ -8052,9 +8392,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DSCP'
     AND arr_type = 'radarr'
 );
--- --- END op 425
+-- --- END op 498
 
--- --- BEGIN op 426 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 499 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DSCP', 'sonarr', 0
 WHERE NOT EXISTS (
@@ -8063,9 +8403,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DSCP'
     AND arr_type = 'sonarr'
 );
--- --- END op 426
+-- --- END op 499
 
--- --- BEGIN op 427 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 500 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DSNP', 'radarr', 2000
 WHERE NOT EXISTS (
@@ -8074,9 +8414,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DSNP'
     AND arr_type = 'radarr'
 );
--- --- END op 427
+-- --- END op 500
 
--- --- BEGIN op 428 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 501 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DSNP', 'sonarr', 2000
 WHERE NOT EXISTS (
@@ -8085,9 +8425,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DSNP'
     AND arr_type = 'sonarr'
 );
--- --- END op 428
+-- --- END op 501
 
--- --- BEGIN op 429 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 502 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DTS', 'all', 300
 WHERE NOT EXISTS (
@@ -8096,9 +8436,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DTS'
     AND arr_type = 'all'
 );
--- --- END op 429
+-- --- END op 502
 
--- --- BEGIN op 430 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 503 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DTS-ES', 'all', 500
 WHERE NOT EXISTS (
@@ -8107,9 +8447,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DTS-ES'
     AND arr_type = 'all'
 );
--- --- END op 430
+-- --- END op 503
 
--- --- BEGIN op 431 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 504 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DTS-HD HRA', 'all', 700
 WHERE NOT EXISTS (
@@ -8118,9 +8458,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DTS-HD HRA'
     AND arr_type = 'all'
 );
--- --- END op 431
+-- --- END op 504
 
--- --- BEGIN op 432 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 505 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DVD', 'radarr', 200000
 WHERE NOT EXISTS (
@@ -8129,9 +8469,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DVD'
     AND arr_type = 'radarr'
 );
--- --- END op 432
+-- --- END op 505
 
--- --- BEGIN op 433 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 506 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DVD', 'sonarr', 200000
 WHERE NOT EXISTS (
@@ -8140,9 +8480,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DVD'
     AND arr_type = 'sonarr'
 );
--- --- END op 433
+-- --- END op 506
 
--- --- BEGIN op 434 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 507 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DVD Quality Tier 1', 'radarr', 61000
 WHERE NOT EXISTS (
@@ -8151,9 +8491,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DVD Quality Tier 1'
     AND arr_type = 'radarr'
 );
--- --- END op 434
+-- --- END op 507
 
--- --- BEGIN op 435 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 508 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DVD Quality Tier 1', 'sonarr', 61000
 WHERE NOT EXISTS (
@@ -8162,9 +8502,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DVD Quality Tier 1'
     AND arr_type = 'sonarr'
 );
--- --- END op 435
+-- --- END op 508
 
--- --- BEGIN op 436 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 509 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DVD Quality Tier 2', 'radarr', 60000
 WHERE NOT EXISTS (
@@ -8173,9 +8513,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DVD Quality Tier 2'
     AND arr_type = 'radarr'
 );
--- --- END op 436
+-- --- END op 509
 
--- --- BEGIN op 437 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 510 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DVD Quality Tier 2', 'sonarr', 60000
 WHERE NOT EXISTS (
@@ -8184,9 +8524,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DVD Quality Tier 2'
     AND arr_type = 'sonarr'
 );
--- --- END op 437
+-- --- END op 510
 
--- --- BEGIN op 438 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 511 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DVD Remux', 'radarr', 220000
 WHERE NOT EXISTS (
@@ -8195,9 +8535,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DVD Remux'
     AND arr_type = 'radarr'
 );
--- --- END op 438
+-- --- END op 511
 
--- --- BEGIN op 439 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 512 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'DVD Remux', 'sonarr', 220000
 WHERE NOT EXISTS (
@@ -8206,9 +8546,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'DVD Remux'
     AND arr_type = 'sonarr'
 );
--- --- END op 439
+-- --- END op 512
 
--- --- BEGIN op 440 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 513 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Dolby Atmos', 'all', 400
 WHERE NOT EXISTS (
@@ -8217,9 +8557,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Dolby Atmos'
     AND arr_type = 'all'
 );
--- --- END op 440
+-- --- END op 513
 
--- --- BEGIN op 441 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 514 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Dolby Digital', 'all', 400
 WHERE NOT EXISTS (
@@ -8228,9 +8568,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Dolby Digital'
     AND arr_type = 'all'
 );
--- --- END op 441
+-- --- END op 514
 
--- --- BEGIN op 442 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 515 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Dolby Digital +', 'all', 600
 WHERE NOT EXISTS (
@@ -8239,9 +8579,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Dolby Digital +'
     AND arr_type = 'all'
 );
--- --- END op 442
+-- --- END op 515
 
--- --- BEGIN op 443 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 516 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Dolby Vision', 'all', -999999
 WHERE NOT EXISTS (
@@ -8250,9 +8590,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Dolby Vision'
     AND arr_type = 'all'
 );
--- --- END op 443
+-- --- END op 516
 
--- --- BEGIN op 444 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 517 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Extended Edition', 'radarr', 1000
 WHERE NOT EXISTS (
@@ -8261,9 +8601,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Extended Edition'
     AND arr_type = 'radarr'
 );
--- --- END op 444
+-- --- END op 517
 
--- --- BEGIN op 445 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 518 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Extras', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -8272,9 +8612,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Extras'
     AND arr_type = 'radarr'
 );
--- --- END op 445
+-- --- END op 518
 
--- --- BEGIN op 446 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 519 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Extras', 'sonarr', -999999
 WHERE NOT EXISTS (
@@ -8283,9 +8623,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Extras'
     AND arr_type = 'sonarr'
 );
--- --- END op 446
+-- --- END op 519
 
--- --- BEGIN op 447 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 520 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'FLAC', 'all', 800
 WHERE NOT EXISTS (
@@ -8294,9 +8634,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'FLAC'
     AND arr_type = 'all'
 );
--- --- END op 447
+-- --- END op 520
 
--- --- BEGIN op 448 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 521 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Full Disc', 'all', 0
 WHERE NOT EXISTS (
@@ -8305,9 +8645,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Full Disc'
     AND arr_type = 'all'
 );
--- --- END op 448
+-- --- END op 521
 
--- --- BEGIN op 449 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 522 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Full Disc (Quality Match)', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -8316,9 +8656,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Full Disc (Quality Match)'
     AND arr_type = 'radarr'
 );
--- --- END op 449
+-- --- END op 522
 
--- --- BEGIN op 450 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 523 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'German DL', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -8327,9 +8667,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'German DL'
     AND arr_type = 'radarr'
 );
--- --- END op 450
+-- --- END op 523
 
--- --- BEGIN op 451 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 524 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'German DL', 'sonarr', -999999
 WHERE NOT EXISTS (
@@ -8338,9 +8678,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'German DL'
     AND arr_type = 'sonarr'
 );
--- --- END op 451
+-- --- END op 524
 
--- --- BEGIN op 452 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 525 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'HBO', 'radarr', 0
 WHERE NOT EXISTS (
@@ -8349,9 +8689,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'HBO'
     AND arr_type = 'radarr'
 );
--- --- END op 452
+-- --- END op 525
 
--- --- BEGIN op 453 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 526 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'HBO', 'sonarr', 0
 WHERE NOT EXISTS (
@@ -8360,9 +8700,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'HBO'
     AND arr_type = 'sonarr'
 );
--- --- END op 453
+-- --- END op 526
 
--- --- BEGIN op 454 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 527 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'HDR', 'all', -999999
 WHERE NOT EXISTS (
@@ -8371,9 +8711,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'HDR'
     AND arr_type = 'all'
 );
--- --- END op 454
+-- --- END op 527
 
--- --- BEGIN op 455 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 528 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'HDR10+', 'all', -999999
 WHERE NOT EXISTS (
@@ -8382,9 +8722,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'HDR10+'
     AND arr_type = 'all'
 );
--- --- END op 455
+-- --- END op 528
 
--- --- BEGIN op 456 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 529 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'HMAX', 'all', 2000
 WHERE NOT EXISTS (
@@ -8393,9 +8733,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'HMAX'
     AND arr_type = 'all'
 );
--- --- END op 456
+-- --- END op 529
 
--- --- BEGIN op 457 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 530 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'HTSR', 'all', 0
 WHERE NOT EXISTS (
@@ -8404,9 +8744,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'HTSR'
     AND arr_type = 'all'
 );
--- --- END op 457
+-- --- END op 530
 
--- --- BEGIN op 458 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 531 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'HULU', 'all', 0
 WHERE NOT EXISTS (
@@ -8415,9 +8755,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'HULU'
     AND arr_type = 'all'
 );
--- --- END op 458
+-- --- END op 531
 
--- --- BEGIN op 459 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 532 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'IMF', 'radarr', 0
 WHERE NOT EXISTS (
@@ -8426,9 +8766,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'IMF'
     AND arr_type = 'radarr'
 );
--- --- END op 459
+-- --- END op 532
 
--- --- BEGIN op 460 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 533 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'MA', 'radarr', 4000
 WHERE NOT EXISTS (
@@ -8437,9 +8777,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'MA'
     AND arr_type = 'radarr'
 );
--- --- END op 460
+-- --- END op 533
 
--- --- BEGIN op 461 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 534 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'MAX', 'all', 2000
 WHERE NOT EXISTS (
@@ -8448,9 +8788,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'MAX'
     AND arr_type = 'all'
 );
--- --- END op 461
+-- --- END op 534
 
--- --- BEGIN op 462 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 535 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'MUBI', 'all', 0
 WHERE NOT EXISTS (
@@ -8459,9 +8799,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'MUBI'
     AND arr_type = 'all'
 );
--- --- END op 462
+-- --- END op 535
 
--- --- BEGIN op 463 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 536 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'NF', 'all', 1000
 WHERE NOT EXISTS (
@@ -8470,9 +8810,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'NF'
     AND arr_type = 'all'
 );
--- --- END op 463
+-- --- END op 536
 
--- --- BEGIN op 464 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 537 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'NOW', 'all', 0
 WHERE NOT EXISTS (
@@ -8481,9 +8821,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'NOW'
     AND arr_type = 'all'
 );
--- --- END op 464
+-- --- END op 537
 
--- --- BEGIN op 465 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 538 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Not Original or English', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -8492,9 +8832,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Not Original or English'
     AND arr_type = 'radarr'
 );
--- --- END op 465
+-- --- END op 538
 
--- --- BEGIN op 466 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 539 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Not Original or English', 'sonarr', -999999
 WHERE NOT EXISTS (
@@ -8503,9 +8843,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Not Original or English'
     AND arr_type = 'sonarr'
 );
--- --- END op 466
+-- --- END op 539
 
--- --- BEGIN op 467 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 540 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Opus', 'all', 700
 WHERE NOT EXISTS (
@@ -8514,9 +8854,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Opus'
     AND arr_type = 'all'
 );
--- --- END op 467
+-- --- END op 540
 
--- --- BEGIN op 468 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 541 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'PCOK', 'all', 0
 WHERE NOT EXISTS (
@@ -8525,9 +8865,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'PCOK'
     AND arr_type = 'all'
 );
--- --- END op 468
+-- --- END op 541
 
--- --- BEGIN op 469 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 542 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'PLAY', 'all', 0
 WHERE NOT EXISTS (
@@ -8536,9 +8876,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'PLAY'
     AND arr_type = 'all'
 );
--- --- END op 469
+-- --- END op 542
 
--- --- BEGIN op 470 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 543 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'PMTP', 'all', 0
 WHERE NOT EXISTS (
@@ -8547,9 +8887,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'PMTP'
     AND arr_type = 'all'
 );
--- --- END op 470
+-- --- END op 543
 
--- --- BEGIN op 471 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 544 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'ROKU', 'all', 0
 WHERE NOT EXISTS (
@@ -8558,9 +8898,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'ROKU'
     AND arr_type = 'all'
 );
--- --- END op 471
+-- --- END op 544
 
--- --- BEGIN op 472 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 545 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Release Group (Missing)', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -8569,9 +8909,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Release Group (Missing)'
     AND arr_type = 'radarr'
 );
--- --- END op 472
+-- --- END op 545
 
--- --- BEGIN op 473 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 546 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Release Group (Missing)', 'sonarr', -999999
 WHERE NOT EXISTS (
@@ -8580,9 +8920,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Release Group (Missing)'
     AND arr_type = 'sonarr'
 );
--- --- END op 473
+-- --- END op 546
 
--- --- BEGIN op 474 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 547 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Remux', 'all', -999999
 WHERE NOT EXISTS (
@@ -8591,9 +8931,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Remux'
     AND arr_type = 'all'
 );
--- --- END op 474
+-- --- END op 547
 
--- --- BEGIN op 475 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 548 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Repack1', 'all', 6
 WHERE NOT EXISTS (
@@ -8602,9 +8942,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Repack1'
     AND arr_type = 'all'
 );
--- --- END op 475
+-- --- END op 548
 
--- --- BEGIN op 476 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 549 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Repack2', 'all', 7
 WHERE NOT EXISTS (
@@ -8613,9 +8953,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Repack2'
     AND arr_type = 'all'
 );
--- --- END op 476
+-- --- END op 549
 
--- --- BEGIN op 477 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 550 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Repack3', 'all', 8
 WHERE NOT EXISTS (
@@ -8624,9 +8964,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Repack3'
     AND arr_type = 'all'
 );
--- --- END op 477
+-- --- END op 550
 
--- --- BEGIN op 478 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 551 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'SDTV', 'radarr', 20000
 WHERE NOT EXISTS (
@@ -8635,9 +8975,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'SDTV'
     AND arr_type = 'radarr'
 );
--- --- END op 478
+-- --- END op 551
 
--- --- BEGIN op 479 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 552 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'SDTV', 'sonarr', 20000
 WHERE NOT EXISTS (
@@ -8646,9 +8986,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'SDTV'
     AND arr_type = 'sonarr'
 );
--- --- END op 479
+-- --- END op 552
 
--- --- BEGIN op 480 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 553 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'SDTV Tier 1', 'radarr', 10000
 WHERE NOT EXISTS (
@@ -8657,9 +8997,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'SDTV Tier 1'
     AND arr_type = 'radarr'
 );
--- --- END op 480
+-- --- END op 553
 
--- --- BEGIN op 481 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 554 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'SDTV Tier 1', 'sonarr', 10000
 WHERE NOT EXISTS (
@@ -8668,9 +9008,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'SDTV Tier 1'
     AND arr_type = 'sonarr'
 );
--- --- END op 481
+-- --- END op 554
 
--- --- BEGIN op 482 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 555 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'SHO', 'all', 0
 WHERE NOT EXISTS (
@@ -8679,9 +9019,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'SHO'
     AND arr_type = 'all'
 );
--- --- END op 482
+-- --- END op 555
 
--- --- BEGIN op 483 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 556 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'SKST', 'radarr', 0
 WHERE NOT EXISTS (
@@ -8690,9 +9030,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'SKST'
     AND arr_type = 'radarr'
 );
--- --- END op 483
+-- --- END op 556
 
--- --- BEGIN op 484 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 557 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'SKST', 'sonarr', 0
 WHERE NOT EXISTS (
@@ -8701,9 +9041,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'SKST'
     AND arr_type = 'sonarr'
 );
--- --- END op 484
+-- --- END op 557
 
--- --- BEGIN op 485 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 558 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'STAN', 'all', 0
 WHERE NOT EXISTS (
@@ -8712,9 +9052,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'STAN'
     AND arr_type = 'all'
 );
--- --- END op 485
+-- --- END op 558
 
--- --- BEGIN op 486 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 559 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Season Pack', 'sonarr', 10
 WHERE NOT EXISTS (
@@ -8723,9 +9063,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Season Pack'
     AND arr_type = 'sonarr'
 );
--- --- END op 486
+-- --- END op 559
 
--- --- BEGIN op 487 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 560 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Sing Along', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -8734,9 +9074,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Sing Along'
     AND arr_type = 'radarr'
 );
--- --- END op 487
+-- --- END op 560
 
--- --- BEGIN op 488 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 561 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Special Edition', 'radarr', 1000
 WHERE NOT EXISTS (
@@ -8745,9 +9085,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Special Edition'
     AND arr_type = 'radarr'
 );
--- --- END op 488
+-- --- END op 561
 
--- --- BEGIN op 489 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 562 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Upscale', 'radarr', -999999
 WHERE NOT EXISTS (
@@ -8756,9 +9096,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Upscale'
     AND arr_type = 'radarr'
 );
--- --- END op 489
+-- --- END op 562
 
--- --- BEGIN op 490 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 563 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Upscale', 'sonarr', -999999
 WHERE NOT EXISTS (
@@ -8767,9 +9107,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Upscale'
     AND arr_type = 'sonarr'
 );
--- --- END op 490
+-- --- END op 563
 
--- --- BEGIN op 491 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 564 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'VP9', 'all', -999999
 WHERE NOT EXISTS (
@@ -8778,9 +9118,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'VP9'
     AND arr_type = 'all'
 );
--- --- END op 491
+-- --- END op 564
 
--- --- BEGIN op 492 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 565 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'VVC', 'all', -999999
 WHERE NOT EXISTS (
@@ -8789,9 +9129,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'VVC'
     AND arr_type = 'all'
 );
--- --- END op 492
+-- --- END op 565
 
--- --- BEGIN op 493 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 566 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'WEB-DL Tier 1', 'all', 100
 WHERE NOT EXISTS (
@@ -8800,9 +9140,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'WEB-DL Tier 1'
     AND arr_type = 'all'
 );
--- --- END op 493
+-- --- END op 566
 
--- --- BEGIN op 494 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 567 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'WEB-DL Tier 2', 'all', 80
 WHERE NOT EXISTS (
@@ -8811,9 +9151,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'WEB-DL Tier 2'
     AND arr_type = 'all'
 );
--- --- END op 494
+-- --- END op 567
 
--- --- BEGIN op 495 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 568 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'WEB-DL Tier 3', 'all', 60
 WHERE NOT EXISTS (
@@ -8822,9 +9162,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'WEB-DL Tier 3'
     AND arr_type = 'all'
 );
--- --- END op 495
+-- --- END op 568
 
--- --- BEGIN op 496 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 569 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'WEB-DL Tier 4', 'all', 40
 WHERE NOT EXISTS (
@@ -8833,9 +9173,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'WEB-DL Tier 4'
     AND arr_type = 'all'
 );
--- --- END op 496
+-- --- END op 569
 
--- --- BEGIN op 497 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 570 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'WEB-DL Tier 5', 'all', 20
 WHERE NOT EXISTS (
@@ -8844,9 +9184,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'WEB-DL Tier 5'
     AND arr_type = 'all'
 );
--- --- END op 497
+-- --- END op 570
 
--- --- BEGIN op 498 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 571 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Xvid', 'all', -999999
 WHERE NOT EXISTS (
@@ -8855,9 +9195,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Xvid'
     AND arr_type = 'all'
 );
--- --- END op 498
+-- --- END op 571
 
--- --- BEGIN op 499 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 572 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'iP', 'all', 0
 WHERE NOT EXISTS (
@@ -8866,9 +9206,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'iP'
     AND arr_type = 'all'
 );
--- --- END op 499
+-- --- END op 572
 
--- --- BEGIN op 500 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 573 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'iT', 'all', 1000
 WHERE NOT EXISTS (
@@ -8877,9 +9217,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'iT'
     AND arr_type = 'all'
 );
--- --- END op 500
+-- --- END op 573
 
--- --- BEGIN op 501 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 574 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'x265', 'all', 0
 WHERE NOT EXISTS (
@@ -8888,9 +9228,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'x265'
     AND arr_type = 'all'
 );
--- --- END op 501
+-- --- END op 574
 
--- --- BEGIN op 502 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 575 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Anime 1080p Balanced Tier 1', 'all', 900000
 WHERE NOT EXISTS (
@@ -8899,9 +9239,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Anime 1080p Balanced Tier 1'
     AND arr_type = 'all'
 );
--- --- END op 502
+-- --- END op 575
 
--- --- BEGIN op 503 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 576 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Anime 1080p Balanced Tier 2', 'all', 895000
 WHERE NOT EXISTS (
@@ -8910,9 +9250,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Anime 1080p Balanced Tier 2'
     AND arr_type = 'all'
 );
--- --- END op 503
+-- --- END op 576
 
--- --- BEGIN op 504 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 577 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Anime 1080p Balanced Tier 3', 'all', 890000
 WHERE NOT EXISTS (
@@ -8921,9 +9261,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Anime 1080p Balanced Tier 3'
     AND arr_type = 'all'
 );
--- --- END op 504
+-- --- END op 577
 
--- --- BEGIN op 505 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 578 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Anime 1080p Balanced Tier 4', 'all', 885000
 WHERE NOT EXISTS (
@@ -8932,9 +9272,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Anime 1080p Balanced Tier 4'
     AND arr_type = 'all'
 );
--- --- END op 505
+-- --- END op 578
 
--- --- BEGIN op 506 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 579 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Anime 1080p Balanced Tier 5', 'all', 20000
 WHERE NOT EXISTS (
@@ -8943,9 +9283,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Anime 1080p Balanced Tier 5'
     AND arr_type = 'all'
 );
--- --- END op 506
+-- --- END op 579
 
--- --- BEGIN op 507 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 580 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Anime 1080p Balanced Tier 5 (No Source Tag)', 'all', 880000
 WHERE NOT EXISTS (
@@ -8954,9 +9294,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Anime 1080p Balanced Tier 5 (No Source Tag)'
     AND arr_type = 'all'
 );
--- --- END op 507
+-- --- END op 580
 
--- --- BEGIN op 508 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 581 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Anime 1080p Balanced Tier 6', 'all', 15000
 WHERE NOT EXISTS (
@@ -8965,9 +9305,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Anime 1080p Balanced Tier 6'
     AND arr_type = 'all'
 );
--- --- END op 508
+-- --- END op 581
 
--- --- BEGIN op 509 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 582 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Anime 1080p Balanced Tier 6 (No Source Tag)', 'all', 875000
 WHERE NOT EXISTS (
@@ -8976,9 +9316,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Anime 1080p Balanced Tier 6 (No Source Tag)'
     AND arr_type = 'all'
 );
--- --- END op 509
+-- --- END op 582
 
--- --- BEGIN op 510 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 583 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Anime 1080p Large Encodes', 'all', 500000
 WHERE NOT EXISTS (
@@ -8987,9 +9327,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Anime 1080p Large Encodes'
     AND arr_type = 'all'
 );
--- --- END op 510
+-- --- END op 583
 
--- --- BEGIN op 511 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 584 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Anime Banned Groups', 'all', -999999
 WHERE NOT EXISTS (
@@ -8998,9 +9338,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Anime Banned Groups'
     AND arr_type = 'all'
 );
--- --- END op 511
+-- --- END op 584
 
--- --- BEGIN op 512 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 585 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'Anime Raw Files', 'all', -999999
 WHERE NOT EXISTS (
@@ -9009,9 +9349,9 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'Anime Raw Files'
     AND arr_type = 'all'
 );
--- --- END op 512
+-- --- END op 585
 
--- --- BEGIN op 513 ( update quality_profile "1080p Balanced (Anime)" )
+-- --- BEGIN op 586 ( update quality_profile "1080p Balanced (Anime)" )
 INSERT INTO quality_profile_custom_formats (quality_profile_name, custom_format_name, arr_type, score)
 SELECT '1080p Balanced (Anime)', 'x265 (Not an Anime Tier Group)', 'all', -999999
 WHERE NOT EXISTS (
@@ -9020,4 +9360,4 @@ WHERE NOT EXISTS (
     AND custom_format_name = 'x265 (Not an Anime Tier Group)'
     AND arr_type = 'all'
 );
--- --- END op 513
+-- --- END op 586
