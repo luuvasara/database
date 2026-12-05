@@ -1,0 +1,387 @@
+$tore-Chill            X      bd=[]       web=[]     ^\$tore-Chill$                           no size data
+0neshot                X      bd=[]       web=[]     ^0neshot$                                no size data
+0x539                  W1     bd=[]       web=[2]    ^0x539$                                  no size data
+224                    X      bd=[]       web=[]     ^224$                                    no size data
+9volt                  B4,W2  bd=[7]      web=[6]    ^9volt$                                  no size data
+A-Destiny              X      bd=[]       web=[]     ^A-Destiny$                              no size data
+ABdex                  B3     bd=[4]      web=[]     ^ABdex$                                  no size data
+AC                     B4     bd=[7]      web=[]     ^AC$                                     2.21 GB/ep (14 packs, SeaDex AC)
+AceAres                X      bd=[]       web=[]     ^AceAres$                                no size data
+Aergia                 B3     bd=[2]      web=[]     ^Aergia$                                 no size data
+Afro                   B3     bd=[4]      web=[]     ^Afro$                                   no size data
+AhmadDev               X      bd=[]       web=[]     ^AhmadDev$                               no size data
+AkihitoSubs            B4     bd=[8]      web=[]     ^AkihitoSubs$                            no size data
+Almighty               B4     bd=[7]      web=[]     ^Almighty$                               1.31 GB/ep (7 packs, SeaDex Almighty)
+ANE                    B4     bd=[6]      web=[]     ^ANE$                                    1.23 GB/ep (14 packs, SeaDex ANE)
+Anime Chap             X      bd=[]       web=[]     ^Anime Chap$                             no size data
+Anime Land             X      bd=[]       web=[]     ^Anime Land$                             no size data
+Anime Time             X      bd=[]       web=[]     ^Anime Time$                             no size data
+AnimeDynastyEN         X      bd=[]       web=[]     ^AnimeDynastyEN$                         no size data
+AnimeKuro              X      bd=[]       web=[]     ^AnimeKuro$                              no size data
+AnimeRG                X      bd=[]       web=[]     ^AnimeRG$                                no size data
+Animesubs              X      bd=[]       web=[]     ^Animesubs$                              no size data
+AnimeTR                X      bd=[]       web=[]     ^AnimeTR$                                no size data
+Animorphs              B2     bd=[5]      web=[]     ^Animorphs$                              2.06 GB/ep (5 packs, SeaDex Animorphs)
+Anitsu                 X      bd=[]       web=[]     ^Anitsu$                                 no size data
+AniVoid                X      bd=[]       web=[]     ^AniVoid$                                no size data
+AnoZu                  W1     bd=[]       web=[3]    ^AnoZu$                                  1.53 GB/ep (18 packs, SeaDex AnoZu)
+AOmundson              B3     bd=[5]      web=[]     ^AOmundson$                              no size data
+ArataEnc               X      bd=[]       web=[]     ^ArataEnc$                               no size data
+ARC                    B3     bd=[3]      web=[]     ^ARC$                                    no size data
+AREY                   X      bd=[]       web=[]     ^AREY$                                   no size data
+Arg0                   B3,W1  bd=[2]      web=[1]    ^Arg0$                                   no size data
+Ari                    X      bd=[]       web=[]     ^Ari$                                    no size data
+Arid                   B2,W1  bd=[2]      web=[1]    ^Arid$                                   1.98 GB/ep (10 packs, SeaDex Arid)
+aRMX                   B3     bd=[4]      web=[]     ^aRMX$                                   no size data
+Arukoru                B4     bd=[8]      web=[]     ^Arukoru$                                no size data
+Asakura                B4,W1  bd=[7]      web=[2]    ^Asakura$                                1.16 GB/ep (12 packs, SeaDex Asakura)
+ASC                    B2     bd=[5]      web=[]     ^ASC$                                    1.82 GB/ep (6 packs, SeaDex ASC)
+Asenshi                B4,W2  bd=[7]      web=[6]    ^Asenshi$                                no size data
+AsukaRaws              X      bd=[]       web=[]     ^Asuka[ ._-]?Raws$                       no size data
+ASW                    X      bd=[]       web=[]     ^ASW$                                    no size data
+B00BA                  B3     bd=[5]      web=[]     ^B00BA$                                  no size data
+Baws                   B3,W1  bd=[5]      web=[1]    ^(?:Baws|McBalls)$                       no size data
+BBT-RMX                B3     bd=[3]      web=[]     ^BBT-RMX$                                no size data
+Beatrice               B3     bd=[5]      web=[]     ^Beatrice$                               no size data
+Beatrice-Raws          X      bd=[]       web=[]     ^Beatrice[ ._-]?Raws$                    no size data
+BiRJU                  B3     bd=[4]      web=[]     ^BiRJU$                                  no size data
+BJX                    X      bd=[]       web=[]     ^BJX$                                    no size data
+BKC                    B3     bd=[4]      web=[]     ^BKC$                                    no size data
+BlackLuster            X      bd=[]       web=[]     ^BlackLuster$                            no size data
+BlackRose              B1,W1  bd=[2]      web=[2]    ^BlackRose$                              1.58 GB/ep (12 packs, SeaDex BlackRose)
+BlueLobster            W2     bd=[]       web=[5]    ^BlueLobster$                            no size data
+BlurayDesuYo           B4     bd=[7]      web=[]     ^BlurayDesuYo$                           1.07 GB/ep (10 packs, SeaDex BlurayDesuYo)
+Bolshevik              B4     bd=[7]      web=[]     ^Bolshevik$                              no size data
+bonkai77               X      bd=[]       web=[]     ^bonkai77$                               no size data
+Brrrrrrr               B4     bd=[7]      web=[]     ^Brrrrrrr$                               no size data
+Bunny-Apocalypse       B4     bd=[6]      web=[]     ^Bunny-Apocalypse$                       1.42 GB/ep (53 packs, SeaDex Bunny-Apocalypse)
+Cait-Sidhe             B1     bd=[5]      web=[]     ^Cait-Sidhe$                             1.02 GB/ep (12 packs, SeaDex Cait-Sidhe)
+CameEsp                X      bd=[]       web=[]     ^CameEsp$                                no size data
+cappybara              B2     bd=[3]      web=[]     ^cappybara$                              2.32 GB/ep (16 packs, SeaDex cappybara)
+Cat66                  X      bd=[]       web=[]     ^Cat66$                                  no size data
+CBB                    X      bd=[]       web=[]     ^CBB$                                    no size data
+CBT                    B1     bd=[4]      web=[]     ^CBT$                                    1.23 GB/ep (27 packs, SeaDex CBT)
+Cerberus               X      bd=[]       web=[]     ^Cerberus$                               no size data
+Chihiro                B4,W2  bd=[7]      web=[6]    ^Chihiro$                                1.53 GB/ep (40 packs, SeaDex Chihiro)
+Chimera                B1     bd=[4]      web=[]     ^Chimera$                                1.69 GB/ep (8 packs, SeaDex Chimera)
+ChucksMux              B3     bd=[3]      web=[]     ^ChucksMux$                              no size data
+Cleo                   X      bd=[]       web=[]     ^Cleo$                                   no size data
+Commie                 B4,W2  bd=[7]      web=[6]    ^Commie$                                 1.08 GB/ep (17 packs, SeaDex Commie)
+Crow                   B4     bd=[7]      web=[]     ^Crow$                                   1.76 GB/ep (7 packs, SeaDex Crow)
+CRUCiBLE               B3     bd=[3]      web=[]     ^CRUCiBLE$                               no size data
+CsS                    B1     bd=[5]      web=[]     ^CsS$                                    0.98 GB/ep (9 packs, SeaDex CsS)
+CTR                    B1     bd=[5]      web=[]     ^CTR$                                    1.75 GB/ep (39 packs, SeaDex CTR)
+CuaP                   X      bd=[]       web=[]     ^CuaP$                                   no size data
+CUNNY                  B3     bd=[3]      web=[]     ^CUNNY$                                  no size data
+Cunnysseur             B3     bd=[3]      web=[]     ^Cunnysseur$                             no size data
+Cyan                   W1     bd=[]       web=[2]    ^Cyan$                                   no size data
+CyC                    B4     bd=[6]      web=[]     ^CyC$                                    1.26 GB/ep (17 packs, SeaDex CyC)
+Cytox                  W1     bd=[]       web=[2]    ^Cytox$                                  2.07 GB/ep (5 packs, SeaDex Cytox)
+D4C                    B3     bd=[5]      web=[]     ^D4C$                                    no size data
+Daddy-Raws             X      bd=[]       web=[]     ^Daddy[ ._-]?Raws$                       no size data
+DaddySubs              X      bd=[]       web=[]     ^DaddySubs$                              no size data
+Dae                    B4,W1  bd=[7]      web=[2]    ^Dae$                                    no size data
+DameDesuYo             W2     bd=[]       web=[6]    ^DameDesuYo$                             no size data
+DARKFLiX               X      bd=[]       web=[]     ^DARKFLiX$                               no size data
+Datte13                B4     bd=[6]      web=[]     ^Datte13$                                1.98 GB/ep (8 packs, SeaDex Datte13)
+DB                     X      bd=[]       web=[]     ^DB$                                     no size data
+DBArabic               X      bd=[]       web=[]     ^DBArabic$                               no size data
+Deadmau- RAWS          X      bd=[]       web=[]     ^Deadmau- RAWS$                          no size data
+deanzel                B3     bd=[5]      web=[]     ^deanzel$                                no size data
+Dekinai                B4     bd=[7]      web=[]     ^Dekinai$                                no size data
+DemiHuman              B1     bd=[1]      web=[]     ^DemiHuman$                              1.60 GB/ep (5 packs, SeaDex DemiHuman)
+derp                   B1     bd=[4]      web=[]     ^derp$                                   1.80 GB/ep (5 packs, SeaDex derp)
+DIY                    B3     bd=[4]      web=[]     ^DIY$                                    no size data
+DKB                    X      bd=[]       web=[]     ^DKB$                                    no size data
+Doc                    B3     bd=[3]      web=[]     ^Doc$                                    no size data
+Doki                   W2     bd=[]       web=[6]    ^Doki$                                   no size data
+Dooky                  W1     bd=[]       web=[3]    ^Dooky$                                  no size data
+DP                     X      bd=[]       web=[]     ^DP$                                     no size data
+Drag                   B1     bd=[5]      web=[]     ^Drag$                                   1.47 GB/ep (63 packs, SeaDex Drag)
+Dragon-Releases        B4     bd=[7]      web=[]     ^Dragon-Releases$                        1.97 GB/ep (12 packs, SeaDex Dragon-Releases)
+DragsterPS             B4     bd=[7]      web=[]     ^DragsterPS$                             1.23 GB/ep (8 packs, SeaDex DragsterPS)
+DsunS                  X      bd=[]       web=[]     ^DsunS$                                  no size data
+EDGE                   B4     bd=[8]      web=[]     ^EDGE$                                   no size data
+EJF                    B4     bd=[6]      web=[]     ^EJF$                                    no size data
+eldon                  B1     bd=[5]      web=[]     ^eldon$                                  1.44 GB/ep (11 packs, SeaDex eldon)
+EMBER                  B4     bd=[8]      web=[]     ^EMBER$                                  no size data
+Emmid                  X      bd=[]       web=[]     ^Emmid$                                  no size data
+Erai-Raws              W2     bd=[]       web=[4]    ^Erai-Raws$                              1.44 GB/ep (48 packs, SeaDex Erai-raws)
+Exiled-Destiny         B4     bd=[7]      web=[]     ^(?:Exiled-Destiny|E-D)$                 no size data
+EXP                    B1     bd=[4]      web=[]     ^EXP$                                    1.61 GB/ep (16 packs, SeaDex Exp)
+ExREN                  X      bd=[]       web=[]     ^ExREN$                                  no size data
+FateSucks              B3     bd=[2]      web=[]     ^FateSucks$                              no size data
+FAV                    X      bd=[]       web=[]     ^FAV$                                    no size data
+FFF                    B4     bd=[7]      web=[]     ^FFF$                                    1.43 GB/ep (19 packs, SeaDex FFF)
+fig                    B3     bd=[3]      web=[]     ^fig$                                    no size data
+Final8                 B4     bd=[7]      web=[]     ^Final8$                                 0.73 GB/ep (10 packs, SeaDex Final8)
+Fish                   X      bd=[]       web=[]     ^(?:(Baked|Dead|Space)Fish)$             no size data
+FLE                    B2,W1  bd=[1]      web=[1]    ^FLE$                                    2.39 GB/ep (36 packs, SeaDex FLE)
+Flugel                 B2     bd=[1]      web=[]     ^Flugel$                                 2.38 GB/ep (14 packs, SeaDex Flugel)
+Foxtrot                L,W1   bd=[4]      web=[2]    ^Foxtrot$                                2.80 GB/ep (7 packs, SeaDex Foxtrot)
+Freehold               B1     bd=[5]      web=[]     ^Freehold$                               1.28 GB/ep (7 packs, SeaDex Freehold)
+Fumi-Raws              X      bd=[]       web=[]     ^Fumi[ ._-]?Raws$                        no size data
+FunArts                X      bd=[]       web=[]     ^FunArts$                                no size data
+Gao                    W1     bd=[]       web=[2]    ^Gao$                                    no size data
+Geonope                B4     bd=[7]      web=[]     ^Geonope$                                no size data
+GERMini                X      bd=[]       web=[]     ^GERMini$                                no size data
+GetItTwisted           B4     bd=[6]      web=[]     ^GetItTwisted$                           1.51 GB/ep (77 packs, SeaDex GetItTwisted)
+GHOST                  B4     bd=[8]      web=[]     ^GHOST$                                  no size data
+GHS                    B3     bd=[5]      web=[]     ^GHS$                                    no size data
+GJM                    B4,W2  bd=[7]      web=[6]    ^GJM$                                    1.62 GB/ep (6 packs, SeaDex GJM)
+grimf                  B3     bd=[4]      web=[]     ^grimf$                                  no size data
+GSK_kun                B4,W1  bd=[6]      web=[2]    ^GSK_kun$                                1.11 GB/ep (18 packs, SeaDex GSK_kun)
+GST                    W2     bd=[]       web=[5]    ^GST$                                    no size data
+Hakata Ramen           X      bd=[]       web=[]     ^Hakata Ramen$                           no size data
+Half-Baked             W1     bd=[]       web=[2]    ^Half-Baked$                             2.23 GB/ep (5 packs, SeaDex Half-Baked)
+Hall_of_C              X      bd=[]       web=[]     ^Hall_of_C$                              no size data
+Hark0N                 B2     bd=[5]      web=[]     ^Hark0N$                                 2.26 GB/ep (9 packs, SeaDex Hark0n)
+HatSubs                W1     bd=[]       web=[2]    ^HatSubs$                                no size data
+Hatsuyuki              X      bd=[]       web=[]     ^Hatsuyuki$                              no size data
+HAV1T                  X      bd=[]       web=[]     ^HAV1T$                                  no size data
+hchcsen                B1     bd=[2]      web=[]     ^hchcsen$                                1.62 GB/ep (44 packs, SeaDex hchcsen)
+Headpatter             B1     bd=[3]      web=[]     ^Headpatter$                             1.47 GB/ep (340 packs, SeaDex Headpatter)
+HENiL                  X      bd=[]       web=[]     ^HENiL$                                  no size data
+Hitoku                 X      bd=[]       web=[]     ^Hitoku$                                 no size data
+HollowRoxas            X      bd=[]       web=[]     ^HollowRoxas$                            no size data
+Holomux                B2     bd=[5]      web=[]     ^Holomux$                                1.89 GB/ep (42 packs, SeaDex Holomux)
+HorribleRips           W2     bd=[]       web=[5]    ^HorribleRips$                           no size data
+HorribleSubs           W2     bd=[]       web=[5]    ^HorribleSubs$                           1.42 GB/ep (21 packs, SeaDex HorribleSubs)
+HR                     X      bd=[]       web=[]     ^HR$                                     no size data
+hydes                  B3     bd=[2]      web=[]     ^hydes$                                  no size data
+iAHD                   B4     bd=[7]      web=[]     ^iAHD$                                   1.68 GB/ep (9 packs, SeaDex iAHD)
+ICEBLUE                X      bd=[]       web=[]     ^ICEBLUE$                                no size data
+IK                     B2     bd=[4]      web=[]     ^IK$                                     1.93 GB/ep (20 packs, SeaDex IK)
+iKaos                  B4     bd=[6]      web=[]     ^iKaos$                                  no size data
+inid4c                 B4     bd=[7]      web=[]     ^inid4c$                                 2.27 GB/ep (10 packs, SeaDex inid4c)
+Inka-Subs              B3     bd=[3]      web=[]     ^Inka-Subs$                              no size data
+iPUNISHER              X      bd=[]       web=[]     ^iPUNISHER$                              no size data
+IrizaRaws              X      bd=[]       web=[]     ^Iriza[ ._-]?Raws$                       no size data
+Iznjie Biznjie         B1     bd=[4]      web=[]     ^Iznjie Biznjie$                         1.22 GB/ep (13 packs, SeaDex Iznjie Biznjie)
+JacobSwaggedUp         X      bd=[]       web=[]     ^JacobSwaggedUp$                         no size data
+Johnny-englishsubs     X      bd=[]       web=[]     ^Johnny-englishsubs$                     no size data
+JOHNTiTOR              B3     bd=[2]      web=[]     ^JOHNTiTOR$                              no size data
+Judas                  B4     bd=[8]      web=[]     ^Judas$                                  no size data
+Judgement              B3     bd=[5]      web=[]     ^Judgement$                              no size data
+JySzE                  B3     bd=[2]      web=[]     ^JySzE$                                  no size data
+Kaleido                W2     bd=[]       web=[6]    ^Kaleido$                                2.36 GB/ep (9 packs, SeaDex Kaleido-subs)
+Kaleido-subs           B2     bd=[4]      web=[]     ^Kaleido-subs$                           2.36 GB/ep (9 packs, SeaDex Kaleido-subs)
+Kallango               X      bd=[]       web=[]     ^Kallango$                               no size data
+Kametsu                B1     bd=[4]      web=[]     ^Kametsu$                                1.71 GB/ep (35 packs, SeaDex Kametsu)
+KAN3D2M                W2     bd=[]       web=[5]    ^KAN3D2M$                                no size data
+Kanjouteki             X      bd=[]       web=[]     ^Kanjouteki$                             no size data
+Kantai                 W2     bd=[]       web=[6]    ^Kantai$                                 no size data
+karios                 B4     bd=[6]      web=[]     ^karios$                                 2.29 GB/ep (10 packs, SeaDex karios)
+Kawaiika-Raws          X      bd=[]       web=[]     ^Kawaiika[ ._-]?Raws$                    no size data
+KawaSubs               W2     bd=[]       web=[6]    ^KawaSubs$                               no size data
+Kawatare               L      bd=[4]      web=[]     ^Kawatare$                               3.61 GB/ep (38 packs, SeaDex Kawatare)
+KEKMASTERS             X      bd=[]       web=[]     ^KEKMASTERS$                             no size data
+KH                     B3     bd=[4]      web=[]     ^KH$                                     no size data
+Kirion                 X      bd=[]       web=[]     ^Kirion$                                 no size data
+Kitsune                W1     bd=[]       web=[3]    ^Kitsune$                                1.53 GB/ep (26 packs, SeaDex Kitsune)
+KiyoshiStar            W2     bd=[]       web=[5]    ^(?:KS|KiyoshiStar)$                     1.46 GB/ep (12 packs, SeaDex -KS-)
+km                     X      bd=[]       web=[]     ^km$                                     no size data
+koala                  B1     bd=[2]      web=[]     ^koala$                                  1.25 GB/ep (7 packs, SeaDex koala)
+Koi-Raws               X      bd=[]       web=[]     ^Koi[ ._-]?Raws$                         no size data
+Koten_Gars             B4     bd=[7]      web=[]     ^Koten_Gars$                             no size data
+KQRM                   X      bd=[]       web=[]     ^KQRM$                                   no size data
+KRP                    X      bd=[]       web=[]     ^KRP$                                    no size data
+kuchikirukia           B4     bd=[7]      web=[]     ^kuchikirukia$                           no size data
+Kulot                  B3     bd=[2]      web=[]     ^Kulot$                                  no size data
+LaCroiX                B3     bd=[3]      web=[]     ^LaCroiX$                                no size data
+LazyRemux              B3     bd=[4]      web=[]     ^LazyRemux$                              no size data
+LCE                    B4     bd=[7]      web=[]     ^LCE$                                    no size data
+Legion                 B2     bd=[3]      web=[]     ^Legion$                                 2.16 GB/ep (11 packs, SeaDex Legion)
+Lia                    W2     bd=[]       web=[5]    ^Lia$                                    no size data
+Lilith-Raws            X      bd=[]       web=[]     ^Lilith[ ._-]?Raws$                      no size data
+LoliHouse              X      bd=[]       web=[]     ^LoliHouse$                              no size data
+LostYears              B1,W1  bd=[2]      web=[1]    ^LostYears$                              1.35 GB/ep (61 packs, SeaDex LostYears)
+LowPower-Raws          X      bd=[]       web=[]     ^LowPower[ ._-]?Raws$                    no size data
+Lulu                   B1     bd=[2]      web=[]     ^Lulu$                                   1.79 GB/ep (33 packs, SeaDex Lulu)
+LYS1TH3A               B1,W1  bd=[1]      web=[1]    ^LYS1TH3A$                               1.60 GB/ep (24 packs, SeaDex LYS1TH3A)
+M@nI                   X      bd=[]       web=[]     ^M@nI$                                   no size data
+mal lu zen             X      bd=[]       web=[]     ^mal lu zen$                             no size data
+MALD                   W1     bd=[]       web=[2]    ^MALD$                                   no size data
+Man.K                  X      bd=[]       web=[]     ^Man\.K$                                 no size data
+Maximus                X      bd=[]       web=[]     ^Maximus$                                no size data
+MC                     B2     bd=[5]      web=[]     ^MC$                                     2.23 GB/ep (6 packs, SeaDex MC)
+McBalls                W1     bd=[]       web=[1]    ^McBalls$                                no size data
+MD                     X      bd=[]       web=[]     ^MD$                                     no size data
+mdcx                   X      bd=[]       web=[]     ^mdcx$                                   no size data
+Meakes                 B3     bd=[2]      web=[]     ^Meakes$                                 no size data
+Mehul                  B1     bd=[3]      web=[]     ^Mehul$                                  1.65 GB/ep (20 packs, SeaDex Mehul)
+Metal                  B2     bd=[4]      web=[]     ^Metal$                                  2.04 GB/ep (6 packs, SeaDex Metal)
+Metaljerk              X      bd=[]       web=[]     ^Metaljerk$                              no size data
+MGD                    X      bd=[]       web=[]     ^MGD$                                    no size data
+MiniFreeza             X      bd=[]       web=[]     ^MiniFreeza$                             no size data
+MiniMTBB               X      bd=[]       web=[]     ^MiniMTBB$                               no size data
+MinisCuba              X      bd=[]       web=[]     ^MinisCuba$                              no size data
+MiniTheatre            X      bd=[]       web=[]     ^MiniTheatre$                            no size data
+Mites                  X      bd=[]       web=[]     ^Mites$                                  no size data
+MK                     B1     bd=[4]      web=[]     ^MK$                                     1.70 GB/ep (9 packs, SeaDex MK)
+Modders Bay            X      bd=[]       web=[]     ^Modders Bay$                            no size data
+Moozzi2                X      bd=[]       web=[]     ^Moozzi2$                                no size data
+mottoj                 B1     bd=[5]      web=[]     ^mottoj$                                 1.09 GB/ep (6 packs, SeaDex mottoj)
+Moxie                  B3     bd=[1]      web=[]     ^Moxie$                                  no size data
+Mr. Deadpool           X      bd=[]       web=[]     ^Mr\. Deadpool$                          no size data
+MTBB                   B1,W1  bd=[3]      web=[2]    ^MTBB$                                   1.81 GB/ep (67 packs, SeaDex MTBB)
+Mysteria               B1     bd=[3]      web=[]     ^Mysteria$                               1.20 GB/ep (19 packs, SeaDex Mysteria)
+naiyas                 B4     bd=[8]      web=[]     ^naiyas$                                 no size data
+NAN0                   B3     bd=[3]      web=[]     ^NAN0$                                   no size data
+NanakoRaws             X      bd=[]       web=[]     ^Nanako[ ._-]?Raws$                      no size data
+NanDesuKa              W2     bd=[]       web=[5]    ^NanDesuKa$                              no size data
+NC-Raws                X      bd=[]       web=[]     ^NC[ ._-]?Raws$                          no size data
+neko-kBaraka           B1     bd=[4]      web=[]     ^neko-kBaraka$                           1.29 GB/ep (6 packs, SeaDex neko-kBaraka)
+neko-raws              X      bd=[]       web=[]     ^neko[ ._-]?raws$                        1.13 GB/ep (5 packs, SeaDex neko-raws)
+nekotan                B1     bd=[3]      web=[]     ^nekotan$                                1.15 GB/ep (28 packs, SeaDex nekotan)
+NemDiggers             X      bd=[]       web=[]     ^NemDiggers$                             no size data
+neoHEVC                X      bd=[]       web=[]     ^neoHEVC$                                no size data
+Nep_Blanc              B4     bd=[8]      web=[]     ^Nep_Blanc$                              no size data
+Netaro                 B1     bd=[3]      web=[]     ^Netaro$                                 1.54 GB/ep (28 packs, SeaDex Netaro)
+New-raws               X      bd=[]       web=[]     ^New[ ._-]?raws$                         no size data
+NH                     B1     bd=[5]      web=[]     ^NH$                                     1.50 GB/ep (22 packs, SeaDex NH)
+Noiy                   B3     bd=[3]      web=[]     ^Noiy$                                   no size data
+Nokou                  X      bd=[]       web=[]     ^Nokou$                                  no size data
+NoobSubs               X      bd=[]       web=[]     ^NoobSubs$                               no size data
+Not-Vodes              W1     bd=[]       web=[2]    ^Not-Vodes$                              no size data
+npz                    B3     bd=[3]      web=[]     ^npz$                                    no size data
+NS                     X      bd=[]       web=[]     ^NS$                                     no size data
+NTRM                   B3     bd=[5]      web=[]     ^NTRM$                                   no size data
+NTRX                   B1     bd=[3]      web=[]     ^NTRX$                                   1.65 GB/ep (8 packs, SeaDex NTRX)
+NTW                    B4     bd=[7]      web=[]     ^NTW$                                    1.27 GB/ep (6 packs, SeaDex NTW)
+Nyanpasu               X      bd=[]       web=[]     ^Nyanpasu$                               no size data
+o7                     B1     bd=[5]      web=[]     ^o7$                                     1.58 GB/ep (25 packs, SeaDex o7)
+Ohys-Raws              X      bd=[]       web=[]     ^Ohys[ ._-]?Raws$                        no size data
+Okay-Subs              B2,W1  bd=[3]      web=[2]    ^Okay-Subs$                              1.90 GB/ep (31 packs, SeaDex Okay-Subs)
+OldCastle              X      bd=[]       web=[]     ^OldCastle$                              no size data
+Orphan                 B3     bd=[2]      web=[]     ^Orphan$                                 no size data
+orz                    B4     bd=[7]      web=[]     ^orz$                                    no size data
+OZR                    B2     bd=[4]      web=[]     ^OZR$                                    2.22 GB/ep (23 packs, SeaDex OZR)
+P9                     B2     bd=[3]      web=[]     ^P9$                                     2.53 GB/ep (8 packs, SeaDex P9)
+Pandoratv-Raws         X      bd=[]       web=[]     ^Pandoratv[ ._-]?Raws$                   no size data
+Pantsu                 X      bd=[]       web=[]     ^Pantsu$                                 no size data
+Pao                    X      bd=[]       web=[]     ^Pao$                                    no size data
+phazer11               X      bd=[]       web=[]     ^phazer11$                               no size data
+Pixel                  X      bd=[]       web=[]     ^Pixel$                                  no size data
+Pizza                  B2,W1  bd=[4]      web=[2]    ^Pizza$                                  2.17 GB/ep (6 packs, SeaDex Pizza)
+PlayWeb                W2     bd=[]       web=[5]    ^PlayWeb$                                no size data
+Plex Friendly          X      bd=[]       web=[]     ^Plex Friendly$                          no size data
+PMR                    B3     bd=[3]      web=[]     ^PMR$                                    no size data
+PnPSubs                X      bd=[]       web=[]     ^PnPSubs$                                no size data
+pog42                  B1     bd=[4]      web=[]     ^pog42$                                  0.85 GB/ep (40 packs, SeaDex Pog42)
+Polarwindz             X      bd=[]       web=[]     ^Polarwindz$                             no size data
+Pookie                 B4     bd=[6]      web=[]     ^Pookie$                                 1.42 GB/ep (10 packs, SeaDex Pookie)
+Prof                   B4     bd=[8]      web=[]     ^Prof$                                   no size data
+Project-gxs            X      bd=[]       web=[]     ^Project-gxs$                            no size data
+PuyaSubs               X      bd=[]       web=[]     ^PuyaSubs$                               no size data
+QaS                    X      bd=[]       web=[]     ^QaS$                                    no size data
+QCE                    X      bd=[]       web=[]     ^QCE$                                    no size data
+QM                     B3     bd=[5]      web=[]     ^QM$                                     no size data
+Quetzal                B1     bd=[4]      web=[]     ^Quetzal$                                1.31 GB/ep (6 packs, SeaDex Quetzal)
+RAI                    B4     bd=[7]      web=[]     ^RAI$                                    no size data
+RaiN                   B2     bd=[3]      web=[]     ^RaiN$                                   2.07 GB/ep (8 packs, SeaDex RaiN)
+Rando235               X      bd=[]       web=[]     ^Rando235$                               no size data
+Ranger                 X      bd=[]       web=[]     ^Ranger$                                 no size data
+Rapta                  X      bd=[]       web=[]     ^Rapta$                                  no size data
+RASETSU                B4     bd=[6]      web=[]     ^RASETSU$                                1.63 GB/ep (13 packs, SeaDex RASETSU)
+Raw Files              -      bd=[]       web=[]     ^(?:M2TS|BDMV|BDVD)$                     no size data
+Raws-Maji              X      bd=[]       web=[]     ^Raws-Maji$                              no size data
+Raze                   X      bd=[]       web=[]     ^Raze$                                   no size data
+Reaktor                X      bd=[]       web=[]     ^Reaktor$                                no size data
+ReinForce              X      bd=[]       web=[]     ^ReinForce$                              no size data
+REVO                   B4     bd=[7]      web=[]     ^REVO$                                   no size data
+Reza                   B3,W1  bd=[4]      web=[2]    ^Reza$                                   no size data
+RightShiftBy2          X      bd=[]       web=[]     ^RightShiftBy2$                          no size data
+Rip Time               X      bd=[]       web=[]     ^Rip Time$                               no size data
+RMX                    B1     bd=[3]      web=[]     ^RMX$                                    1.14 GB/ep (6 packs, SeaDex RMX)
+RUDY                   B3     bd=[3]      web=[]     ^RUDY$                                   no size data
+SAD                    X      bd=[]       web=[]     ^SAD$                                    no size data
+Salieri                X      bd=[]       web=[]     ^Salieri$                                no size data
+sam                    B2,W1  bd=[1]      web=[1]    ^sam$                                    2.48 GB/ep (203 packs, SeaDex sam)
+Samir755               X      bd=[]       web=[]     ^Samir755$                               no size data
+SanKyuu                X      bd=[]       web=[]     ^SanKyuu$                                no size data
+SCP-2223               B4     bd=[7]      web=[]     ^SCP-2223$                               1.58 GB/ep (10 packs, SeaDex SCP-2223)
+Scryous-Raws           X      bd=[]       web=[]     ^Scryous[ ._-]?Raws$                     no size data
+SCY                    B2,W1  bd=[4]      web=[1]    ^SCY$                                    2.24 GB/ep (24 packs, SeaDex SCY)
+Seicher-Raws           X      bd=[]       web=[]     ^Seicher[ ._-]?Raws$                     no size data
+SEiN                   X      bd=[]       web=[]     ^SEiN$                                   no size data
+Sekkon                 B2     bd=[3]      web=[]     ^Sekkon$                                 2.53 GB/ep (5 packs, SeaDex Sekkon)
+sekkusu&ok             X      bd=[]       web=[]     ^sekkusu&ok$                             no size data
+Senjou                 B4     bd=[7]      web=[]     ^Senjou$                                 no size data
+Serendipity            B3     bd=[3]      web=[]     ^Serendipity$                            no size data
+Setsugen               W1     bd=[]       web=[1]    ^Setsugen$                               no size data
+SEV                    B4     bd=[7]      web=[]     ^SEV$                                    2.41 GB/ep (18 packs, SeaDex SEV)
+sgt                    B2     bd=[3]      web=[]     ^sgt$                                    1.95 GB/ep (12 packs, SeaDex sgt)
+SHFS                   X      bd=[]       web=[]     ^SHFS$                                   no size data
+Shimatta               B1     bd=[4]      web=[]     ^Shimatta$                               1.50 GB/ep (6 packs, SeaDex Shimatta)
+shincaps               X      bd=[]       web=[]     ^shincaps$                               no size data
+Shiniori-Raws          X      bd=[]       web=[]     ^Shiniori[ ._-]?Raws$                    no size data
+Shirσ                  B4     bd=[8]      web=[]     ^Shirσ$                                  no size data
+SLAX                   X      bd=[]       web=[]     ^SLAX$                                   no size data
+Slyfox                 W1     bd=[]       web=[2]    ^Slyfox$                                 no size data
+Smoke                  B3     bd=[4]      web=[]     ^Smoke$                                  no size data
+smol                   B1,W1  bd=[1]      web=[1]    ^smol$                                   1.80 GB/ep (90 packs, SeaDex smol)
+SobsPlease             W2     bd=[]       web=[5]    ^SobsPlease$                             no size data
+Sokudo                 X      bd=[]       web=[]     ^Sokudo$                                 no size data
+SoLCE                  W1     bd=[]       web=[2]    ^SoLCE$                                  no size data
+SoM                    B3,W1  bd=[1]      web=[1]    ^SoM$                                    no size data
+Some-Stuffs            W2     bd=[]       web=[5]    ^Some-Stuffs$                            1.04 GB/ep (10 packs, SeaDex Some-Stuffs)
+Spirale                B1     bd=[4]      web=[]     ^Spirale$                                1.07 GB/ep (12 packs, SeaDex Spirale)
+SRW                    X      bd=[]       web=[]     ^SRW$                                    no size data
+SSA                    X      bd=[]       web=[]     ^SSA$                                    no size data
+Starbez                B4     bd=[6]      web=[]     ^Starbez$                                1.43 GB/ep (23 packs, SeaDex Starbez)
+StrayGods              X      bd=[]       web=[]     ^StrayGods$                              no size data
+SubsMix                B2     bd=[3]      web=[]     ^SubsMix$                                1.83 GB/ep (12 packs, SeaDex SubsMix)
+SubsPlease             W2     bd=[]       web=[5]    ^SubsPlease$                             1.45 GB/ep (106 packs, SeaDex SubsPlease)
+SubsPlus+              W1     bd=[]       web=[3]    ^SubsPlus\+$                             0.86 GB/ep (5 packs, SeaDex SubsPlus+)
+Suki Desu              X      bd=[]       web=[]     ^Suki Desu$                              no size data
+Sylvar                 B2     bd=[3]      web=[]     ^Sylvar$                                 2.24 GB/ep (16 packs, SeaDex Sylvar)
+TeamTurquoize          X      bd=[]       web=[]     ^TeamTurquoize$                          no size data
+Tenrai Sensei          X      bd=[]       web=[]     ^Tenrai Sensei$                          no size data
+Tenshi                 W1     bd=[]       web=[2]    ^Tenshi$                                 no size data
+Thighs                 L      bd=[5]      web=[]     ^Thighs$                                 3.59 GB/ep (5 packs, SeaDex Thighs)
+THORA                  B4     bd=[7]      web=[]     ^THORA$                                  no size data
+TnF                    X      bd=[]       web=[]     ^TnF$                                    no size data
+ToonsHub               W2     bd=[]       web=[4]    ^ToonsHub$                               no size data
+TOPKEK                 X      bd=[]       web=[]     ^TOPKEK$                                 no size data
+Trix                   X      bd=[]       web=[]     ^Trix$                                   no size data
+Tsundere               B4,W2  bd=[6]      web=[6]    ^Tsundere$                               1.50 GB/ep (14 packs, SeaDex Tsundere)
+TTGA                   B3     bd=[5]      web=[]     ^TTGA$                                   no size data
+U3-Web                 X      bd=[]       web=[]     ^U3-Web$                                 no size data
+uba                    B3     bd=[3]      web=[]     ^uba$                                    no size data
+UDF                    B1     bd=[4]      web=[]     ^UDF$                                    1.70 GB/ep (32 packs, SeaDex UDF)
+UltraRemux             B3     bd=[5]      web=[]     ^UltraRemux$                             no size data
+UNBIASED               X      bd=[]       web=[]     ^UNBIASED$                               no size data
+uP                     X      bd=[]       web=[]     ^uP$                                     no size data
+UQW                    B3     bd=[4]      web=[]     ^UQW$                                    no size data
+URANIME                W2     bd=[]       web=[5]    ^URANIME$                                no size data
+USD                    X      bd=[]       web=[]     ^USD$                                    no size data
+Valenciano             X      bd=[]       web=[]     ^Valenciano$                             no size data
+Vanilla                B1     bd=[4]      web=[]     ^Vanilla$                                1.11 GB/ep (8 packs, SeaDex Vanilla)
+VARYG                  W2     bd=[]       web=[4]    ^VARYG$                                  1.35 GB/ep (23 packs, SeaDex VARYG)
+VipapkStudios          X      bd=[]       web=[]     ^VipapkStudios$                          no size data
+Virtuality             B3     bd=[4]      web=[]     ^Virtuality$                             no size data
+Vivid                  B4     bd=[7]      web=[]     ^Vivid$                                  no size data
+Vodes                  L,W1   bd=[2]      web=[1]    ^Vodes$                                  2.72 GB/ep (18 packs, SeaDex Vodes)
+VULCAN                 B3     bd=[4]      web=[]     ^VULCAN$                                 no size data
+WAP                    B3     bd=[2]      web=[]     ^WAP$                                    no size data
+Wardevil               X      bd=[]       web=[]     ^Wardevil$                               no size data
+WBDP                   B1     bd=[5]      web=[]     ^WBDP$                                   1.08 GB/ep (18 packs, SeaDex WBDP)
+WSE                    B1     bd=[5]      web=[]     ^WSE$                                    1.12 GB/ep (6 packs, SeaDex WSE)
+WtF Anime              X      bd=[]       web=[]     ^WtF Anime$                              no size data
+xiao-av1               X      bd=[]       web=[]     ^xiao-av1$                               no size data
+Yabai_Desu_NeRandomRemux X      bd=[]       web=[]     ^Yabai_Desu_NeRandomRemux$               no size data
+YakuboEncodes          X      bd=[]       web=[]     ^YakuboEncodes$                          no size data
+Yoghurt                B4     bd=[6]      web=[]     ^Yoghurt$                                0.85 GB/ep (8 packs, SeaDex Yoghurt)
+youshikibi             X      bd=[]       web=[]     ^youshikibi$                             no size data
+YuiSubs                X      bd=[]       web=[]     ^YuiSubs$                                no size data
+Yuki                   B2     bd=[5]      web=[]     ^Yuki$                                   1.83 GB/ep (8 packs, SeaDex Yuki)
+Yun                    X      bd=[]       web=[]     ^Yun$                                    no size data
+YURASUKA               B4     bd=[6]      web=[]     ^YURASUKA$                               1.26 GB/ep (197 packs, SeaDex YURASUKA)
+YURI                   B1     bd=[2]      web=[]     ^YURI$                                   1.58 GB/ep (74 packs, SeaDex YURI)
+Z4ST1N                 W1     bd=[]       web=[1]    ^Z4ST1N$                                 no size data
+ZeroBuild              L,W1   bd=[2]      web=[1]    ^ZeroBuild$                              2.94 GB/ep (28 packs, SeaDex ZeroBuild)
+ZigZag                 W2     bd=[]       web=[5]    ^ZigZag$                                 no size data
+ZR                     B1,W1  bd=[3]      web=[3]    ^ZR$                                     1.47 GB/ep (37 packs, SeaDex -ZR-)
+zza                    X      bd=[]       web=[]     ^zza$                                    no size data
+web median GB/ep: 1.45 limits: 1.81 2.54 groups per slot: {'X': 158, 'W1': 40, 'B4': 59, 'W2': 28, 'B3': 55, 'B2': 25, 'B1': 43, 'L': 5} regexes reused: 0 updated (unused anime regexes): 67 new: 319 r
